@@ -1,99 +1,106 @@
 {
- "updatedAt": "2026-11-29T22:06:00+01:00",
+ "updatedAt": "2026-11-29T22:12:00+01:00",
+ "totals": {
+  "voters": 20127010,
+  "valid": 19910530,
+  "candidates": 19655238,
+  "blank": 255292,
+  "null": 216480
+ },
  "source": {
   "label": "Ministerio del Interior · resultados.29neleccionesgenerales.com",
   "url": "https://resultados.29neleccionesgenerales.com/escrutinio/congreso"
  },
- "pctCounted": 65.12,
- "turnout": 79.44,
+ "pctCounted": 70.41,
+ "turnout": 79.49,
  "parties": [
   {
    "id": "PP",
-   "votes": 5878624,
-   "pct": 31.94,
+   "votes": 6383421,
+   "pct": 32.06,
    "seats": 134
   },
   {
    "id": "PSOE",
-   "votes": 5417659,
-   "pct": 29.43,
+   "votes": 5837315,
+   "pct": 29.31,
    "seats": 117
   },
   {
    "id": "Vox",
-   "votes": 2886803,
-   "pct": 15.68,
+   "votes": 3136412,
+   "pct": 15.75,
    "seats": 50
   },
   {
    "id": "ERC",
-   "votes": 592469,
-   "pct": 3.21,
+   "votes": 641335,
+   "pct": 3.22,
    "seats": 11
   },
   {
    "id": "Sumar",
-   "votes": 869745,
-   "pct": 4.72,
+   "votes": 956817,
+   "pct": 4.8,
    "seats": 10
   },
   {
    "id": "EHBildu",
-   "votes": 457466,
-   "pct": 2.48,
+   "votes": 468727,
+   "pct": 2.35,
    "seats": 7
   },
   {
    "id": "Junts",
-   "votes": 301631,
-   "pct": 1.63,
+   "votes": 327366,
+   "pct": 1.64,
    "seats": 5
   },
   {
    "id": "AA",
-   "votes": 359762,
+   "votes": 388844,
    "pct": 1.95,
    "seats": 4
   },
   {
    "id": "Compromis",
-   "votes": 277005,
+   "votes": 298993,
    "pct": 1.5,
    "seats": 3
   },
   {
    "id": "PNV",
-   "votes": 237153,
-   "pct": 1.28,
+   "votes": 240592,
+   "pct": 1.2,
    "seats": 3
   },
   {
    "id": "BNG",
-   "votes": 193113,
+   "votes": 208951,
    "pct": 1.04,
    "seats": 2
   },
   {
    "id": "UPN",
-   "votes": 84671,
-   "pct": 0.46,
+   "votes": 90984,
+   "pct": 0.45,
    "seats": 2
   },
   {
    "id": "CC",
-   "votes": 12561,
-   "pct": 0.06,
+   "votes": 17914,
+   "pct": 0.08,
    "seats": 2
   },
   {
    "id": "SALF",
-   "votes": 282915,
-   "pct": 1.53,
+   "votes": 308711,
+   "pct": 1.55,
    "seats": 0
   },
   {
    "id": "Podemos",
-   "votes": 55407,
+   "votes": 60685,
    "pct": 0.3,
    "seats": 0
   }

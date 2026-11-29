@@ -14,6 +14,9 @@ const num = s => +String(s).replace(/\./g, '').replace(',', '.').replace(/[^\d.]
   const ti = hl.indexOf('Totalizado'); const pctCounted = ti >= 0 ? num(hl[ti + 1]) : null;
   const pi = hl.indexOf('Datos de participación'); const turnout = pi >= 0 ? num(hl[pi + 1]) : null;
   const hm = hl.find(l => /^\d\d:\d\d - \d\d\/\d\d\/\d{4}$/.test(l));
+  const m1 = det.match(/candidaturas\.\s*2026:\s*[\d,]+\s*%,\s*([\d.]+) de ([\d.]+)/i), m2 = det.match(/en blanco\.\s*2026:\s*[\d,]+\s*%,\s*([\d.]+) de/i), m3 = det.match(/nulos\.\s*2026:\s*[\d,]+\s*%,\s*([\d.]+) de ([\d.]+)/i);
+  if (!(m1 && m2 && m3)) { const k = det.search(/en blanco/i); console.error('totales no leídos:', JSON.stringify(det.slice(Math.max(0, k - 400), k + 100))); }
+  const totals = m1 && m2 && m3 ? { voters: num(m3[2]), valid: num(m1[2]), candidates: num(m1[1]), blank: num(m2[1]), null: num(m3[1]) } : null;
   const L = det.split('\n').map(s => s.trim()).filter(Boolean);
   const start = L.findIndex(l => l.startsWith('Candidaturas - 2026')); const end = L.findIndex((l, i) => i > start && l === 'SIN CANDIDATURA EN 2026');
   const T = L.slice(start, end > 0 ? end : undefined);
@@ -27,7 +30,7 @@ const num = s => +String(s).replace(/\./g, '').replace(',', '.').replace(/[^\d.]
   }
   if (!pctCounted || !parties.length) { console.error('no se pudo leer', { pctCounted, n: parties.length }); process.exit(1); }
   let updatedAt; if (hm) { const [, h, mi, d, mo, y] = hm.match(/(\d\d):(\d\d) - (\d\d)\/(\d\d)\/(\d{4})/); updatedAt = `${y}-${mo}-${d}T${h}:${mi}:00+01:00`; }
-  const out = { updatedAt, source: { label: 'Ministerio del Interior · resultados.29neleccionesgenerales.com', url: 'https://resultados.29neleccionesgenerales.com/escrutinio/congreso' }, pctCounted, turnout, parties };
+  const out = { updatedAt, totals, source: { label: 'Ministerio del Interior · resultados.29neleccionesgenerales.com', url: 'https://resultados.29neleccionesgenerales.com/escrutinio/congreso' }, pctCounted, turnout, parties };
   // conserva las provincias de la última lectura de tools/es_leer_provincias.js
   try { const prev = JSON.parse(fs.readFileSync(path.join(__dirname, 'es_manual.json'))); if (prev.provinces) out.provinces = prev.provinces; } catch (e) {}
   fs.writeFileSync(path.join(__dirname, 'es_manual.json'), JSON.stringify(out, null, 1));
