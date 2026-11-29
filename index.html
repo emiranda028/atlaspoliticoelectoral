@@ -7631,6 +7631,16 @@
   /* ===== Portada · noche electoral ===== */
   html, body { overflow-x: clip; }
   .night-home { margin: 0 0 28px; display: grid; gap: 16px; }
+  .night-home.is-es .nh-head { background: linear-gradient(120deg, #7A0E14, #AA151B 55%, #C8102E); }
+  .night-home.is-es .nh-kicker { color: #FFD54A; }
+  .night-home.is-es .nh-card .chamber-card { border: 0; padding: 0; box-shadow: none; }
+  .es-strip { display: flex; align-items: center; gap: 12px; position: sticky; top: 47px; z-index: 840; padding: 7px 32px; background: #AA151B; color: #fff; text-decoration: none; font: 500 13px var(--font-sans); overflow: hidden; }
+  .es-strip[hidden] { display: none; }
+  .es-strip-k { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: 11.5px; color: #FFD54A; white-space: nowrap; }
+  .es-strip-k .live-dot { background: #FFD54A; }
+  .es-strip-t { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .es-strip-go { white-space: nowrap; font-weight: 700; }
+  @media (max-width: 760px) { .es-strip { font-size: 12px; gap: 8px; padding: 6px 12px; } .es-strip-go { display: none; } }
   .night-home[hidden] { display: none; }
   .nh-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; background: linear-gradient(120deg, #0B5A3A, #0E6B44 60%, #12804F); color: #fff; border-radius: 16px; padding: 20px 24px; }
   .nh-kicker { display: inline-flex; align-items: center; gap: 8px; font: 700 12px var(--font-sans); letter-spacing: .1em; text-transform: uppercase; color: #FDE68A; }
@@ -8195,6 +8205,7 @@
         <span>Secciones</span>
       </button>
     </nav>
+    <a class="es-strip" id="es-strip" href="#espana" hidden onclick="return window.__atlasGoTo('espana')"></a>
 
 
 <!-- Mobile section sheet: every section, big tap targets -->
@@ -34232,9 +34243,63 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       </div>`;
   }
 
+  // ---- España 2026: la portada y una franja en todas las secciones durante la jornada ----
+  function esDayActive() {
+    const es = live.espana; if (!es || !live.data || live.data.featured !== 'espana') return false;
+    const t = Date.now(), open = new Date(es.dates.pollsOpen).getTime(), close = new Date(es.dates.pollsClose).getTime();
+    return t >= open - 6 * 3600000 && t < close + 2 * 86400000;
+  }
+  function esTurnoutLine(es) {
+    const a = (es.turnoutAdvances || []).slice(-1)[0];
+    return a ? `Participación a las ${esc(a.time)} h: <b>${fmtPct(a.pct, 2)}</b>${a.diff != null ? ` (${a.diff >= 0 ? '+' : ''}${String(a.diff).replace('.', ',')} p.p. contra 2023)` : ''}` : '';
+  }
+  function renderEsStrip() {
+    const el = document.getElementById('es-strip'); if (!el) return;
+    const es = live.espana;
+    if (!esDayActive() || isViewActive('espana')) { el.hidden = true; return; }
+    el.hidden = false;
+    if (esResHas()) {
+      const ps = esResParties(es).slice(0, 4);
+      el.innerHTML = `<span class="es-strip-k"><span class="live-dot"></span>España · en vivo</span><span class="es-strip-t">${esc(esResStatus())}: ${ps.map(p => `<b>${esc(p.party)}</b> ${p.seats}`).join(' · ')}</span><span class="es-strip-go">Ver el Congreso →</span>`;
+    } else {
+      const ph = esPhase(es);
+      el.innerHTML = `<span class="es-strip-k"><span class="live-dot"></span>España vota hoy</span><span class="es-strip-t">${ph.id === 'voting' ? 'Las urnas cierran a las 20:00 de Madrid (16:00 en la Argentina); los resultados, desde las 17:00' : 'Escrutinio en curso: los resultados provisionales llegan desde las 21:00 de Madrid (17:00 en la Argentina)'}${esTurnoutLine(es) ? ' · ' + esTurnoutLine(es) : ''}</span><span class="es-strip-go">Seguilo en el Atlas →</span>`;
+    }
+  }
+  function renderEsHome(el) {
+    const es = live.espana, need = (es.system && es.system.majority) || 176, total = (es.system && es.system.seats) || 350;
+    const has = esResHas();
+    const ps = has ? esResParties(es) : esAverages(es).filter(l => l.avg > 0).map(l => Object.assign({}, l, { party: l.short || l.id, seats: Math.round(l.avg), color: ES_PCOL[l.id] })).filter(l => l.seats > 0);
+    const sum = ids => ps.filter(p => ids.includes(p.id)).reduce((a, p) => a + p.seats, 0);
+    const inv = ps.filter(p => p.bloc === 'gobierno' || p.bloc === 'socios').reduce((a, p) => a + p.seats, 0);
+    const combos = [['PP + Vox', sum(['PP', 'Vox'])], ['Bloque de la investidura de 2023', inv], ['PP + PSOE', sum(['PP', 'PSOE'])]];
+    const go = sec => `window.__atlasGoTo('espana'); setTimeout(() => { const s = document.getElementById('${sec}'); if (s) s.scrollIntoView({ behavior: 'smooth' }); }, 400); return false;`;
+    const ph = esPhase(es);
+    el.hidden = false; el.classList.add('is-es');
+    el.innerHTML = `
+      <div class="nh-head">
+        <div><span class="nh-kicker"><span class="live-dot"></span>${has ? 'Escrutinio en vivo' : ph.id === 'voting' ? 'Hoy se vota' : 'Cerraron las urnas'}</span>
+          <h2>${flagOf('ESP', 'fi-md')} España elige su Congreso</h2>
+          <div class="nh-sub">${has ? `<b>${esc(esResStatus())}</b> · Ministerio del Interior, escrutinio provisional · se actualiza solo` : `Cierre de urnas: 20:00 de Madrid (16:00 en la Argentina) · resultados desde las 21:00 (17:00)${esTurnoutLine(es) ? ' · ' + esTurnoutLine(es) : ''}`}</div></div>
+        <a class="nh-cta" href="#espana" onclick="${go(has ? 'es-sec-resultados' : 'es-sec-calc')}">${has ? 'Mapa y provincias →' : 'Todo el especial →'}</a>
+      </div>
+      <div class="nh-grid">
+        <div class="nh-card">${chamberCard({ name: has ? 'Congreso de los Diputados · escrutinio' : 'Lo que proyectan las encuestas', total, term: has ? esResStatus() : `promedio de ${(es.polls || []).length} encuestas`, asOf: has ? esResStatus() : 'cierre de campaña', parties: ps, note: has ? 'cada punto es un escaño' : 'no es un resultado' }, 10)}</div>
+        <div class="nh-card nh-pres">
+          <h3>${has ? 'Escaños por partido' : 'Promedio de encuestas'}</h3>
+          ${ps.slice(0, 6).map(p => `<div class="pbar"><div class="pbar-top"><span>${esc(p.party)} <small>${p.pct != null ? fmtPct(p.pct, 1) : p.pctAvg != null ? fmtPct(p.pctAvg, 1) : ''}</small></span><b>${p.seats}</b></div>
+            <div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(p.seats / need * 100, 100).toFixed(1)}%;background:${ES_PCOL[p.id] || leanColor(p.lean)}"></div></div></div>`).join('')}
+          <div class="nh-mini">${combos.map(([l, n]) => `<span>${esc(l)}: <b>${n}</b> ${n >= need ? '✔' : `(faltan ${need - n})`}</span>`).join('')}</div>
+        </div>
+      </div>`;
+    wireHemicycleHover(el);
+  }
   function renderNightHome() {
     const el = document.getElementById('night-home');
     if (!el) return;
+    renderEsStrip();
+    if (esDayActive()) { renderEsHome(el); return; }
+    el.classList.remove('is-es');
     if (usHomeActive()) { renderUsHome(el); return; }
     const hr = homeRound();
     if (!hr || !live.brasil) { el.hidden = true; el.innerHTML = ''; return; }
@@ -36766,6 +36831,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   });
 
   window.__onViewShown = function (view) {
+    try { renderEsStrip(); } catch (e) {}
     if (view === 'brasil') {
       if (!document.querySelector('#esp-brasil .esp-hero')) renderBrasil();
     }

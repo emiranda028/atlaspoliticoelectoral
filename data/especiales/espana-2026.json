@@ -1,7 +1,7 @@
 {
  "id": "espana-2026",
  "title": "Elecciones generales 2026",
- "updatedAt": "2026-11-23T22:00:00-03:00",
+ "updatedAt": "2026-11-29T12:45:00-03:00",
  "lede": "España vuelve a las urnas el domingo 29 de noviembre, ocho meses antes de lo previsto: Pedro Sánchez disolvió las Cortes después de que el Congreso le tumbara dos decretos de vivienda. En las últimas encuestas antes de la veda, el PP sale primero en 20 de 23 y la suma con Vox supera los 176 diputados de la mayoría absoluta en 21; el PSOE recortó distancia en la última semana y el CIS, SW Demoscopia y Cluster17 lo ponen adelante. Tras el choque de trenes de Urda renunció el ministro Óscar Puente.",
  "dates": {
   "pollsOpen": "2026-11-29T09:00:00+01:00",
@@ -2040,5 +2040,15 @@
    "En sus seis visitas a España, Milei siempre se reunió con Abascal. La de octubre de 2026 tampoco incluye una cita con Sánchez.",
    "El viaje de Milei del 19 al 21 de octubre cae en plena precampaña española."
   ]
- }
+ },
+ "turnoutAdvances": [
+  {
+   "time": "14:00",
+   "pct": 45.74,
+   "diff": 5.26,
+   "voters": 16448547,
+   "census": 35953381,
+   "source": "https://resultados.29neleccionesgenerales.com/"
+  }
+ ]
 }
