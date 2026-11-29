@@ -2,7 +2,7 @@
 // y escribe tools/es_manual.json para tools/es_resultados.py manual.
 // Uso: node tools/es_leer_portada.js
 const { chromium } = require('playwright'); const fs = require('fs'); const path = require('path');
-const MAP = { 'PP': 'PP', 'PSOE': 'PSOE', 'VOX': 'Vox', 'ERC': 'ERC', 'FA': 'Sumar', 'EH BILDU': 'EHBildu', 'JXCAT': 'Junts', 'ADELANTE ANDALUCÍA': 'AA', 'EAJ-PNV': 'PNV', 'COMPROMIS-EUPV-PODEM-ERPV': 'Compromis', 'BNG': 'BNG', 'UPN-PP': 'UPN', 'SALF': 'SALF', 'PODEMOS': 'Podemos', 'CCA': 'CC', 'CC': 'CC' };
+const MAP = { 'PP': 'PP', 'PSOE': 'PSOE', 'VOX': 'Vox', 'ERC': 'ERC', 'FA': 'Sumar', 'EH BILDU': 'EHBildu', 'JXCAT': 'Junts', 'ADELANTE ANDALUCÍA': 'AA', 'EAJ-PNV': 'PNV', 'COMPROMIS-EUPV-PODEM-ERPV': 'Compromis', 'BNG': 'BNG', 'UPN-PP': 'UPN', 'SALF': 'SALF', 'PODEMOS': 'Podemos', 'CCA': 'CC', 'CC': 'CC', 'CCA-1ºCAN': 'CC', '1.ºCAN-CCA': 'CC' };
 const num = s => +String(s).replace(/\./g, '').replace(',', '.').replace(/[^\d.]/g, '');
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 1000 }, userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36' });
