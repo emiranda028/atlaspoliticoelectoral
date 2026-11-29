@@ -81,9 +81,12 @@ function parseTable(text) {
   }
   console.error('provincias encontradas:', provs.length);
   const out = [];
-  for (const pr of provs.slice(0, max)) {
+  const only = process.argv.slice(3).map(norm); // nombres de provincias para releer solo esas
+  const todo = only.length ? provs.filter(x => only.some(o => norm(x.name).includes(o))) : provs.slice(0, max);
+  for (const pr of todo) {
     await p.goto(BASE + pr.href, { timeout: 60000 }); await p.waitForTimeout(3500);
-    const parties = parseTable(await p.innerText('body'));
+    let parties = parseTable(await p.innerText('body'));
+    if (!parties.length) { await p.waitForTimeout(5000); parties = parseTable(await p.innerText('body')); } // reintento si la página tardó
     const seats = P23[pr.id].seats; // el reparto de 2026 se valida contra el total de la provincia
     const s26 = SEATS26[norm(pr.name)] || String(pr.name).split('/').map(n => SEATS26[norm(n)]).find(Boolean) || seats;
     out.push({ id: pr.id, name: pr.name, seats: s26, pctCounted: pr.pctCounted, parties });
@@ -92,6 +95,7 @@ function parseTable(text) {
   }
   await b.close();
   const f = path.join(__dirname, 'es_manual.json'); const M = JSON.parse(fs.readFileSync(f));
-  M.provinces = out; fs.writeFileSync(f, JSON.stringify(M, null, 1));
+  if (only.length && M.provinces) { const byId = Object.fromEntries(out.map(x => [x.id, x])); M.provinces = M.provinces.map(x => byId[x.id] || x); } else M.provinces = out;
+  fs.writeFileSync(f, JSON.stringify(M, null, 1));
   console.log('provincias escritas:', out.length);
 })();
