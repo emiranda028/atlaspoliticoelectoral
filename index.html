@@ -34336,10 +34336,12 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
         <a class="nh-cta" href="#espana" onclick="${go(has ? 'es-sec-resultados' : 'es-sec-calc')}">Todo el especial →</a>
       </div>
       ${has ? GRID + TOP : TOP + GRID}
+      <div class="nh-card"><div class="es-map-head"><h3>Armá tu mayoría</h3><span class="muted">${has ? 'con los escaños del escrutinio' : 'con el promedio de encuestas'} · tocá los partidos para sumar</span></div><div class="il-calc" id="esh-calc"></div></div>
       ${PR ? `<div class="nh-card"><div class="es-map-head"><h3>Las 52 provincias, una por una</h3><span class="muted">${provLive ? 'escrutinio de 2026 y diferencia con 2023' : 'resultado de 2023 (referencia)'}</span></div>
         <div class="es-prov-res" id="esh-prov-res">${esProvCardsHTML(es, PR)}</div></div>` : ''}`;
     wireHemicycleHover(el);
     if (PR) wireEsMap({ host: 'esh-map', legend: 'esh-map-legend', modeSel: '#esh-map-mode', cards: '#esh-prov-res', R: PR });
+    renderEsCalculator('esh-calc');
   }
   function renderNightHome() {
     const el = document.getElementById('night-home');
@@ -36454,8 +36456,9 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   }
   const esBlocLabel = b => b === 'gobierno' ? 'gobierno' : b === 'socios' ? 'socio de investidura' : b === 'oposicion' ? 'oposición' : 'otros';
 
-  function renderEsCalculator() {
-    const el = document.getElementById('es-calc');
+  function renderEsCalculator(hostId) {
+    hostId = hostId || 'es-calc';
+    const el = document.getElementById(hostId);
     const es = live.espana;
     if (!el || !es) return;
     const total = (es.system && es.system.seats) || 350, need = (es.system && es.system.majority) || 176;
@@ -36492,12 +36495,12 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     el.querySelectorAll('[data-list]').forEach(b => b.addEventListener('click', () => {
       const id = b.getAttribute('data-list');
       picked.has(id) ? picked.delete(id) : picked.add(id);
-      renderEsCalculator();
+      renderEsCalculator(hostId);
     }));
     el.querySelectorAll('[data-preset]').forEach(b => b.addEventListener('click', () => {
       const pr = PRESETS.find(p => p.id === b.getAttribute('data-preset'));
       live.esPicked = new Set(lists.filter(pr.pick).map(l => l.id));
-      renderEsCalculator();
+      renderEsCalculator(hostId);
     }));
   }
 
