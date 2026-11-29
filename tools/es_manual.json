@@ -1,64 +1,64 @@
 {
- "updatedAt": "2026-11-30T00:06:00+01:00",
+ "updatedAt": "2026-11-30T00:33:00+01:00",
  "totals": {
-  "voters": 28405743,
-  "valid": 28104593,
-  "candidates": 27747383,
-  "blank": 357210,
-  "null": 301150
+  "voters": 28522819,
+  "valid": 28220368,
+  "candidates": 27861891,
+  "blank": 358477,
+  "null": 302451
  },
  "source": {
   "label": "Ministerio del Interior · resultados.29neleccionesgenerales.com",
   "url": "https://resultados.29neleccionesgenerales.com/escrutinio/congreso"
  },
- "pctCounted": 99.31,
- "turnout": 79.54,
+ "pctCounted": 99.73,
+ "turnout": 79.52,
  "parties": [
   {
    "id": "PP",
-   "votes": 9146428,
-   "pct": 32.54,
+   "votes": 9182385,
+   "pct": 32.53,
    "seats": 132
   },
   {
    "id": "PSOE",
-   "votes": 8113900,
+   "votes": 8148122,
    "pct": 28.87,
    "seats": 116
   },
   {
    "id": "Vox",
-   "votes": 4521950,
-   "pct": 16.08,
+   "votes": 4542730,
+   "pct": 16.09,
    "seats": 52
   },
   {
    "id": "ERC",
-   "votes": 844882,
+   "votes": 847295,
    "pct": 3,
    "seats": 11
   },
   {
    "id": "Sumar",
-   "votes": 1429045,
-   "pct": 5.08,
+   "votes": 1432164,
+   "pct": 5.07,
    "seats": 10
   },
   {
    "id": "EHBildu",
-   "votes": 514168,
+   "votes": 514281,
    "pct": 1.82,
    "seats": 7
   },
   {
    "id": "Junts",
-   "votes": 427115,
+   "votes": 428210,
    "pct": 1.51,
    "seats": 5
   },
   {
    "id": "AA",
-   "votes": 537171,
+   "votes": 539039,
    "pct": 1.91,
    "seats": 4
   },
@@ -70,38 +70,38 @@
   },
   {
    "id": "Compromis",
-   "votes": 394433,
+   "votes": 395360,
    "pct": 1.4,
    "seats": 3
   },
   {
    "id": "BNG",
-   "votes": 285500,
+   "votes": 286377,
    "pct": 1.01,
    "seats": 3
   },
   {
    "id": "UPN",
-   "votes": 118028,
-   "pct": 0.41,
+   "votes": 118540,
+   "pct": 0.42,
    "seats": 2
   },
   {
    "id": "SALF",
-   "votes": 458429,
+   "votes": 461015,
    "pct": 1.63,
    "seats": 0
   },
   {
    "id": "Podemos",
-   "votes": 91626,
+   "votes": 91754,
    "pct": 0.32,
    "seats": 0
   },
   {
    "id": "CC",
-   "votes": 121980,
-   "pct": 0.43,
+   "votes": 127019,
+   "pct": 0.45,
    "seats": 2
   }
  ],
@@ -110,36 +110,36 @@
    "id": "15",
    "name": "A Coruña",
    "seats": 8,
-   "pctCounted": 98.62,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 4,
-     "votes": 300775,
-     "pct": 41.61
+     "votes": 304811,
+     "pct": 41.58
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 198506,
-     "pct": 27.46
+     "votes": 201452,
+     "pct": 27.48
     },
     {
      "id": "BNG",
      "seats": 2,
-     "votes": 133263,
-     "pct": 18.43
+     "votes": 135310,
+     "pct": 18.46
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 58980,
-     "pct": 8.16
+     "votes": 59768,
+     "pct": 8.15
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 12301,
+     "votes": 12501,
      "pct": 1.7
     }
    ]
@@ -148,36 +148,36 @@
    "id": "03",
    "name": "Alicante/Alacant",
    "seats": 12,
-   "pctCounted": 99.76,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 5,
-     "votes": 371953,
-     "pct": 36.35
+     "votes": 372744,
+     "pct": 36.33
     },
     {
      "id": "PSOE",
      "seats": 3,
-     "votes": 283043,
-     "pct": 27.66
+     "votes": 283722,
+     "pct": 27.65
     },
     {
      "id": "Vox",
      "seats": 3,
-     "votes": 215019,
+     "votes": 215610,
      "pct": 21.01
     },
     {
      "id": "Compromis",
      "seats": 1,
-     "votes": 101282,
-     "pct": 9.89
+     "votes": 101615,
+     "pct": 9.9
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 23355,
+     "votes": 23405,
      "pct": 2.28
     }
    ]
@@ -186,36 +186,36 @@
    "id": "02",
    "name": "Albacete",
    "seats": 4,
-   "pctCounted": 99.72,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 98467,
-     "pct": 40.69
+     "votes": 98758,
+     "pct": 40.7
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 77266,
-     "pct": 31.93
+     "votes": 77440,
+     "pct": 31.91
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 50394,
-     "pct": 20.82
+     "votes": 50556,
+     "pct": 20.83
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 5788,
+     "votes": 5808,
      "pct": 2.39
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 3311,
+     "votes": 3318,
      "pct": 1.36
     }
    ]
@@ -224,42 +224,42 @@
    "id": "04",
    "name": "Almería",
    "seats": 6,
-   "pctCounted": 98.59,
+   "pctCounted": 99.57,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 145613,
-     "pct": 39.03
+     "votes": 146531,
+     "pct": 39.02
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 102634,
-     "pct": 27.51
+     "votes": 103420,
+     "pct": 27.54
     },
     {
      "id": "Vox",
      "seats": 2,
-     "votes": 97218,
+     "votes": 97858,
      "pct": 26.06
     },
     {
      "id": "AA",
      "seats": 0,
-     "votes": 7938,
+     "votes": 7984,
      "pct": 2.12
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 7805,
+     "votes": 7859,
      "pct": 2.09
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 5065,
+     "votes": 5099,
      "pct": 1.35
     }
    ]
@@ -268,43 +268,43 @@
    "id": "01",
    "name": "Araba/Álava",
    "seats": 4,
-   "pctCounted": 99.71,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 59856,
-     "pct": 29.44
+     "votes": 59970,
+     "pct": 29.41
     },
     {
      "id": "EHBildu",
      "seats": 1,
-     "votes": 53925,
-     "pct": 26.52
+     "votes": 54179,
+     "pct": 26.57
     },
     {
      "id": "PP",
      "seats": 1,
-     "votes": 40670,
-     "pct": 20
+     "votes": 40739,
+     "pct": 19.98
     },
     {
      "id": "PNV",
      "seats": 0,
-     "votes": 26631,
-     "pct": 13.1
+     "votes": 26726,
+     "pct": 13.11
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 10602,
+     "votes": 10632,
      "pct": 5.21
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 5031,
-     "pct": 2.47
+     "votes": 5062,
+     "pct": 2.48
     }
    ]
   },
@@ -312,30 +312,30 @@
    "id": "33",
    "name": "Asturias",
    "seats": 7,
-   "pctCounted": 99.11,
+   "pctCounted": 99.89,
    "parties": [
     {
      "id": "PP",
      "seats": 3,
-     "votes": 219239,
-     "pct": 33.84
+     "votes": 220712,
+     "pct": 33.87
     },
     {
      "id": "PSOE",
      "seats": 3,
-     "votes": 213562,
-     "pct": 32.96
+     "votes": 214580,
+     "pct": 32.93
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 115031,
+     "votes": 115698,
      "pct": 17.75
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 71010,
+     "votes": 71426,
      "pct": 10.96
     }
    ]
@@ -382,37 +382,37 @@
    "id": "06",
    "name": "Badajoz",
    "seats": 5,
-   "pctCounted": 99.61,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 164246,
-     "pct": 39.07
+     "votes": 164729,
+     "pct": 39.04
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 158093,
-     "pct": 37.61
+     "votes": 158903,
+     "pct": 37.65
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 70615,
-     "pct": 16.8
+     "votes": 70863,
+     "pct": 16.79
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 9434,
+     "votes": 9473,
      "pct": 2.24
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 6144,
-     "pct": 1.46
+     "votes": 6159,
+     "pct": 1.45
     }
    ]
   },
@@ -420,55 +420,55 @@
    "id": "08",
    "name": "Barcelona",
    "seats": 32,
-   "pctCounted": 98.9,
+   "pctCounted": 99.66,
    "parties": [
     {
      "id": "PSOE",
      "seats": 10,
-     "votes": 940779,
-     "pct": 29.63
+     "votes": 948542,
+     "pct": 29.67
     },
     {
      "id": "ERC",
      "seats": 7,
-     "votes": 615130,
-     "pct": 19.37
+     "votes": 618843,
+     "pct": 19.36
     },
     {
      "id": "PP",
      "seats": 6,
-     "votes": 545170,
+     "votes": 548999,
      "pct": 17.17
     },
     {
      "id": "Vox",
      "seats": 3,
-     "votes": 324065,
-     "pct": 10.2
+     "votes": 326783,
+     "pct": 10.22
     },
     {
      "id": "Sumar",
      "seats": 3,
-     "votes": 310037,
-     "pct": 9.76
+     "votes": 311655,
+     "pct": 9.75
     },
     {
      "id": "Junts",
      "seats": 3,
-     "votes": 280445,
-     "pct": 8.83
+     "votes": 281752,
+     "pct": 8.81
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 52744,
+     "votes": 53180,
      "pct": 1.66
     },
     {
      "id": "ALHORA",
      "seats": 0,
-     "votes": 40743,
-     "pct": 1.28
+     "votes": 40909,
+     "pct": 1.27
     }
    ]
   },
@@ -476,42 +476,42 @@
    "id": "48",
    "name": "Bizkaia",
    "seats": 8,
-   "pctCounted": 99.86,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PSOE",
      "seats": 3,
-     "votes": 205638,
-     "pct": 28.48
+     "votes": 205995,
+     "pct": 28.49
     },
     {
      "id": "EHBildu",
      "seats": 2,
-     "votes": 203811,
-     "pct": 28.23
+     "votes": 204017,
+     "pct": 28.22
     },
     {
      "id": "PNV",
      "seats": 2,
-     "votes": 149803,
-     "pct": 20.75
+     "votes": 149914,
+     "pct": 20.74
     },
     {
      "id": "PP",
      "seats": 1,
-     "votes": 103130,
+     "votes": 103256,
      "pct": 14.28
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 25156,
+     "votes": 25208,
      "pct": 3.48
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 19277,
+     "votes": 19310,
      "pct": 2.67
     }
    ]
@@ -558,36 +558,36 @@
    "id": "10",
    "name": "Cáceres",
    "seats": 4,
-   "pctCounted": 99.67,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 95637,
-     "pct": 38.18
+     "votes": 96047,
+     "pct": 38.22
     },
     {
      "id": "PP",
      "seats": 2,
-     "votes": 95508,
-     "pct": 38.12
+     "votes": 95708,
+     "pct": 38.09
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 43627,
-     "pct": 17.41
+     "votes": 43715,
+     "pct": 17.39
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 5243,
+     "votes": 5268,
      "pct": 2.09
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 3164,
+     "votes": 3176,
      "pct": 1.26
     }
    ]
@@ -596,43 +596,43 @@
    "id": "11",
    "name": "Cádiz",
    "seats": 8,
-   "pctCounted": 97.61,
+   "pctCounted": 99.18,
    "parties": [
     {
      "id": "PP",
      "seats": 3,
-     "votes": 236264,
-     "pct": 31.93
+     "votes": 239863,
+     "pct": 31.96
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 190923,
+     "votes": 193639,
      "pct": 25.8
     },
     {
      "id": "Vox",
      "seats": 2,
-     "votes": 146515,
+     "votes": 148644,
      "pct": 19.8
     },
     {
      "id": "AA",
      "seats": 1,
-     "votes": 114633,
+     "votes": 116304,
      "pct": 15.49
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 20833,
+     "votes": 21095,
      "pct": 2.81
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 14520,
-     "pct": 1.96
+     "votes": 14694,
+     "pct": 1.95
     }
    ]
   },
@@ -640,31 +640,31 @@
    "id": "39",
    "name": "Cantabria",
    "seats": 5,
-   "pctCounted": 99.52,
+   "pctCounted": 99.83,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 163302,
-     "pct": 43.35
+     "votes": 164195,
+     "pct": 43.37
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 130763,
-     "pct": 34.71
+     "votes": 131289,
+     "pct": 34.68
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 62433,
-     "pct": 16.57
+     "votes": 62788,
+     "pct": 16.58
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 9574,
-     "pct": 2.54
+     "votes": 9612,
+     "pct": 2.53
     }
    ]
   },
@@ -710,25 +710,25 @@
    "id": "51",
    "name": "Ceuta",
    "seats": 1,
-   "pctCounted": 96.51,
+   "pctCounted": 98.94,
    "parties": [
     {
      "id": "PP",
      "seats": 1,
-     "votes": 19720,
-     "pct": 44.65
+     "votes": 20032,
+     "pct": 44.33
     },
     {
      "id": "PSOE",
      "seats": 0,
-     "votes": 16556,
-     "pct": 37.49
+     "votes": 17173,
+     "pct": 38.01
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 6757,
-     "pct": 15.3
+     "votes": 6833,
+     "pct": 15.12
     }
    ]
   },
@@ -768,42 +768,42 @@
    "id": "14",
    "name": "Córdoba",
    "seats": 6,
-   "pctCounted": 99.4,
+   "pctCounted": 99.89,
    "parties": [
     {
      "id": "PP",
      "seats": 3,
-     "votes": 182904,
-     "pct": 36.8
+     "votes": 183558,
+     "pct": 36.78
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 138179,
-     "pct": 27.8
+     "votes": 138771,
+     "pct": 27.81
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 88817,
-     "pct": 17.87
+     "votes": 89161,
+     "pct": 17.86
     },
     {
      "id": "AA",
      "seats": 0,
-     "votes": 48484,
+     "votes": 48689,
      "pct": 9.75
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 17033,
-     "pct": 3.42
+     "votes": 17172,
+     "pct": 3.44
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 10305,
+     "votes": 10355,
      "pct": 2.07
     }
    ]
@@ -812,36 +812,36 @@
    "id": "16",
    "name": "Cuenca",
    "seats": 3,
-   "pctCounted": 98.67,
+   "pctCounted": 99.58,
    "parties": [
     {
      "id": "PP",
      "seats": 1,
-     "votes": 46733,
-     "pct": 39.51
+     "votes": 47065,
+     "pct": 39.46
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 41303,
-     "pct": 34.92
+     "votes": 41741,
+     "pct": 35
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 23649,
-     "pct": 19.99
+     "votes": 23811,
+     "pct": 19.96
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 2155,
+     "votes": 2181,
      "pct": 1.82
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 1319,
+     "votes": 1325,
      "pct": 1.11
     }
    ]
@@ -894,48 +894,48 @@
    "id": "17",
    "name": "Girona",
    "seats": 6,
-   "pctCounted": 99.5,
+   "pctCounted": 99.71,
    "parties": [
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 112752,
-     "pct": 28.39
+     "votes": 113008,
+     "pct": 28.41
     },
     {
      "id": "ERC",
      "seats": 1,
-     "votes": 81119,
-     "pct": 20.42
+     "votes": 81203,
+     "pct": 20.41
     },
     {
      "id": "Junts",
      "seats": 1,
-     "votes": 70719,
-     "pct": 17.81
+     "votes": 70784,
+     "pct": 17.79
     },
     {
      "id": "PP",
      "seats": 1,
-     "votes": 49713,
+     "votes": 49779,
      "pct": 12.51
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 48957,
-     "pct": 12.32
+     "votes": 49054,
+     "pct": 12.33
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 16743,
+     "votes": 16758,
      "pct": 4.21
     },
     {
      "id": "ALHORA",
      "seats": 0,
-     "votes": 6932,
+     "votes": 6946,
      "pct": 1.74
     }
    ]
@@ -944,42 +944,42 @@
    "id": "18",
    "name": "Granada",
    "seats": 7,
-   "pctCounted": 98.78,
+   "pctCounted": 99.72,
    "parties": [
     {
      "id": "PP",
      "seats": 3,
-     "votes": 199754,
-     "pct": 34.87
+     "votes": 201223,
+     "pct": 34.89
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 171016,
+     "votes": 172223,
      "pct": 29.86
     },
     {
      "id": "Vox",
      "seats": 2,
-     "votes": 120095,
-     "pct": 20.97
+     "votes": 120889,
+     "pct": 20.96
     },
     {
      "id": "AA",
      "seats": 0,
-     "votes": 45648,
-     "pct": 7.97
+     "votes": 45961,
+     "pct": 7.96
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 13225,
+     "votes": 13314,
      "pct": 2.3
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 11418,
+     "votes": 11484,
      "pct": 1.99
     }
    ]
@@ -988,36 +988,36 @@
    "id": "19",
    "name": "Guadalajara",
    "seats": 3,
-   "pctCounted": 99.72,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 1,
-     "votes": 59162,
-     "pct": 36.08
+     "votes": 59274,
+     "pct": 36.06
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 52648,
-     "pct": 32.11
+     "votes": 52801,
+     "pct": 32.12
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 37281,
-     "pct": 22.73
+     "votes": 37392,
+     "pct": 22.74
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 6004,
+     "votes": 6026,
      "pct": 3.66
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 3713,
+     "votes": 3721,
      "pct": 2.26
     }
    ]
@@ -1026,42 +1026,42 @@
    "id": "21",
    "name": "Huelva",
    "seats": 5,
-   "pctCounted": 98.32,
+   "pctCounted": 99.44,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 101934,
-     "pct": 34.03
+     "votes": 102687,
+     "pct": 33.97
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 96211,
-     "pct": 32.12
+     "votes": 97153,
+     "pct": 32.14
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 60838,
-     "pct": 20.31
+     "votes": 61462,
+     "pct": 20.33
     },
     {
      "id": "AA",
      "seats": 0,
-     "votes": 21674,
-     "pct": 7.23
+     "votes": 21895,
+     "pct": 7.24
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 7493,
+     "votes": 7578,
      "pct": 2.5
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 5106,
+     "votes": 5166,
      "pct": 1.7
     }
    ]
@@ -1070,36 +1070,36 @@
    "id": "22",
    "name": "Huesca",
    "seats": 3,
-   "pctCounted": 99.15,
+   "pctCounted": 99.64,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 48686,
-     "pct": 37.92
+     "votes": 48875,
+     "pct": 37.94
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 44057,
-     "pct": 34.31
+     "votes": 44197,
+     "pct": 34.3
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 21794,
+     "votes": 21865,
      "pct": 16.97
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 7799,
-     "pct": 6.07
+     "votes": 7818,
+     "pct": 6.06
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 1680,
+     "votes": 1681,
      "pct": 1.3
     }
    ]
@@ -1108,36 +1108,36 @@
    "id": "07",
    "name": "Illes Balears",
    "seats": 8,
-   "pctCounted": 99.25,
+   "pctCounted": 99.74,
    "parties": [
     {
      "id": "PP",
      "seats": 3,
-     "votes": 204326,
-     "pct": 34.56
+     "votes": 205235,
+     "pct": 34.55
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 162115,
-     "pct": 27.42
+     "votes": 162955,
+     "pct": 27.43
     },
     {
      "id": "Vox",
      "seats": 2,
-     "votes": 119795,
-     "pct": 20.26
+     "votes": 120306,
+     "pct": 20.25
     },
     {
      "id": "Sumar",
      "seats": 1,
-     "votes": 75446,
-     "pct": 12.76
+     "votes": 75908,
+     "pct": 12.78
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 15950,
+     "votes": 16022,
      "pct": 2.69
     }
    ]
@@ -1146,43 +1146,43 @@
    "id": "23",
    "name": "Jaén",
    "seats": 5,
-   "pctCounted": 99.34,
+   "pctCounted": 99.88,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 144832,
-     "pct": 36.42
+     "votes": 145467,
+     "pct": 36.38
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 135813,
-     "pct": 34.15
+     "votes": 136727,
+     "pct": 34.19
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 79717,
-     "pct": 20.04
+     "votes": 80225,
+     "pct": 20.06
     },
     {
      "id": "AA",
      "seats": 0,
-     "votes": 14748,
-     "pct": 3.7
+     "votes": 14783,
+     "pct": 3.69
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 7976,
+     "votes": 8000,
      "pct": 2
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 6405,
-     "pct": 1.61
+     "votes": 6426,
+     "pct": 1.6
     }
    ]
   },
@@ -1190,30 +1190,30 @@
    "id": "26",
    "name": "La Rioja",
    "seats": 4,
-   "pctCounted": 99.74,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 75404,
-     "pct": 39.17
+     "votes": 75654,
+     "pct": 39.19
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 70884,
+     "votes": 71070,
      "pct": 36.82
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 34010,
-     "pct": 17.66
+     "votes": 34072,
+     "pct": 17.65
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 4380,
+     "votes": 4387,
      "pct": 2.27
     }
    ]
@@ -1222,43 +1222,43 @@
    "id": "35",
    "name": "Las Palmas",
    "seats": 8,
-   "pctCounted": 90.13,
+   "pctCounted": 97.92,
    "parties": [
     {
      "id": "PSOE",
      "seats": 3,
-     "votes": 166803,
-     "pct": 28.85
+     "votes": 180068,
+     "pct": 28.86
     },
     {
      "id": "PP",
      "seats": 2,
-     "votes": 163278,
-     "pct": 28.24
+     "votes": 175315,
+     "pct": 28.1
     },
     {
      "id": "Vox",
      "seats": 2,
-     "votes": 109606,
-     "pct": 18.96
+     "votes": 119060,
+     "pct": 19.08
     },
     {
      "id": "CC",
      "seats": 1,
-     "votes": 63394,
-     "pct": 10.96
+     "votes": 68538,
+     "pct": 10.98
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 43452,
-     "pct": 7.51
+     "votes": 46579,
+     "pct": 7.46
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 16261,
-     "pct": 2.81
+     "votes": 17763,
+     "pct": 2.84
     }
    ]
   },
@@ -1266,37 +1266,37 @@
    "id": "24",
    "name": "León",
    "seats": 4,
-   "pctCounted": 97.67,
+   "pctCounted": 99.79,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 112753,
-     "pct": 39.61
+     "votes": 114895,
+     "pct": 39.64
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 104086,
-     "pct": 36.57
+     "votes": 105878,
+     "pct": 36.53
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 48190,
-     "pct": 16.93
+     "votes": 49115,
+     "pct": 16.94
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 5943,
+     "votes": 6034,
      "pct": 2.08
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 2982,
-     "pct": 1.04
+     "votes": 3047,
+     "pct": 1.05
     }
    ]
   },
@@ -1304,49 +1304,49 @@
    "id": "25",
    "name": "Lleida",
    "seats": 4,
-   "pctCounted": 98.03,
+   "pctCounted": 99.95,
    "parties": [
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 59262,
-     "pct": 27.41
+     "votes": 60244,
+     "pct": 27.38
     },
     {
      "id": "ERC",
      "seats": 1,
-     "votes": 50411,
-     "pct": 23.32
+     "votes": 51467,
+     "pct": 23.39
     },
     {
      "id": "PP",
      "seats": 1,
-     "votes": 37009,
-     "pct": 17.12
+     "votes": 37510,
+     "pct": 17.05
     },
     {
      "id": "Junts",
      "seats": 1,
-     "votes": 34260,
-     "pct": 15.85
+     "votes": 34823,
+     "pct": 15.83
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 22064,
-     "pct": 10.2
+     "votes": 22493,
+     "pct": 10.22
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 5394,
-     "pct": 2.49
+     "votes": 5517,
+     "pct": 2.5
     },
     {
      "id": "ALHORA",
      "seats": 0,
-     "votes": 2562,
-     "pct": 1.18
+     "votes": 2632,
+     "pct": 1.19
     }
    ]
   },
@@ -1354,31 +1354,31 @@
    "id": "27",
    "name": "Lugo",
    "seats": 4,
-   "pctCounted": 97.93,
+   "pctCounted": 99.21,
    "parties": [
     {
      "id": "PP",
      "seats": 3,
-     "votes": 100884,
-     "pct": 49.98
+     "votes": 102352,
+     "pct": 49.93
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 59953,
-     "pct": 29.7
+     "votes": 60982,
+     "pct": 29.75
     },
     {
      "id": "BNG",
      "seats": 0,
-     "votes": 23794,
-     "pct": 11.78
+     "votes": 24186,
+     "pct": 11.79
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 11230,
-     "pct": 5.56
+     "votes": 11395,
+     "pct": 5.55
     }
    ]
   },
@@ -1386,48 +1386,48 @@
    "id": "28",
    "name": "Madrid",
    "seats": 38,
-   "pctCounted": 98.66,
+   "pctCounted": 99.85,
    "parties": [
     {
      "id": "PP",
      "seats": 17,
-     "votes": 1639296,
-     "pct": 40.02
+     "votes": 1658733,
+     "pct": 40.05
     },
     {
      "id": "PSOE",
      "seats": 10,
-     "votes": 1033158,
-     "pct": 25.22
+     "votes": 1042990,
+     "pct": 25.18
     },
     {
      "id": "Vox",
      "seats": 6,
-     "votes": 660927,
-     "pct": 16.13
+     "votes": 668763,
+     "pct": 16.14
     },
     {
      "id": "Sumar",
      "seats": 5,
-     "votes": 507371,
-     "pct": 12.38
+     "votes": 513186,
+     "pct": 12.39
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 61221,
+     "votes": 61968,
      "pct": 1.49
     },
     {
      "id": "D21",
      "seats": 0,
-     "votes": 41354,
-     "pct": 1
+     "votes": 41840,
+     "pct": 1.01
     },
     {
      "id": "Podemos",
      "seats": 0,
-     "votes": 40965,
+     "votes": 41471,
      "pct": 1
     }
    ]
@@ -1436,42 +1436,42 @@
    "id": "29",
    "name": "Málaga",
    "seats": 11,
-   "pctCounted": 97.28,
+   "pctCounted": 99.69,
    "parties": [
     {
      "id": "PP",
      "seats": 4,
-     "votes": 327267,
-     "pct": 35.58
+     "votes": 332044,
+     "pct": 35.61
     },
     {
      "id": "PSOE",
      "seats": 3,
-     "votes": 216577,
-     "pct": 23.54
+     "votes": 219205,
+     "pct": 23.51
     },
     {
      "id": "Vox",
      "seats": 3,
-     "votes": 201777,
-     "pct": 21.93
+     "votes": 204379,
+     "pct": 21.92
     },
     {
      "id": "AA",
      "seats": 1,
-     "votes": 101805,
-     "pct": 11.06
+     "votes": 103238,
+     "pct": 11.07
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 26136,
+     "votes": 26548,
      "pct": 2.84
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 25203,
+     "votes": 25557,
      "pct": 2.74
     }
    ]
@@ -1480,30 +1480,30 @@
    "id": "52",
    "name": "Melilla",
    "seats": 1,
-   "pctCounted": 94.94,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 19465,
-     "pct": 49.9
+     "votes": 19990,
+     "pct": 50.01
     },
     {
      "id": "PP",
      "seats": 0,
-     "votes": 14958,
-     "pct": 38.35
+     "votes": 15308,
+     "pct": 38.29
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 3603,
-     "pct": 9.23
+     "votes": 3681,
+     "pct": 9.2
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 413,
+     "votes": 423,
      "pct": 1.05
     }
    ]
@@ -1512,36 +1512,36 @@
    "id": "30",
    "name": "Murcia",
    "seats": 10,
-   "pctCounted": 99.12,
+   "pctCounted": 99.76,
    "parties": [
     {
      "id": "PP",
      "seats": 4,
-     "votes": 349541,
-     "pct": 40.36
+     "votes": 351532,
+     "pct": 40.37
     },
     {
      "id": "PSOE",
      "seats": 3,
-     "votes": 227967,
+     "votes": 229160,
      "pct": 26.32
     },
     {
      "id": "Vox",
      "seats": 3,
-     "votes": 215864,
+     "votes": 216970,
      "pct": 24.92
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 31991,
+     "votes": 32180,
      "pct": 3.69
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 18733,
+     "votes": 18832,
      "pct": 2.16
     }
    ]
@@ -1550,43 +1550,43 @@
    "id": "31",
    "name": "Navarra",
    "seats": 5,
-   "pctCounted": 98.63,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 124077,
-     "pct": 31.59
+     "votes": 125518,
+     "pct": 31.69
     },
     {
      "id": "UPN",
      "seats": 2,
-     "votes": 117486,
-     "pct": 29.91
+     "votes": 118540,
+     "pct": 29.92
     },
     {
      "id": "EHBildu",
      "seats": 1,
-     "votes": 85289,
-     "pct": 21.71
+     "votes": 85558,
+     "pct": 21.6
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 31703,
-     "pct": 8.07
+     "votes": 32022,
+     "pct": 8.08
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 13698,
+     "votes": 13789,
      "pct": 3.48
     },
     {
      "id": "GBAI",
      "seats": 0,
-     "votes": 6077,
-     "pct": 1.54
+     "votes": 6090,
+     "pct": 1.53
     }
    ]
   },
@@ -1594,30 +1594,30 @@
    "id": "32",
    "name": "Ourense",
    "seats": 4,
-   "pctCounted": 99.64,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 3,
-     "votes": 96432,
-     "pct": 50.29
+     "votes": 96775,
+     "pct": 50.3
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 56333,
+     "votes": 56507,
      "pct": 29.37
     },
     {
      "id": "BNG",
      "seats": 0,
-     "votes": 22220,
+     "votes": 22282,
      "pct": 11.58
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 11029,
+     "votes": 11065,
      "pct": 5.75
     }
    ]
@@ -1664,37 +1664,37 @@
    "id": "36",
    "name": "Pontevedra",
    "seats": 7,
-   "pctCounted": 98.64,
+   "pctCounted": 99.46,
    "parties": [
     {
      "id": "PP",
      "seats": 3,
-     "votes": 237527,
-     "pct": 39.03
+     "votes": 239060,
+     "pct": 39.06
     },
     {
      "id": "PSOE",
      "seats": 3,
-     "votes": 193586,
-     "pct": 31.81
+     "votes": 194783,
+     "pct": 31.83
     },
     {
      "id": "BNG",
      "seats": 1,
-     "votes": 103974,
-     "pct": 17.08
+     "votes": 104599,
+     "pct": 17.09
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 42163,
-     "pct": 6.92
+     "votes": 42428,
+     "pct": 6.93
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 13040,
-     "pct": 2.14
+     "votes": 13084,
+     "pct": 2.13
     }
    ]
   },
@@ -1702,31 +1702,31 @@
    "id": "37",
    "name": "Salamanca",
    "seats": 4,
-   "pctCounted": 98.5,
+   "pctCounted": 99.3,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 99876,
-     "pct": 47.25
+     "votes": 100729,
+     "pct": 47.26
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 63288,
-     "pct": 29.94
+     "votes": 63795,
+     "pct": 29.93
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 36871,
+     "votes": 37176,
      "pct": 17.44
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 3762,
-     "pct": 1.77
+     "votes": 3802,
+     "pct": 1.78
     }
    ]
   },
@@ -1734,43 +1734,43 @@
    "id": "38",
    "name": "Santa Cruz de Tenerife",
    "seats": 7,
-   "pctCounted": 86.36,
+   "pctCounted": 96.82,
    "parties": [
     {
      "id": "PSOE",
      "seats": 3,
-     "votes": 156362,
-     "pct": 29.87
+     "votes": 172008,
+     "pct": 30
     },
     {
      "id": "PP",
      "seats": 2,
-     "votes": 156248,
-     "pct": 29.85
+     "votes": 170774,
+     "pct": 29.79
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 102185,
-     "pct": 19.52
+     "votes": 111431,
+     "pct": 19.43
     },
     {
      "id": "CC",
      "seats": 1,
-     "votes": 53051,
-     "pct": 10.13
+     "votes": 58042,
+     "pct": 10.12
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 26648,
-     "pct": 5.09
+     "votes": 29458,
+     "pct": 5.13
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 14388,
-     "pct": 2.74
+     "votes": 15661,
+     "pct": 2.73
     }
    ]
   },
@@ -1778,36 +1778,36 @@
    "id": "40",
    "name": "Segovia",
    "seats": 3,
-   "pctCounted": 98.74,
+   "pctCounted": 99.18,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 41087,
-     "pct": 43.65
+     "votes": 41262,
+     "pct": 43.64
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 29854,
-     "pct": 31.71
+     "votes": 30017,
+     "pct": 31.75
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 16678,
-     "pct": 17.71
+     "votes": 16725,
+     "pct": 17.69
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 2588,
+     "votes": 2598,
      "pct": 2.74
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 1086,
+     "votes": 1094,
      "pct": 1.15
     }
    ]
@@ -1816,42 +1816,42 @@
    "id": "41",
    "name": "Sevilla",
    "seats": 12,
-   "pctCounted": 98.42,
+   "pctCounted": 99.53,
    "parties": [
     {
      "id": "PP",
      "seats": 4,
-     "votes": 393375,
-     "pct": 31.94
+     "votes": 396954,
+     "pct": 31.92
     },
     {
      "id": "PSOE",
      "seats": 4,
-     "votes": 354807,
-     "pct": 28.81
+     "votes": 358140,
+     "pct": 28.8
     },
     {
      "id": "Vox",
      "seats": 2,
-     "votes": 207060,
-     "pct": 16.81
+     "votes": 209292,
+     "pct": 16.83
     },
     {
      "id": "AA",
      "seats": 2,
-     "votes": 178364,
+     "votes": 180169,
      "pct": 14.48
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 37506,
+     "votes": 37861,
      "pct": 3.04
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 32046,
+     "votes": 32399,
      "pct": 2.6
     }
    ]
@@ -1860,37 +1860,37 @@
    "id": "42",
    "name": "Soria",
    "seats": 2,
-   "pctCounted": 98.94,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 1,
-     "votes": 23544,
-     "pct": 44.39
+     "votes": 23794,
+     "pct": 44.41
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 17024,
+     "votes": 17191,
      "pct": 32.09
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 6058,
-     "pct": 11.42
+     "votes": 6107,
+     "pct": 11.39
     },
     {
      "id": "SY",
      "seats": 0,
-     "votes": 4206,
-     "pct": 7.93
+     "votes": 4248,
+     "pct": 7.92
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 742,
-     "pct": 1.39
+     "votes": 753,
+     "pct": 1.4
     }
    ]
   },
@@ -1898,48 +1898,48 @@
    "id": "43",
    "name": "Tarragona",
    "seats": 6,
-   "pctCounted": 99.16,
+   "pctCounted": 99.91,
    "parties": [
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 130425,
-     "pct": 29.44
+     "votes": 131470,
+     "pct": 29.46
     },
     {
      "id": "ERC",
      "seats": 2,
-     "votes": 95029,
-     "pct": 21.45
+     "votes": 95632,
+     "pct": 21.43
     },
     {
      "id": "PP",
      "seats": 1,
-     "votes": 69416,
+     "votes": 69884,
      "pct": 15.66
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 65235,
-     "pct": 14.72
+     "votes": 65765,
+     "pct": 14.73
     },
     {
      "id": "Junts",
      "seats": 0,
-     "votes": 40582,
-     "pct": 9.16
+     "votes": 40825,
+     "pct": 9.14
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 19046,
+     "votes": 19157,
      "pct": 4.29
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 9249,
+     "votes": 9310,
      "pct": 2.08
     }
    ]
@@ -1986,36 +1986,36 @@
    "id": "45",
    "name": "Toledo",
    "seats": 6,
-   "pctCounted": 99.22,
+   "pctCounted": 99.61,
    "parties": [
     {
      "id": "PP",
      "seats": 3,
-     "votes": 165088,
-     "pct": 37.62
+     "votes": 166227,
+     "pct": 37.64
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 139282,
-     "pct": 31.74
+     "votes": 140139,
+     "pct": 31.73
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 103828,
+     "votes": 104495,
      "pct": 23.66
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 12016,
+     "votes": 12078,
      "pct": 2.73
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 8030,
+     "votes": 8088,
      "pct": 1.83
     }
    ]
@@ -2024,36 +2024,36 @@
    "id": "46",
    "name": "Valencia/València",
    "seats": 16,
-   "pctCounted": 99.11,
+   "pctCounted": 99.87,
    "parties": [
     {
      "id": "PP",
      "seats": 6,
-     "votes": 527830,
+     "votes": 531146,
      "pct": 32.99
     },
     {
      "id": "PSOE",
      "seats": 5,
-     "votes": 422932,
-     "pct": 26.43
+     "votes": 425337,
+     "pct": 26.42
     },
     {
      "id": "Vox",
      "seats": 3,
-     "votes": 314840,
-     "pct": 19.67
+     "votes": 316796,
+     "pct": 19.68
     },
     {
      "id": "Compromis",
      "seats": 2,
-     "votes": 251922,
+     "votes": 253487,
      "pct": 15.74
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 33034,
+     "votes": 33244,
      "pct": 2.06
     }
    ]
@@ -2062,36 +2062,36 @@
    "id": "47",
    "name": "Valladolid",
    "seats": 5,
-   "pctCounted": 99.77,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 151317,
-     "pct": 43.66
+     "votes": 151515,
+     "pct": 43.63
     },
     {
      "id": "PSOE",
      "seats": 2,
-     "votes": 113740,
-     "pct": 32.82
+     "votes": 114075,
+     "pct": 32.84
     },
     {
      "id": "Vox",
      "seats": 1,
-     "votes": 55806,
+     "votes": 55915,
      "pct": 16.1
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 9638,
+     "votes": 9669,
      "pct": 2.78
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 3765,
+     "votes": 3778,
      "pct": 1.08
     }
    ]
@@ -2100,36 +2100,36 @@
    "id": "49",
    "name": "Zamora",
    "seats": 3,
-   "pctCounted": 99.44,
+   "pctCounted": 100,
    "parties": [
     {
      "id": "PP",
      "seats": 2,
-     "votes": 47390,
-     "pct": 44.37
+     "votes": 47724,
+     "pct": 44.47
     },
     {
      "id": "PSOE",
      "seats": 1,
-     "votes": 34839,
-     "pct": 32.62
+     "votes": 35018,
+     "pct": 32.63
     },
     {
      "id": "Vox",
      "seats": 0,
-     "votes": 18521,
-     "pct": 17.34
+     "votes": 18601,
+     "pct": 17.33
     },
     {
      "id": "Sumar",
      "seats": 0,
-     "votes": 1823,
+     "votes": 1830,
      "pct": 1.7
     },
     {
      "id": "SALF",
      "seats": 0,
-     "votes": 1160,
+     "votes": 1166,
      "pct": 1.08
     }
    ]
