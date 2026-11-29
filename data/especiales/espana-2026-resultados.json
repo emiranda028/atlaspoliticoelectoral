@@ -1,0 +1,97 @@
+{
+ "updatedAt": "2026-11-29T21:09:00+01:00",
+ "source": {
+  "label": "Ministerio del Interior · resultados.29neleccionesgenerales.com (carga manual)",
+  "url": "https://resultados.29neleccionesgenerales.com/escrutinio/congreso"
+ },
+ "pctCounted": 8.55,
+ "turnout": 78.43,
+ "parties": [
+  {
+   "id": "PP",
+   "votes": 882617,
+   "pct": 30.16,
+   "seats": 127
+  },
+  {
+   "id": "PSOE",
+   "votes": 895540,
+   "pct": 30.6,
+   "seats": 113
+  },
+  {
+   "id": "Vox",
+   "votes": 406179,
+   "pct": 13.88,
+   "seats": 47
+  },
+  {
+   "id": "ERC",
+   "votes": 62846,
+   "pct": 2.14,
+   "seats": 11
+  },
+  {
+   "id": "Sumar",
+   "votes": 100626,
+   "pct": 3.43,
+   "seats": 10
+  },
+  {
+   "id": "EHBildu",
+   "votes": 196897,
+   "pct": 6.72,
+   "seats": 8
+  },
+  {
+   "id": "Junts",
+   "votes": 34326,
+   "pct": 1.17,
+   "seats": 5
+  },
+  {
+   "id": "AA",
+   "votes": 37164,
+   "pct": 1.27,
+   "seats": 4
+  },
+  {
+   "id": "PNV",
+   "votes": 115638,
+   "pct": 3.95,
+   "seats": 3
+  },
+  {
+   "id": "Compromis",
+   "name": "Compromís-EUPV-Podem-ERPV",
+   "votes": 34869,
+   "pct": 1.19,
+   "seats": 3
+  },
+  {
+   "id": "BNG",
+   "votes": 33215,
+   "pct": 1.13,
+   "seats": 2
+  },
+  {
+   "id": "UPN",
+   "name": "UPN-PP",
+   "votes": 10001,
+   "pct": 0.34,
+   "seats": 1
+  },
+  {
+   "id": "SALF",
+   "votes": 35591,
+   "pct": 1.21,
+   "seats": 0
+  },
+  {
+   "id": "Podemos",
+   "votes": 8602,
+   "pct": 0.29,
+   "seats": 0
+  }
+ ]
+}
