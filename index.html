@@ -5685,6 +5685,7 @@
   .es-map-svg path:hover { opacity: .8; }
   .es-can-box { fill: none; stroke: var(--line); stroke-dasharray: 4 3; }
   .es-labels text { paint-order: stroke; stroke-width: 2.5px; pointer-events: none; font-family: 'Inter', sans-serif; font-weight: 700; }
+  .es-lbl-name { font-size: 10.5px; font-weight: 600; letter-spacing: .01em; }
   .es-lbl-pct { font-size: 15px; } .es-lbl-pct.is-sm { font-size: 11px; } .es-lbl-party { font-size: 10px; font-weight: 600; }
   .es-map-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; font-size: 13px; color: var(--ink-soft); }
   .es-map-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
@@ -36393,6 +36394,8 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       </div>`;
     }).join('');
   }
+  const ES_PROV_SHORT = { '01': 'Álava', '03': 'Alicante', '07': 'Baleares', '12': 'Castellón', '13': 'C. Real', '20': 'Gipuzkoa', '35': 'Las Palmas', '38': 'Tenerife', '46': 'Valencia', '48': 'Bizkaia', '51': 'Ceuta', '52': 'Melilla' };
+  const esProvLabel = (id, name) => ES_PROV_SHORT[id] || String(name || '').split('/')[0];
   function renderEsMap(o) {
     o = o || {};
     const host = document.getElementById(o.host || 'es-map'); const es = live.espana, R = o.R || live.esRes;
@@ -36420,12 +36423,13 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       const dim = out || (mode === 'change' && !inf.changed);
       const col = dim ? '#0B1628' : '#fff', stroke = dim ? 'rgba(255,255,255,.85)' : 'rgba(0,0,0,.35)';
       if (out) {
-        const lx = id === '51' ? cx - 30 : id === '52' ? cx + 30 : cx, ly = id === '07' ? bb.y + bb.height + 14 : id === '35' || id === '38' ? bb.y - 6 : cy + 4;
-        g.insertAdjacentHTML('beforeend', `<text x="${lx}" y="${ly}" text-anchor="middle" style="fill:${col};stroke:${stroke}" class="es-lbl-pct is-sm">${esc(esProvShort(inf.win.id, es))} ${Math.round(inf.win.pct)}%</text>`);
+        const lx = id === '51' ? cx - 30 : id === '52' ? cx + 30 : cx, ly = id === '07' ? bb.y + bb.height + 14 : id === '35' || id === '38' ? bb.y + bb.height + 14 : cy + 4;
+        g.insertAdjacentHTML('beforeend', `<text x="${lx}" y="${ly}" text-anchor="middle" style="fill:${col};stroke:${stroke}" class="es-lbl-pct is-sm">${esc(esProvLabel(id, pr.name))}: ${esc(esProvShort(inf.win.id, es))} ${Math.round(inf.win.pct)}%</text>`);
         return;
       }
-      g.insertAdjacentHTML('beforeend', `<text x="${cx}" y="${small ? cy + 3 : cy - 4}" text-anchor="middle" style="fill:${col};stroke:${stroke}" class="es-lbl-pct ${small ? 'is-sm' : ''}">${Math.round(inf.win.pct)}%</text>`
-        + (small ? '' : `<text x="${cx}" y="${cy + 11}" text-anchor="middle" style="fill:${col};stroke:${stroke}" class="es-lbl-party">${esc(esProvShort(inf.win.id, es))}</text>`));
+      g.insertAdjacentHTML('beforeend', `<text x="${cx}" y="${small ? cy - 5 : cy - 15}" text-anchor="middle" style="fill:${col};stroke:${stroke}" class="es-lbl-name">${esc(esProvLabel(id, pr.name))}</text>`
+        + `<text x="${cx}" y="${small ? cy + 7 : cy + 1}" text-anchor="middle" style="fill:${col};stroke:${stroke}" class="es-lbl-pct ${small ? 'is-sm' : ''}">${Math.round(inf.win.pct)}%</text>`
+        + (small ? '' : `<text x="${cx}" y="${cy + 14}" text-anchor="middle" style="fill:${col};stroke:${stroke}" class="es-lbl-party">${esc(esProvShort(inf.win.id, es))}</text>`));
     });
     const show = (ev, id) => {
       const pr = byId[id]; if (!pr) return; const inf = esProvInfo(pr, ref);
