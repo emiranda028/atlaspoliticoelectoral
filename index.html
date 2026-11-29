@@ -34307,14 +34307,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       provLive ? `<b>El mapa cambia de color.</b> ${flips} de ${live.esRes.provinces.length} provincias tienen otro ganador que en 2023.` : (Object.keys(wins23).length ? `<b>El punto de partida.</b> En 2023 ${Object.entries(wins23).sort((a, b) => b[1] - a[1]).map(([id, n]) => `${esc(esProvShort(id === 'Sumar' ? 'SUMAR23' : id, es))} ganó en ${n}`).join(', ')} de las 52 provincias. El mapa muestra ese reparto hasta que llegue el escrutinio.` : ''),
       `<b>Cuándo hay datos.</b> El Interior publica el escrutinio provisional desde las 21:00 de Madrid (17:00 en la Argentina); el definitivo lo hacen las juntas electorales desde el miércoles.`,
     ].filter(Boolean);
-    el.hidden = false; el.classList.add('is-es');
-    el.innerHTML = `
-      <div class="nh-head">
-        <div><span class="nh-kicker"><span class="live-dot"></span>${has ? 'Escrutinio en vivo' : ph.id === 'voting' ? 'Hoy se vota' : 'Cerraron las urnas · resultados desde las 17:00 (ARG)'}</span>
-          <h2>${flagOf('ESP', 'fi-md')} España elige su Congreso</h2>
-          <div class="nh-sub">${has ? `<b>${esc(esResStatus())}</b> · Ministerio del Interior, escrutinio provisional · se actualiza solo` : `${esTurnoutLine(es) || 'Cierre de urnas: 20:00 de Madrid (16:00 en la Argentina)'} · primeros resultados a las 21:00 de Madrid (17:00 en la Argentina)`}</div></div>
-        <a class="nh-cta" href="#espana" onclick="${go(has ? 'es-sec-resultados' : 'es-sec-calc')}">Todo el especial →</a>
-      </div>
+    const TOP = `
       <div class="nh-es-top">
         ${PR ? `<div class="nh-card nh-es-map">
           <div class="es-map-head"><h3>${provLive ? 'Provincia por provincia' : 'El mapa de partida: así votó cada provincia en 2023'}</h3>
@@ -34323,16 +34316,26 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
           ${provLive ? '' : '<p class="poll-src">Referencia: generales del 23 de julio de 2023. Cuando llegue el escrutinio provincial de 2026, el mapa pasa a mostrarlo y a compararlo con estos datos.</p>'}
         </div>` : ''}
         <div class="nh-card nh-es-keys"><h3>${has ? 'Las claves del escrutinio' : 'Qué mirar esta noche'}</h3><ol>${keys.map(k => `<li>${k}</li>`).join('')}</ol></div>
-      </div>
+      </div>`;
+    const GRID = `
       <div class="nh-grid">
         <div class="nh-card">${chamberCard({ name: has ? 'Congreso de los Diputados · escrutinio' : 'Lo que proyectan las encuestas', total, term: has ? esResStatus() : `promedio de ${(es.polls || []).length} encuestas`, asOf: has ? esResStatus() : 'cierre de campaña', parties: ps, note: has ? 'cada punto es un escaño' : 'no es un resultado' }, 10)}</div>
         <div class="nh-card nh-pres">
-          <h3>${has ? 'Escaños por partido' : 'Promedio de encuestas'}</h3>
-          ${ps.slice(0, 6).map(p => `<div class="pbar"><div class="pbar-top"><span>${esc(p.party)} <small>${p.pct != null ? fmtPct(p.pct, 1) : p.pctAvg != null ? fmtPct(p.pctAvg, 1) : ''}</small></span><b>${p.seats}</b></div>
-            <div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(p.seats / need * 100, 100).toFixed(1)}%;background:${ES_PCOL[p.id] || leanColor(p.lean)}"></div></div></div>`).join('')}
+          <h3>${has ? 'Votos y escaños por partido' : 'Promedio de encuestas'}</h3>
+          ${(has ? ps : ps.slice(0, 6)).map(p => { const o23 = has && ((es.results2023 || {}).parties || []).find(x => x.party === p.id); const dd = o23 && !ES_NOCOMP.has(p.id) ? p.seats - o23.seats : null; return `<div class="pbar"><div class="pbar-top"><span>${esc(p.party)} <small>${p.pct != null ? fmtPct(p.pct, 2) : p.pctAvg != null ? fmtPct(p.pctAvg, 1) : ''}</small></span><b>${p.seats}${dd != null ? ` <small class="muted">(${o23.seats} en 2023 ${dd > 0 ? '▲' + dd : dd < 0 ? '▼' + (-dd) : '='})</small>` : ''}</b></div>
+            <div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(p.seats / need * 100, 100).toFixed(1)}%;background:${ES_PCOL[p.id] || leanColor(p.lean)}"></div></div></div>`; }).join('')}
           <div class="nh-mini">${combos.map(([l, n]) => `<span>${esc(l)}: <b>${n}</b> ${n >= need ? '✔' : `(faltan ${need - n})`}</span>`).join('')}</div>
         </div>
+      </div>`;
+    el.hidden = false; el.classList.add('is-es');
+    el.innerHTML = `
+      <div class="nh-head">
+        <div><span class="nh-kicker"><span class="live-dot"></span>${has ? 'Escrutinio en vivo' : ph.id === 'voting' ? 'Hoy se vota' : 'Cerraron las urnas · resultados desde las 17:00 (ARG)'}</span>
+          <h2>${flagOf('ESP', 'fi-md')} España elige su Congreso</h2>
+          <div class="nh-sub">${has ? `<b>${esc(esResStatus())}</b> · Ministerio del Interior, escrutinio provisional · se actualiza solo` : `${esTurnoutLine(es) || 'Cierre de urnas: 20:00 de Madrid (16:00 en la Argentina)'} · primeros resultados a las 21:00 de Madrid (17:00 en la Argentina)`}</div></div>
+        <a class="nh-cta" href="#espana" onclick="${go(has ? 'es-sec-resultados' : 'es-sec-calc')}">Todo el especial →</a>
       </div>
+      ${has ? GRID + TOP : TOP + GRID}
       ${PR ? `<div class="nh-card"><div class="es-map-head"><h3>Las 52 provincias, una por una</h3><span class="muted">${provLive ? 'escrutinio de 2026 y diferencia con 2023' : 'resultado de 2023 (referencia)'}</span></div>
         <div class="es-prov-res" id="esh-prov-res">${esProvCardsHTML(es, PR)}</div></div>` : ''}`;
     wireHemicycleHover(el);
