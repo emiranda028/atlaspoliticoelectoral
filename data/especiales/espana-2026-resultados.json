@@ -1,100 +1,100 @@
 {
- "updatedAt": "2026-11-29T22:03:00+01:00",
+ "updatedAt": "2026-11-29T22:06:00+01:00",
  "source": {
   "label": "Ministerio del Interior · resultados.29neleccionesgenerales.com",
   "url": "https://resultados.29neleccionesgenerales.com/escrutinio/congreso"
  },
- "pctCounted": 62.4,
- "turnout": 79.41,
+ "pctCounted": 65.12,
+ "turnout": 79.44,
  "parties": [
   {
    "id": "PP",
-   "votes": 5622805,
-   "pct": 31.89,
+   "votes": 5878624,
+   "pct": 31.94,
    "seats": 134
   },
   {
    "id": "PSOE",
-   "votes": 5195793,
-   "pct": 29.47,
+   "votes": 5417659,
+   "pct": 29.43,
    "seats": 117
   },
   {
    "id": "Vox",
-   "votes": 2760975,
-   "pct": 15.66,
+   "votes": 2886803,
+   "pct": 15.68,
    "seats": 50
   },
   {
    "id": "ERC",
-   "votes": 564933,
-   "pct": 3.2,
+   "votes": 592469,
+   "pct": 3.21,
    "seats": 11
   },
   {
    "id": "Sumar",
-   "votes": 825825,
-   "pct": 4.68,
+   "votes": 869745,
+   "pct": 4.72,
    "seats": 10
   },
   {
    "id": "EHBildu",
-   "votes": 451111,
-   "pct": 2.55,
+   "votes": 457466,
+   "pct": 2.48,
    "seats": 7
   },
   {
    "id": "Junts",
-   "votes": 287255,
-   "pct": 1.62,
+   "votes": 301631,
+   "pct": 1.63,
    "seats": 5
   },
   {
    "id": "AA",
-   "votes": 343179,
-   "pct": 1.94,
+   "votes": 359762,
+   "pct": 1.95,
    "seats": 4
   },
   {
    "id": "Compromis",
-   "votes": 265841,
+   "votes": 277005,
    "pct": 1.5,
    "seats": 3
   },
   {
    "id": "PNV",
-   "votes": 234767,
-   "pct": 1.33,
+   "votes": 237153,
+   "pct": 1.28,
    "seats": 3
   },
   {
    "id": "BNG",
-   "votes": 185487,
-   "pct": 1.05,
+   "votes": 193113,
+   "pct": 1.04,
    "seats": 2
   },
   {
    "id": "UPN",
-   "votes": 81392,
+   "votes": 84671,
    "pct": 0.46,
    "seats": 2
   },
   {
    "id": "CC",
-   "votes": 10579,
+   "votes": 12561,
    "pct": 0.06,
    "seats": 2
   },
   {
    "id": "SALF",
-   "votes": 269962,
+   "votes": 282915,
    "pct": 1.53,
    "seats": 0
   },
   {
    "id": "Podemos",
-   "votes": 52684,
-   "pct": 0.29,
+   "votes": 55407,
+   "pct": 0.3,
    "seats": 0
   }
  ],
