@@ -33324,7 +33324,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       <div class="next-card-title">${flagOf('ESP')} España elige su Congreso</div>
       <div class="next-card-sub">Sánchez adelantó las generales: se eligen los 350 diputados y hacen falta 176 para la mayoría absoluta.</div>
       ${top.length ? `<div class="nc-res">${top.map(l => `<div class="nc-row"><span>${esc(l.short || l.id)} <small>${l.pctAvg != null ? fmtPct(l.pctAvg, 1) : ''}</small></span><b>${Math.round(l.avg)} <small>escaños</small></b><div class="nc-track"><div style="width:${Math.min(l.avg / 176 * 100, 100)}%;background:${COL[l.id] || '#C9D2E0'}"></div></div></div>`).join('')}</div>
-      <div class="next-card-sub">Promedio de ${n} encuestas${right ? ` · PP + Vox: <b>${right}</b> escaños (${right >= 176 ? 'superan' : 'no llegan a'} los 176)` : ''}</div>` : ''}
+      <div class="next-card-sub">Promedio de ${n} encuestas${right ? ` · PP + Vox: <b>${right}</b> escaños (${right >= 176 ? 'alcanzan' : 'no llegan a'} los 176)` : ''}</div>` : ''}
       ${countdownHTML(ph.target, 'Hoy se vota')}
       <a class="next-card-cta" href="#espana" onclick="return window.__atlasGoTo('espana')">Abrir el especial España 2026 <span aria-hidden="true">→</span></a>`;
   }
@@ -34301,8 +34301,8 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     const flips = provLive ? live.esRes.provinces.filter(pr => esProvInfo(pr).changed).length : null;
     const pv = sum(['PP', 'Vox']);
     const keys = [
-      `<b>La cifra mágica es ${need}.</b> ${has ? `Con el escrutinio actual, PP + Vox suman <b>${pv}</b> ${pv >= need ? 'y superan la mayoría absoluta' : `y les faltan ${need - pv}`}; el bloque que invistió a Sánchez en 2023 suma <b>${inv}</b>.` : `El promedio de ${(es.polls || []).length} encuestas daba a PP + Vox <b>${pv}</b> escaños (${pv >= need ? 'por encima' : 'por debajo'} de la mayoría) y al bloque de la investidura de 2023, <b>${inv}</b>.`}`,
-      ta ? `<b>Participación en alza.</b> A las ${esc(ta.time)} había votado el <b>${fmtPct(ta.pct, 2)}</b>, ${String(ta.diff).replace('.', ',')} puntos más que a la misma hora de 2023 (dato oficial del Interior).` : '',
+      `<b>La cifra mágica es ${need}.</b> ${has ? `Con el escrutinio actual, PP + Vox suman <b>${pv}</b> ${pv >= need ? 'y alcanzan la mayoría absoluta' : `y les faltan ${need - pv}`}; el bloque que invistió a Sánchez en 2023 suma <b>${inv}</b>.` : `El promedio de ${(es.polls || []).length} encuestas daba a PP + Vox <b>${pv}</b> escaños (${pv >= need ? 'por encima' : 'por debajo'} de la mayoría) y al bloque de la investidura de 2023, <b>${inv}</b>.`}`,
+      ta ? `<b>Participación ${ta.diff >= 0 ? 'en alza' : 'en baja'}.</b> A las ${esc(ta.time)} había votado el <b>${fmtPct(ta.pct, 2)}</b>, ${String(Math.abs(ta.diff)).replace('.', ',')} puntos ${ta.diff >= 0 ? 'más' : 'menos'} que a la misma hora de 2023 (avance oficial del Interior).` : '',
       `<b>Dónde se definen los últimos escaños.</b> ${small} provincias eligen 5 diputados o menos (${smallSeats} en total): ahí el reparto favorece a los partidos grandes y un puñado de votos mueve un escaño. Madrid y Barcelona, en cambio, reparten ${mb}.`,
       provLive ? `<b>El mapa cambia de color.</b> ${flips} de ${live.esRes.provinces.length} provincias tienen otro ganador que en 2023.` : (Object.keys(wins23).length ? `<b>El punto de partida.</b> En 2023 ${Object.entries(wins23).sort((a, b) => b[1] - a[1]).map(([id, n]) => `${esc(esProvShort(id === 'Sumar' ? 'SUMAR23' : id, es))} ganó en ${n}`).join(', ')} de las 52 provincias. El mapa muestra ese reparto hasta que llegue el escrutinio.` : ''),
       `<b>Cuándo hay datos.</b> El Interior publica el escrutinio provisional desde las 21:00 de Madrid (17:00 en la Argentina); el definitivo lo hacen las juntas electorales desde el miércoles.`,
@@ -36281,15 +36281,15 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     const final = R.pctCounted >= 100;
     return `<section class="esp-sec es-live" id="es-sec-resultados">
       <div class="esp-sec-head"><span class="kicker">${final ? 'Resultado' : 'En vivo'} · Escrutinio ${final ? 'provisional completo' : 'provisional'}</span>
-        <h3>${final ? 'Así queda el Congreso' : 'El Congreso, escaño por escaño'}</h3>
-        <p>${final ? 'Reparto de los 350 escaños con el 100% escrutado.' : `Se actualiza solo a medida que avanza el conteo. Con el ${fmtPct(R.pctCounted, 1)} escrutado los escaños todavía pueden moverse, sobre todo en las provincias más chicas.`} Es el escrutinio provisional del Ministerio del Interior: el definitivo lo hacen las juntas electorales a partir del miércoles.</p></div>
+        <h3>${final ? 'Así queda el Congreso con el escrutinio provisional' : 'El Congreso, escaño por escaño'}</h3>
+        <p>${final ? 'Reparto de los 350 escaños con el 100% escrutado. Falta sumar el voto de los españoles en el exterior (CERA), que se cuenta en el escrutinio general desde el miércoles y puede mover algún escaño.' : `Se actualiza solo a medida que avanza el conteo. Con el ${fmtPct(R.pctCounted, 1)} escrutado los escaños todavía pueden moverse, sobre todo en las provincias más chicas.`} Es el escrutinio provisional del Ministerio del Interior: el definitivo lo hacen las juntas electorales a partir del miércoles.</p></div>
       <div class="es-live-progress">
         <div><span>Escrutado</span><b>${fmtPct(R.pctCounted, 2)}</b><div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(R.pctCounted, 100)}%;background:#AA151B"></div></div></div>
-        ${R.turnout != null ? `<div><span>Participación</span><b>${fmtPct(R.turnout, 2)}</b><small>${es.results2023 && es.results2023.turnout ? `${R.turnout >= es.results2023.turnout ? '+' : ''}${(R.turnout - es.results2023.turnout).toFixed(2).replace('.', ',')} p.p. contra 2023` : ''}</small></div>` : ''}
+        ${R.turnout != null ? `<div><span>Participación</span><b>${fmtPct(R.turnout, 2)}</b><small>sin el voto del exterior (CERA)</small></div>` : ''}
         <div><span>Escaños asignados</span><b>${seated} de ${total}</b></div>
       </div>
       <div class="race-grid">
-        <div class="il-knesset">${chamberCard({ name: 'Congreso de los Diputados · XVI Legislatura', total, term: final ? 'resultado provisional' : 'proyección con el escrutinio en curso', asOf: esResStatus(), parties: ps, note: 'cada punto es un escaño' }, 12)}</div>
+        <div class="il-knesset">${chamberCard({ name: 'Congreso de los Diputados · XVI Legislatura', total, term: final ? 'resultado provisional' : 'reparto provisional con el escrutinio en curso', asOf: esResStatus(), parties: ps, note: 'cada punto es un escaño' }, 12)}</div>
         <div class="poll-box">
           <h4>Votos y escaños por partido</h4>
           <div class="muted">Entre paréntesis, escaños de 2023</div>
@@ -36339,16 +36339,16 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     return R.provinces.slice().sort((a, b) => (b.seats || 0) - (a.seats || 0) || String(a.name).localeCompare(String(b.name))).map(pr => {
       const { ps, prev, win, win23, changed } = esProvInfo(pr, ref);
       const seatsP = ps.filter(p => p.seats > 0).sort((a, b) => b.seats - a.seats);
-      const badge = !win ? '' : ref ? `<span class="es-badge">En 2023 ganó ${esc(esProvShort(win.id, es))}</span>` : !win23 ? `<span class="es-badge">Gana ${esc(esProvShort(win.id, es))}</span>`
-        : changed ? `<span class="es-badge is-flip" style="background:${esPCol(win.id, es)}">Gana ${esc(esProvShort(win.id, es))} · antes ${esc(esProvShort(win23.id, es))}</span>`
-        : `<span class="es-badge">${esc(esProvShort(win.id, es))} repite</span>`;
+      const badge = !win ? '' : ref ? `<span class="es-badge">En 2023 ganó ${esc(esProvShort(win.id, es))}</span>` : !win23 ? `<span class="es-badge">Más votado: ${esc(esProvShort(win.id, es))}</span>`
+        : changed ? `<span class="es-badge is-flip" style="background:${esPCol(win.id, es)}">Más votado: ${esc(esProvShort(win.id, es))} (en 2023, ${esc(esProvShort(win23.id, es))})</span>`
+        : `<span class="es-badge">Más votado: ${esc(esProvShort(win.id, es))}, como en 2023</span>`;
       return `<div class="es-pcard" data-prov="${esc(pr.id)}" style="border-top-color:${win ? esPCol(win.id, es) : 'var(--line)'}">
         <div class="es-pcard-head"><b>${esc(pr.name)}</b><span>${pr.seats || ''} esc. · ${ref ? 'resultado 2023' : pr.pctCounted != null ? fmtPct(pr.pctCounted, 1) + ' escrutado' : ''}</span></div>
         ${badge}
         <div class="es-pcard-seats">${seatsP.map(p => { const o = prev && prev.parties && prev.parties[p.id]; const d = o && !ES_NOCOMP.has(p.id) ? p.seats - (o.seats || 0) : null;
           return `<span class="es-seat"><i style="background:${esPCol(p.id, es)}"></i>${esc(esProvShort(p.id, es))} <b>${p.seats}</b>${d ? `<small class="${d > 0 ? 'up' : 'down'}">${d > 0 ? '+' : ''}${d}</small>` : ''}</span>`; }).join('') || '<span class="muted">sin escaños asignados todavía</span>'}</div>
         <div class="es-pcard-pct">${ps.slice(0, 4).map(p => { const o = prev && prev.parties && prev.parties[p.id]; const d = o && o.pct != null && !ES_NOCOMP.has(p.id) ? p.pct - o.pct : null;
-          return `<div><span>${esc(esProvShort(p.id, es))}</span><b>${fmtPct(p.pct, 1)}</b><small class="${d == null ? '' : d >= 0 ? 'up' : 'down'}">${d == null ? (o || !prev ? '' : 'nuevo') : (d >= 0 ? '+' : '') + d.toFixed(1).replace('.', ',') + ' p.p.'}</small></div>`; }).join('')}</div>
+          return `<div><span>${esc(esProvShort(p.id, es))}</span><b>${fmtPct(p.pct, 1)}</b><small class="${d == null ? '' : d >= 0 ? 'up' : 'down'}">${d == null ? (o || !prev || ES_NOCOMP.has(p.id) ? '' : 'nuevo') : (d >= 0 ? '+' : '') + d.toFixed(1).replace('.', ',') + ' p.p.'}</small></div>`; }).join('')}</div>
       </div>`;
     }).join('');
   }
@@ -36425,7 +36425,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       <div class="next-card-kicker"><span class="live-dot" style="background:#F1BF00"></span>${final ? 'Elecciones generales · resultado provisional' : 'En vivo · ' + esc(esResStatus())}</div>
       <div class="next-card-title">${flagOf('ESP')} España: ${final ? 'así queda el Congreso' : 'el escrutinio, en vivo'}</div>
       <div class="nc-res">${ps.map(p => `<div class="nc-row"><span>${esc(p.party)} <small>${p.pct != null ? fmtPct(p.pct, 1) : ''}</small></span><b>${p.seats} <small>escaños</small></b><div class="nc-track"><div style="width:${Math.min(p.seats / need * 100, 100)}%;background:${COL[p.id] || leanColor(p.lean)}"></div></div></div>`).join('')}</div>
-      <div class="next-card-sub">PP + Vox: <b>${pv}</b> escaños (${pv >= need ? 'superan' : 'no llegan a'} los ${need})${R.turnout != null ? ` · participación ${fmtPct(R.turnout, 1)}` : ''}</div>
+      <div class="next-card-sub">PP + Vox: <b>${pv}</b> escaños (${pv >= need ? 'alcanzan' : 'no llegan a'} los ${need})${R.turnout != null ? ` · participación ${fmtPct(R.turnout, 1)}` : ''}</div>
       <a class="next-card-cta" href="#espana" onclick="return window.__atlasGoTo('espana')">Ver el Congreso escaño por escaño <span aria-hidden="true">→</span></a>`;
   }
   function esPhase(es, now = new Date()) {

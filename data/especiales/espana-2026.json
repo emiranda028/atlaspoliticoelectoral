@@ -46,7 +46,7 @@
   "name": "XV Legislatura",
   "total": 350,
   "term": "2023–2026",
-  "asOf": "al disolverse (oct 2026)",
+  "asOf": "momento de la disolución (octubre de 2026)",
   "parties": [
    {
     "party": "PP",
@@ -364,7 +364,7 @@
    "leader": "Alberto Núñez Feijóo",
    "lean": "center-right",
    "bloc": "oposicion",
-   "desc": "Ganó en votos y bancas en 2023 (137) pero no logró la investidura. Llega primero en todas las encuestas y apuesta a sumar mayoría con Vox.",
+   "desc": "Ganó en votos y escaños en 2023 (137) pero no logró la investidura. Llega primero en 20 de las 23 encuestas y apuesta a sumar mayoría con Vox.",
    "wiki": "Alberto_Núñez_Feijóo"
   },
   {
@@ -384,7 +384,7 @@
    "leader": "Santiago Abascal",
    "lean": "far-right",
    "bloc": "oposicion",
-   "desc": "Derecha radical. Sacó 33 bancas en 2023 y las encuestas la ubican cerca del 19 %, con más de 60 diputados. Es el aliado ideológico de Milei en España.",
+   "desc": "Derecha radical. Sacó 33 escaños en 2023 y las encuestas la ubican cerca del 19 %, con más de 60 diputados.",
    "wiki": "Santiago_Abascal"
   },
   {
@@ -504,7 +504,7 @@
    "leader": "Alvise Pérez",
    "lean": "far-right",
    "bloc": "oposicion",
-   "desc": "Plataforma populista del agitador Alvise Pérez, que obtuvo tres eurodiputados en 2024. Alvise encabeza la lista por Madrid; las encuestas lo ubican cerca del 2 %, sin bancas.",
+   "desc": "Plataforma de Alvise Pérez, que obtuvo tres eurodiputados en 2024. Alvise encabeza la lista por Madrid; las encuestas lo ubican cerca del 2 %, sin escaños.",
    "wiki": "Alvise_Pérez"
   }
  ],
