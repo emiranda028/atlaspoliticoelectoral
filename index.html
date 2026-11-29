@@ -5688,20 +5688,20 @@
   .es-lbl-pct { font-size: 15px; } .es-lbl-pct.is-sm { font-size: 11px; } .es-lbl-party { font-size: 10px; font-weight: 600; }
   .es-map-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; font-size: 13px; color: var(--ink-soft); }
   .es-map-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
-  .es-prov-res { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin-top: 16px; }
-  .es-pcard { background: var(--paper, #fff); border: 1px solid var(--line); border-top: 4px solid; border-radius: 10px; padding: 10px 12px; display: grid; gap: 7px; font-size: 13px; transition: box-shadow .2s; }
+  .es-prov-res { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; margin-top: 16px; }
+  .es-pcard { min-width: 0; overflow: hidden; background: var(--paper, #fff); border: 1px solid var(--line); border-top: 4px solid; border-radius: 10px; padding: 10px 12px; display: grid; gap: 7px; font-size: 13px; transition: box-shadow .2s; }
   .es-pcard.is-hl { box-shadow: 0 0 0 3px var(--accent); }
-  .es-pcard-head { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .es-pcard-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; align-items: baseline; }
   .es-pcard-head b { font-family: 'Newsreader', Georgia, serif; font-size: 16px; }
-  .es-pcard-head span { color: var(--muted); font-size: 11px; text-align: right; }
-  .es-badge { justify-self: start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--paper-2, #F1EEE8); color: var(--ink-soft); }
+  .es-pcard-head span { color: var(--muted); font-size: 11px; }
+  .es-badge { justify-self: start; max-width: 100%; white-space: normal; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--paper-2, #F1EEE8); color: var(--ink-soft); }
   .es-badge.is-flip { color: #fff; }
   .es-pcard-seats { display: flex; flex-wrap: wrap; gap: 4px 10px; }
   .es-seat i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; }
   .es-seat small, .es-pcard-pct small { font-size: 10px; margin-left: 3px; color: var(--muted); white-space: nowrap; }
   .es-pcard small.up { color: #1F7A5A; } .es-pcard small.down { color: #B42318; }
-  .es-pcard-pct { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3px 10px; }
-  .es-pcard-pct div { display: flex; gap: 4px; align-items: baseline; } .es-pcard-pct span { flex: 1; color: var(--ink-soft); }
+  .es-pcard-pct { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 10px; }
+  .es-pcard-pct div { display: flex; flex-wrap: wrap; gap: 0 4px; align-items: baseline; min-width: 0; } .es-pcard-pct span { flex: 1 1 auto; color: var(--ink-soft); } .es-pcard-pct small { flex-basis: 100%; margin-left: 0 !important; }
   .hemicycle circle { transition: opacity .15s; }
   .hemicycle.is-dimmed circle:not(.is-hl) { opacity: .15; }
   .hemicycle-total {
@@ -7635,6 +7635,19 @@
   .night-home.is-es .nh-kicker { color: #FFD54A; }
   .night-home.is-es .nh-card .chamber-card { border: 0; padding: 0; box-shadow: none; }
   .nh-es-map .es-map-head { margin-top: 0; }
+  .es-totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; }
+  .es-totals > div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; display: grid; gap: 2px; }
+  .es-totals span { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+  .es-totals b { font-family: var(--font-mono, monospace); font-size: 17px; color: var(--ink); }
+  .es-totals small { font-size: 11px; color: var(--muted); font-weight: 500; }
+  .es-src-line { margin: 0; font-size: 13px; color: var(--ink-soft); background: #FFF7E6; border: 1px solid #F5D9A8; border-radius: 10px; padding: 9px 12px; }
+  .es-prow { display: flex; gap: 10px; align-items: center; }
+  .es-prow-main { flex: 1; min-width: 0; }
+  .es-prow .pbar-top span { line-height: 1.25; }
+  .es-adopt .esp-hero, .es-adopt .esp-nav, .es-adopt #es-sec-resultados, .es-adopt #es-sec-calc { display: none !important; }
+  .es-adopt { margin: 0 0 28px; }
+  .es-adopt::before { content: "Todo el especial España 2026"; display: block; font: 700 12px var(--font-sans); letter-spacing: .1em; text-transform: uppercase; color: #AA151B; margin: 0 0 8px; }
+  .es-adopt[hidden] { display: none; }
   .nh-es-top { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start; }
   .nh-es-keys ol { margin: 0; padding-left: 20px; display: grid; gap: 12px; font-size: 15px; line-height: 1.45; color: var(--ink-soft); }
   .nh-es-keys li::marker { color: #AA151B; font-weight: 800; }
@@ -8249,6 +8262,7 @@
 <section class="portada" id="portada" aria-label="Portada del Atlas">
   <div class="portada-inner">
     <section class="night-home" id="night-home" hidden aria-label="Resultados en vivo"></section>
+    <div class="es-adopt" id="es-adopt" hidden></div>
     <div class="portada-hero">
       <div class="portada-main">
         <div class="live-pill" id="live-pill">
@@ -34319,11 +34333,11 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       </div>`;
     const GRID = `
       <div class="nh-grid">
-        <div class="nh-card">${chamberCard({ name: has ? 'Congreso de los Diputados · escrutinio' : 'Lo que proyectan las encuestas', total, term: has ? esResStatus() : `promedio de ${(es.polls || []).length} encuestas`, asOf: has ? esResStatus() : 'cierre de campaña', parties: ps, note: has ? 'cada punto es un escaño' : 'no es un resultado' }, 10)}</div>
+        <div class="nh-card">${chamberCard({ name: has ? 'Congreso de los Diputados · escrutinio' : 'Lo que proyectan las encuestas', total, term: has ? esResStatus() : `promedio de ${(es.polls || []).length} encuestas`, asOf: has ? esResStatus() : 'cierre de campaña', parties: ps.filter(p => p.seats > 0), note: has ? 'cada punto es un escaño' : 'no es un resultado' }, 10)}</div>
         <div class="nh-card nh-pres">
           <h3>${has ? 'Votos y escaños por partido' : 'Promedio de encuestas'}</h3>
-          ${(has ? ps : ps.slice(0, 6)).map(p => { const o23 = has && ((es.results2023 || {}).parties || []).find(x => x.party === p.id); const dd = o23 && !ES_NOCOMP.has(p.id) ? p.seats - o23.seats : null; return `<div class="pbar"><div class="pbar-top"><span>${esc(p.party)} <small>${p.pct != null ? fmtPct(p.pct, 2) : p.pctAvg != null ? fmtPct(p.pctAvg, 1) : ''}</small></span><b>${p.seats}${dd != null ? ` <small class="muted">(${o23.seats} en 2023 ${dd > 0 ? '▲' + dd : dd < 0 ? '▼' + (-dd) : '='})</small>` : ''}</b></div>
-            <div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(p.seats / need * 100, 100).toFixed(1)}%;background:${ES_PCOL[p.id] || leanColor(p.lean)}"></div></div></div>`; }).join('')}
+          ${(has ? ps : ps.slice(0, 6)).map(p => { const o23 = has && ((es.results2023 || {}).parties || []).find(x => x.party === p.id); const dd = o23 && !ES_NOCOMP.has(p.id) ? p.seats - o23.seats : null; const L0 = (es.lists || []).find(x => x.id === p.id) || {}; return `<div class="pbar es-prow">${has && L0.wiki ? faceHTML({ name: L0.faceName || L0.leader || L0.name, wiki: L0.wiki, color: ES_PCOL[p.id] || leanColor(p.lean) }, 'sm') : ''}<div class="es-prow-main"><div class="pbar-top"><span>${esc(p.party)}${has && L0.leader ? ` <small class="muted">· ${esc(L0.leader)}</small>` : ''}<br><small>${p.pct != null ? fmtPct(p.pct, 2) : p.pctAvg != null ? fmtPct(p.pctAvg, 1) : ''}${p.votes ? ` · ${fmtNum(p.votes)} votos` : ''}</small></span><b>${p.seats}${dd != null ? ` <small class="muted">(${o23.seats} en 2023 ${dd > 0 ? '▲' + dd : dd < 0 ? '▼' + (-dd) : '='})</small>` : ''}</b></div>
+            <div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(p.seats / need * 100, 100).toFixed(1)}%;background:${ES_PCOL[p.id] || leanColor(p.lean)}"></div></div></div></div>`; }).join('')}
           <div class="nh-mini">${combos.map(([l, n]) => `<span>${esc(l)}: <b>${n}</b> ${n >= need ? '✔' : `(faltan ${need - n})`}</span>`).join('')}</div>
         </div>
       </div>`;
@@ -34335,6 +34349,10 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
           <div class="nh-sub">${has ? `<b>${esc(esResStatus())}</b> · Ministerio del Interior, escrutinio provisional · se actualiza solo` : `${esTurnoutLine(es) || 'Cierre de urnas: 20:00 de Madrid (16:00 en la Argentina)'} · primeros resultados a las 21:00 de Madrid (17:00 en la Argentina)`}</div></div>
         <a class="nh-cta" href="#espana" onclick="${go(has ? 'es-sec-resultados' : 'es-sec-calc')}">Todo el especial →</a>
       </div>
+      ${has ? `<div class="es-totals">
+        ${(live.esRes.totals ? [['Votos contados', fmtNum(live.esRes.totals.voters)], ['Válidos', fmtNum(live.esRes.totals.valid)], ['A candidaturas', fmtNum(live.esRes.totals.candidates)], ['En blanco', `${fmtNum(live.esRes.totals.blank)} <small>(${fmtPct(live.esRes.totals.blank / live.esRes.totals.valid * 100, 2)})</small>`], ['Nulos', `${fmtNum(live.esRes.totals.null)} <small>(${fmtPct(live.esRes.totals.null / live.esRes.totals.voters * 100, 2)})</small>`]] : []).concat([['Escrutado', fmtPct(live.esRes.pctCounted, 2)], ['Participación', live.esRes.turnout != null ? fmtPct(live.esRes.turnout, 2) : '—']]).map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}
+      </div>
+      <p class="es-src-line"><b>De dónde salen estos datos:</b> escrutinio provisional del Ministerio del Interior de España, publicado en <a href="https://resultados.29neleccionesgenerales.com/" target="_blank" rel="noopener">resultados.29neleccionesgenerales.com</a>. Último dato: ${esc(esResStatus())}. El Atlas lo vuelve a cargar cada 15 minutos. Los porcentajes de cada partido son sobre votos válidos (incluye el voto en blanco); la participación no incluye todavía el voto desde el exterior (CERA).</p>` : ''}
       ${has ? GRID + TOP : TOP + GRID}
       <div class="nh-card"><div class="es-map-head"><h3>Armá tu mayoría</h3><span class="muted">${has ? 'con los escaños del escrutinio' : 'con el promedio de encuestas'} · tocá los partidos para sumar</span></div><div class="il-calc" id="esh-calc"></div></div>
       ${PR ? `<div class="nh-card"><div class="es-map-head"><h3>Las 52 provincias, una por una</h3><span class="muted">${provLive ? 'escrutinio de 2026 y diferencia con 2023' : 'resultado de 2023 (referencia)'}</span></div>
@@ -34343,10 +34361,28 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     if (PR) wireEsMap({ host: 'esh-map', legend: 'esh-map-legend', modeSel: '#esh-map-mode', cards: '#esh-prov-res', R: PR });
     renderEsCalculator('esh-calc');
   }
+  // Durante la jornada de España, el resto del especial también se ve en la portada:
+  // se mueve el mismo nodo (sin duplicar ids) y vuelve a su lugar al abrir el especial.
+  let esHomeParent = null;
+  function esAdoptSpecial() {
+    const box = document.getElementById('es-adopt'), sp = document.getElementById('esp-espana');
+    if (!box || !sp) return;
+    const want = esDayActive() && !isViewActive('espana');
+    if (want) {
+      if (!esHomeParent && sp.parentElement !== box) esHomeParent = sp.parentElement;
+      if (sp.parentElement !== box) box.appendChild(sp);
+      box.hidden = false; box.classList.add('is-on');
+      if (!sp.querySelector('.esp-hero') && live.espana) renderEspana();
+    } else {
+      if (esHomeParent && sp.parentElement !== esHomeParent) esHomeParent.appendChild(sp);
+      box.hidden = true;
+    }
+  }
   function renderNightHome() {
     const el = document.getElementById('night-home');
     if (!el) return;
     renderEsStrip();
+    try { esAdoptSpecial(); } catch (e) {}
     if (esDayActive()) { renderEsHome(el); return; }
     el.classList.remove('is-es');
     if (usHomeActive()) { renderUsHome(el); return; }
@@ -36353,7 +36389,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
         <div class="es-pcard-seats">${seatsP.map(p => { const o = prev && prev.parties && prev.parties[p.id]; const d = o && !ES_NOCOMP.has(p.id) ? p.seats - (o.seats || 0) : null;
           return `<span class="es-seat"><i style="background:${esPCol(p.id, es)}"></i>${esc(esProvShort(p.id, es))} <b>${p.seats}</b>${d ? `<small class="${d > 0 ? 'up' : 'down'}">${d > 0 ? '+' : ''}${d}</small>` : ''}</span>`; }).join('') || '<span class="muted">sin escaños asignados todavía</span>'}</div>
         <div class="es-pcard-pct">${ps.slice(0, 4).map(p => { const o = prev && prev.parties && prev.parties[p.id]; const d = o && o.pct != null && !ES_NOCOMP.has(p.id) ? p.pct - o.pct : null;
-          return `<div><span>${esc(esProvShort(p.id, es))}</span><b>${fmtPct(p.pct, 1)}</b><small class="${d == null ? '' : d >= 0 ? 'up' : 'down'}">${d == null ? (o || !prev || ES_NOCOMP.has(p.id) ? '' : 'nuevo') : (d >= 0 ? '+' : '') + d.toFixed(1).replace('.', ',') + ' p.p.'}</small></div>`; }).join('')}</div>
+          return `<div><span>${esc(esProvShort(p.id, es))}</span><b>${fmtPct(p.pct, 1)}</b><small class="${d == null ? '' : d >= 0 ? 'up' : 'down'}">${d == null ? '' : (d >= 0 ? '+' : '') + d.toFixed(1).replace('.', ',') + ' p.p.'}</small></div>`; }).join('')}</div>
       </div>`;
     }).join('');
   }
@@ -36821,16 +36857,35 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
 
   /* ===================== REFRESH LOOP ===================== */
   function isViewActive(v) { return document.body.getAttribute('data-view') === v; }
+  // Atajo para la noche de España: pide en paralelo solo lo que usa la portada y la dibuja
+  // apenas llega, sin esperar a los demás especiales (Brasil, EE.UU., TSE…).
+  let esFastDone = false;
+  async function esFastPath() {
+    if (esFastDone) return; esFastDone = true;
+    try {
+      const [lv, es, rs, geo, e23] = await Promise.allSettled([fetchJSON(LIVE_URL), fetchJSON(ESPANA_URL), fetchJSON(ES_RES_URL), fetchJSON(ES_GEO_URL), fetchJSON(ES_23_URL)]);
+      if (lv.status !== 'fulfilled' || lv.value.featured !== 'espana' || es.status !== 'fulfilled') return;
+      if (!live.data) live.data = lv.value;
+      if (!live.espana) live.espana = es.value;
+      if (rs.status === 'fulfilled' && !live.esRes) live.esRes = rs.value;
+      if (geo.status === 'fulfilled' && !live.esGeo) live.esGeo = geo.value;
+      if (e23.status === 'fulfilled' && !live.es23) live.es23 = e23.value;
+      renderNightHome(); renderNextCard(); tickCountdowns();
+    } catch (e) { /* la carga completa lo resuelve */ }
+  }
+  esFastPath(); // arranca ya: cuando llegan los datos, el script terminó de cargarse
   async function refresh() {
+    esFastPath();
     const [liveRes, brRes, usRes, ilRes, esRes, arRes] = await Promise.allSettled([fetchJSON(LIVE_URL), fetchJSON(BRASIL_URL), fetchJSON(EEUU_URL), fetchJSON(ISRAEL_URL), fetchJSON(ESPANA_URL), fetchJSON(ARGENTINA_URL)]);
     const prevAr = live.argentina ? JSON.stringify(live.argentina) : null;
     if (arRes.status === 'fulfilled') live.argentina = arRes.value;
     const prevEs = live.espana ? JSON.stringify(live.espana) + JSON.stringify(live.esRes || {}) : null;
     if (esRes.status === 'fulfilled') live.espana = esRes.value;
     if (live.espana && esPhase(live.espana).id !== 'campaign') {
-      try { live.esRes = await fetchJSON(ES_RES_URL); } catch (e) { /* todavía no publicado */ }
-      if (!live.esGeo) { try { live.esGeo = await fetchJSON(ES_GEO_URL); } catch (e) {} }
-      if (!live.es23) { try { live.es23 = await fetchJSON(ES_23_URL); } catch (e) {} }
+      const [r1, r2, r3] = await Promise.allSettled([fetchJSON(ES_RES_URL), live.esGeo ? null : fetchJSON(ES_GEO_URL), live.es23 ? null : fetchJSON(ES_23_URL)]);
+      if (r1.status === 'fulfilled') live.esRes = r1.value;
+      if (r2.status === 'fulfilled' && r2.value) live.esGeo = r2.value;
+      if (r3.status === 'fulfilled' && r3.value) live.es23 = r3.value;
     }
     live.lastFetch = new Date();
     live.fetchOk = [liveRes, brRes, usRes, ilRes].some(r => r.status === 'fulfilled');
@@ -36891,7 +36946,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   });
 
   window.__onViewShown = function (view) {
-    try { renderEsStrip(); } catch (e) {}
+    try { renderEsStrip(); esAdoptSpecial(); } catch (e) {}
     if (view === 'brasil') {
       if (!document.querySelector('#esp-brasil .esp-hero')) renderBrasil();
     }
