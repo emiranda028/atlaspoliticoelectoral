@@ -28,6 +28,8 @@ const num = s => +String(s).replace(/\./g, '').replace(',', '.').replace(/[^\d.]
   if (!pctCounted || !parties.length) { console.error('no se pudo leer', { pctCounted, n: parties.length }); process.exit(1); }
   let updatedAt; if (hm) { const [, h, mi, d, mo, y] = hm.match(/(\d\d):(\d\d) - (\d\d)\/(\d\d)\/(\d{4})/); updatedAt = `${y}-${mo}-${d}T${h}:${mi}:00+01:00`; }
   const out = { updatedAt, source: { label: 'Ministerio del Interior · resultados.29neleccionesgenerales.com', url: 'https://resultados.29neleccionesgenerales.com/escrutinio/congreso' }, pctCounted, turnout, parties };
+  // conserva las provincias de la última lectura de tools/es_leer_provincias.js
+  try { const prev = JSON.parse(fs.readFileSync(path.join(__dirname, 'es_manual.json'))); if (prev.provinces) out.provinces = prev.provinces; } catch (e) {}
   fs.writeFileSync(path.join(__dirname, 'es_manual.json'), JSON.stringify(out, null, 1));
   console.log(JSON.stringify({ updatedAt, pctCounted, turnout, seats: parties.reduce((a, x) => a + x.seats, 0), parties: parties.map(x => x.id + ' ' + x.seats + ' ' + x.pct).join(' | ') }));
 })();
