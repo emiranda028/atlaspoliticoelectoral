@@ -7635,6 +7635,18 @@
   .night-home.is-es .nh-kicker { color: #FFD54A; }
   .night-home.is-es .nh-card .chamber-card { border: 0; padding: 0; box-shadow: none; }
   .nh-es-map .es-map-head { margin-top: 0; }
+  .nh-es-top { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+  .nh-es-keys ol { margin: 0; padding-left: 20px; display: grid; gap: 12px; font-size: 15px; line-height: 1.45; color: var(--ink-soft); }
+  .nh-es-keys li::marker { color: #AA151B; font-weight: 800; }
+  .nh-es-keys b { color: var(--ink); }
+  @media (max-width: 900px) { .nh-es-top { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) {
+    .night-home.is-es .nh-head { padding: 14px 16px; }
+    .night-home.is-es .nh-head h2 { font-size: 26px; gap: 8px; }
+    .night-home.is-es .nh-sub { font-size: 13.5px; }
+    .night-home.is-es .nh-cta { padding: 9px 14px; font-size: 13px; }
+    .nh-es-keys ol { font-size: 14px; }
+  }
   .nh-es-map h3 { margin: 0; }
   .es-strip { display: flex; align-items: center; gap: 12px; position: sticky; top: 47px; z-index: 840; padding: 7px 32px; background: #AA151B; color: #fff; text-decoration: none; font: 500 13px var(--font-sans); overflow: hidden; }
   .es-strip[hidden] { display: none; }
@@ -34280,13 +34292,37 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     const ph = esPhase(es);
     const provLive = has && (live.esRes.provinces || []).length > 0;
     const PR = provLive ? live.esRes : esRefRes();
+    // Claves de la noche: solo datos ya cargados (encuestas, 2023, participación oficial, escrutinio)
+    const ta = (es.turnoutAdvances || []).slice(-1)[0];
+    const provs = es.provinces || [];
+    const small = provs.filter(p => p.seats <= 5).length, smallSeats = provs.filter(p => p.seats <= 5).reduce((a, p) => a + p.seats, 0);
+    const mb = provs.filter(p => /^Madrid$|^Barcelona$/.test(p.name)).reduce((a, p) => a + p.seats, 0);
+    const wins23 = {}; if (live.es23) Object.values(live.es23.provinces || {}).forEach(v => { const w = Object.entries(v.parties || {}).sort((a, b) => b[1].pct - a[1].pct)[0]; if (w) wins23[w[0]] = (wins23[w[0]] || 0) + 1; });
+    const flips = provLive ? live.esRes.provinces.filter(pr => esProvInfo(pr).changed).length : null;
+    const pv = sum(['PP', 'Vox']);
+    const keys = [
+      `<b>La cifra mágica es ${need}.</b> ${has ? `Con el escrutinio actual, PP + Vox suman <b>${pv}</b> ${pv >= need ? 'y superan la mayoría absoluta' : `y les faltan ${need - pv}`}; el bloque que invistió a Sánchez en 2023 suma <b>${inv}</b>.` : `El promedio de ${(es.polls || []).length} encuestas daba a PP + Vox <b>${pv}</b> escaños (${pv >= need ? 'por encima' : 'por debajo'} de la mayoría) y al bloque de la investidura de 2023, <b>${inv}</b>.`}`,
+      ta ? `<b>Participación en alza.</b> A las ${esc(ta.time)} había votado el <b>${fmtPct(ta.pct, 2)}</b>, ${String(ta.diff).replace('.', ',')} puntos más que a la misma hora de 2023 (dato oficial del Interior).` : '',
+      `<b>Dónde se definen los últimos escaños.</b> ${small} provincias eligen 5 diputados o menos (${smallSeats} en total): ahí el reparto favorece a los partidos grandes y un puñado de votos mueve un escaño. Madrid y Barcelona, en cambio, reparten ${mb}.`,
+      provLive ? `<b>El mapa cambia de color.</b> ${flips} de ${live.esRes.provinces.length} provincias tienen otro ganador que en 2023.` : (Object.keys(wins23).length ? `<b>El punto de partida.</b> En 2023 ${Object.entries(wins23).sort((a, b) => b[1] - a[1]).map(([id, n]) => `${esc(esProvShort(id === 'Sumar' ? 'SUMAR23' : id, es))} ganó en ${n}`).join(', ')} de las 52 provincias. El mapa muestra ese reparto hasta que llegue el escrutinio.` : ''),
+      `<b>Cuándo hay datos.</b> El Interior publica el escrutinio provisional desde las 21:00 de Madrid (17:00 en la Argentina); el definitivo lo hacen las juntas electorales desde el miércoles.`,
+    ].filter(Boolean);
     el.hidden = false; el.classList.add('is-es');
     el.innerHTML = `
       <div class="nh-head">
-        <div><span class="nh-kicker"><span class="live-dot"></span>${has ? 'Escrutinio en vivo' : ph.id === 'voting' ? 'Hoy se vota' : 'Cerraron las urnas'}</span>
+        <div><span class="nh-kicker"><span class="live-dot"></span>${has ? 'Escrutinio en vivo' : ph.id === 'voting' ? 'Hoy se vota' : 'Cerraron las urnas · resultados desde las 17:00 (ARG)'}</span>
           <h2>${flagOf('ESP', 'fi-md')} España elige su Congreso</h2>
-          <div class="nh-sub">${has ? `<b>${esc(esResStatus())}</b> · Ministerio del Interior, escrutinio provisional · se actualiza solo` : `Cierre de urnas: 20:00 de Madrid (16:00 en la Argentina) · resultados desde las 21:00 (17:00)${esTurnoutLine(es) ? ' · ' + esTurnoutLine(es) : ''}`}</div></div>
-        <a class="nh-cta" href="#espana" onclick="${go(has ? 'es-sec-resultados' : 'es-sec-calc')}">${has ? 'Mapa y provincias →' : 'Todo el especial →'}</a>
+          <div class="nh-sub">${has ? `<b>${esc(esResStatus())}</b> · Ministerio del Interior, escrutinio provisional · se actualiza solo` : `${esTurnoutLine(es) || 'Cierre de urnas: 20:00 de Madrid (16:00 en la Argentina)'} · primeros resultados a las 21:00 de Madrid (17:00 en la Argentina)`}</div></div>
+        <a class="nh-cta" href="#espana" onclick="${go(has ? 'es-sec-resultados' : 'es-sec-calc')}">Todo el especial →</a>
+      </div>
+      <div class="nh-es-top">
+        ${PR ? `<div class="nh-card nh-es-map">
+          <div class="es-map-head"><h3>${provLive ? 'Provincia por provincia' : 'El mapa de partida: así votó cada provincia en 2023'}</h3>
+            ${provLive ? `<div class="seg" id="esh-map-mode"><button type="button" data-esmode="win" class="${live.esMapMode !== 'change' ? 'is-on' : ''}">Quién gana</button><button type="button" data-esmode="change" class="${live.esMapMode === 'change' ? 'is-on' : ''}">Qué cambió desde 2023</button></div>` : ''}</div>
+          <div class="es-map-wrap"><div id="esh-map" class="es-map"></div><div class="es-map-legend" id="esh-map-legend"></div></div>
+          ${provLive ? '' : '<p class="poll-src">Referencia: generales del 23 de julio de 2023. Cuando llegue el escrutinio provincial de 2026, el mapa pasa a mostrarlo y a compararlo con estos datos.</p>'}
+        </div>` : ''}
+        <div class="nh-card nh-es-keys"><h3>${has ? 'Las claves del escrutinio' : 'Qué mirar esta noche'}</h3><ol>${keys.map(k => `<li>${k}</li>`).join('')}</ol></div>
       </div>
       <div class="nh-grid">
         <div class="nh-card">${chamberCard({ name: has ? 'Congreso de los Diputados · escrutinio' : 'Lo que proyectan las encuestas', total, term: has ? esResStatus() : `promedio de ${(es.polls || []).length} encuestas`, asOf: has ? esResStatus() : 'cierre de campaña', parties: ps, note: has ? 'cada punto es un escaño' : 'no es un resultado' }, 10)}</div>
@@ -34297,14 +34333,8 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
           <div class="nh-mini">${combos.map(([l, n]) => `<span>${esc(l)}: <b>${n}</b> ${n >= need ? '✔' : `(faltan ${need - n})`}</span>`).join('')}</div>
         </div>
       </div>
-      ${PR ? `<div class="nh-card nh-es-map">
-        <div class="es-map-head"><h3>${provLive ? 'Provincia por provincia' : 'Así votó cada provincia en 2023'}</h3>
-          ${provLive ? `<div class="seg" id="esh-map-mode"><button type="button" data-esmode="win" class="${live.esMapMode !== 'change' ? 'is-on' : ''}">Quién gana</button><button type="button" data-esmode="change" class="${live.esMapMode === 'change' ? 'is-on' : ''}">Qué cambió desde 2023</button></div>`
-            : '<span class="muted">Referencia hasta que llegue el escrutinio provincial</span>'}</div>
-        <div class="es-map-wrap"><div id="esh-map" class="es-map"></div><div class="es-map-legend" id="esh-map-legend"></div></div>
-        <div class="es-prov-res" id="esh-prov-res">${esProvCardsHTML(es, PR)}</div>
-        ${provLive ? '' : `<p class="poll-src">Resultados de las generales del 23 de julio de 2023 por circunscripción${live.es23 && live.es23.source && live.es23.source.note ? ' (' + esc(live.es23.source.note) + ')' : ''}. Cuando llegue el escrutinio de 2026, el mapa pasa a mostrarlo y a compararlo con estos datos.</p>`}
-      </div>` : ''}`;
+      ${PR ? `<div class="nh-card"><div class="es-map-head"><h3>Las 52 provincias, una por una</h3><span class="muted">${provLive ? 'escrutinio de 2026 y diferencia con 2023' : 'resultado de 2023 (referencia)'}</span></div>
+        <div class="es-prov-res" id="esh-prov-res">${esProvCardsHTML(es, PR)}</div></div>` : ''}`;
     wireHemicycleHover(el);
     if (PR) wireEsMap({ host: 'esh-map', legend: 'esh-map-legend', modeSel: '#esh-map-mode', cards: '#esh-prov-res', R: PR });
   }
