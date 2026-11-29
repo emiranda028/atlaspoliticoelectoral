@@ -7634,6 +7634,8 @@
   .night-home.is-es .nh-head { background: linear-gradient(120deg, #7A0E14, #AA151B 55%, #C8102E); }
   .night-home.is-es .nh-kicker { color: #FFD54A; }
   .night-home.is-es .nh-card .chamber-card { border: 0; padding: 0; box-shadow: none; }
+  .nh-es-map .es-map-head { margin-top: 0; }
+  .nh-es-map h3 { margin: 0; }
   .es-strip { display: flex; align-items: center; gap: 12px; position: sticky; top: 47px; z-index: 840; padding: 7px 32px; background: #AA151B; color: #fff; text-decoration: none; font: 500 13px var(--font-sans); overflow: hidden; }
   .es-strip[hidden] { display: none; }
   .es-strip-k { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: 11.5px; color: #FFD54A; white-space: nowrap; }
@@ -8083,7 +8085,8 @@
   var seen = false;
   try { seen = sessionStorage.getItem('atlas-intro') === '1'; } catch (e) {}
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (seen || reduced || /[?&]nointro/.test(location.search)) return;
+  var esNight = Date.now() > Date.parse('2026-11-29T05:00:00Z') && Date.now() < Date.parse('2026-12-01T12:00:00Z'); // jornada de España: directo a la información
+  if (seen || reduced || esNight || /[?&]nointro/.test(location.search)) return;
   el.hidden = false;
   document.body.classList.add('intro-open');
   try { sessionStorage.setItem('atlas-intro', '1'); } catch (e) {}
@@ -34275,6 +34278,8 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     const combos = [['PP + Vox', sum(['PP', 'Vox'])], ['Bloque de la investidura de 2023', inv], ['PP + PSOE', sum(['PP', 'PSOE'])]];
     const go = sec => `window.__atlasGoTo('espana'); setTimeout(() => { const s = document.getElementById('${sec}'); if (s) s.scrollIntoView({ behavior: 'smooth' }); }, 400); return false;`;
     const ph = esPhase(es);
+    const provLive = has && (live.esRes.provinces || []).length > 0;
+    const PR = provLive ? live.esRes : esRefRes();
     el.hidden = false; el.classList.add('is-es');
     el.innerHTML = `
       <div class="nh-head">
@@ -34291,8 +34296,17 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
             <div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(p.seats / need * 100, 100).toFixed(1)}%;background:${ES_PCOL[p.id] || leanColor(p.lean)}"></div></div></div>`).join('')}
           <div class="nh-mini">${combos.map(([l, n]) => `<span>${esc(l)}: <b>${n}</b> ${n >= need ? '✔' : `(faltan ${need - n})`}</span>`).join('')}</div>
         </div>
-      </div>`;
+      </div>
+      ${PR ? `<div class="nh-card nh-es-map">
+        <div class="es-map-head"><h3>${provLive ? 'Provincia por provincia' : 'Así votó cada provincia en 2023'}</h3>
+          ${provLive ? `<div class="seg" id="esh-map-mode"><button type="button" data-esmode="win" class="${live.esMapMode !== 'change' ? 'is-on' : ''}">Quién gana</button><button type="button" data-esmode="change" class="${live.esMapMode === 'change' ? 'is-on' : ''}">Qué cambió desde 2023</button></div>`
+            : '<span class="muted">Referencia hasta que llegue el escrutinio provincial</span>'}</div>
+        <div class="es-map-wrap"><div id="esh-map" class="es-map"></div><div class="es-map-legend" id="esh-map-legend"></div></div>
+        <div class="es-prov-res" id="esh-prov-res">${esProvCardsHTML(es, PR)}</div>
+        ${provLive ? '' : `<p class="poll-src">Resultados de las generales del 23 de julio de 2023 por circunscripción${live.es23 && live.es23.source && live.es23.source.note ? ' (' + esc(live.es23.source.note) + ')' : ''}. Cuando llegue el escrutinio de 2026, el mapa pasa a mostrarlo y a compararlo con estos datos.</p>`}
+      </div>` : ''}`;
     wireHemicycleHover(el);
+    if (PR) wireEsMap({ host: 'esh-map', legend: 'esh-map-legend', modeSel: '#esh-map-mode', cards: '#esh-prov-res', R: PR });
   }
   function renderNightHome() {
     const el = document.getElementById('night-home');
@@ -36272,28 +36286,34 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     </section>`;
   }
   // Colores propios de cada partido para el mapa de ganadores (el hemiciclo usa la orientación)
-  const ES_PCOL = { PP: '#1D84CE', PSOE: '#E30613', Vox: '#63BE21', Sumar: '#E51C55', Podemos: '#6B2E68', ERC: '#F6A623', Junts: '#20C0B2', EHBildu: '#A3C940', PNV: '#1E7F3E', BNG: '#76B6E4', CC: '#F2D600', UPN: '#2B4D9B', SALF: '#5A5A5A', Compromis: '#E8792E', AA: '#2E9E6B' };
+  const ES_PCOL = { PP: '#1D84CE', PSOE: '#E30613', Vox: '#63BE21', Sumar: '#E51C55', Podemos: '#6B2E68', ERC: '#F6A623', Junts: '#20C0B2', EHBildu: '#A3C940', PNV: '#1E7F3E', BNG: '#76B6E4', CC: '#F2D600', UPN: '#2B4D9B', SALF: '#5A5A5A', SUMAR23: '#E51C55', Compromis: '#E8792E', AA: '#2E9E6B' };
   const esPCol = (id, es) => ES_PCOL[id] || leanColor((((es || live.espana || {}).lists || []).find(l => l.id === id) || {}).lean || 'other');
   const ES_NOCOMP = new Set(['Sumar', 'Podemos', 'Compromis']);
-  function esProvShort(id, es) { const l = ((es || live.espana || {}).lists || []).find(x => x.id === id); return (l && l.short) || id; }
-  function esProvInfo(pr) {
+  function esProvShort(id, es) { if (id === 'SUMAR23') return 'Sumar'; const l = ((es || live.espana || {}).lists || []).find(x => x.id === id); return (l && l.short) || id; }
+  // Referencia previa al escrutinio: así votó cada provincia en 2023
+  function esRefRes() {
+    const P = live.es23 && live.es23.provinces; if (!P) return null;
+    return { ref: true, provinces: Object.entries(P).map(([id, v]) => ({ id, name: v.name, seats: v.seats, parties: Object.entries(v.parties || {}).map(([pid, x]) => ({ id: pid === 'Sumar' ? 'SUMAR23' : pid, pct: x.pct, seats: x.seats || 0 })) })) };
+  }
+  function esProvInfo(pr, ref) {
     const ps = (pr.parties || []).slice().sort((a, b) => (b.pct || 0) - (a.pct || 0));
-    const prev = live.es23 && live.es23.provinces && live.es23.provinces[pr.id];
+    const prev = !ref && live.es23 && live.es23.provinces && live.es23.provinces[pr.id];
     const prevPs = prev ? Object.entries(prev.parties || {}).map(([id, v]) => Object.assign({ id }, v)).sort((a, b) => (b.pct || 0) - (a.pct || 0)) : [];
     const win = ps[0], win23 = prevPs[0];
     const changed = !!(win && win23 && win.id !== win23.id && !(ES_NOCOMP.has(win.id) && ES_NOCOMP.has(win23.id)));
     return { ps, prev, win, win23, changed };
   }
-  function esProvCardsHTML(es) {
-    const R = live.esRes; if (!R || !(R.provinces || []).length) return '';
+  function esProvCardsHTML(es, R) {
+    R = R || live.esRes; if (!R || !(R.provinces || []).length) return '';
+    const ref = !!R.ref;
     return R.provinces.slice().sort((a, b) => (b.seats || 0) - (a.seats || 0) || String(a.name).localeCompare(String(b.name))).map(pr => {
-      const { ps, prev, win, win23, changed } = esProvInfo(pr);
+      const { ps, prev, win, win23, changed } = esProvInfo(pr, ref);
       const seatsP = ps.filter(p => p.seats > 0).sort((a, b) => b.seats - a.seats);
-      const badge = !win ? '' : !win23 ? `<span class="es-badge">Gana ${esc(esProvShort(win.id, es))}</span>`
+      const badge = !win ? '' : ref ? `<span class="es-badge">En 2023 ganó ${esc(esProvShort(win.id, es))}</span>` : !win23 ? `<span class="es-badge">Gana ${esc(esProvShort(win.id, es))}</span>`
         : changed ? `<span class="es-badge is-flip" style="background:${esPCol(win.id, es)}">Gana ${esc(esProvShort(win.id, es))} · antes ${esc(esProvShort(win23.id, es))}</span>`
         : `<span class="es-badge">${esc(esProvShort(win.id, es))} repite</span>`;
       return `<div class="es-pcard" data-prov="${esc(pr.id)}" style="border-top-color:${win ? esPCol(win.id, es) : 'var(--line)'}">
-        <div class="es-pcard-head"><b>${esc(pr.name)}</b><span>${pr.seats || ''} esc. · ${pr.pctCounted != null ? fmtPct(pr.pctCounted, 1) + ' escrutado' : ''}</span></div>
+        <div class="es-pcard-head"><b>${esc(pr.name)}</b><span>${pr.seats || ''} esc. · ${ref ? 'resultado 2023' : pr.pctCounted != null ? fmtPct(pr.pctCounted, 1) + ' escrutado' : ''}</span></div>
         ${badge}
         <div class="es-pcard-seats">${seatsP.map(p => { const o = prev && prev.parties && prev.parties[p.id]; const d = o && !ES_NOCOMP.has(p.id) ? p.seats - (o.seats || 0) : null;
           return `<span class="es-seat"><i style="background:${esPCol(p.id, es)}"></i>${esc(esProvShort(p.id, es))} <b>${p.seats}</b>${d ? `<small class="${d > 0 ? 'up' : 'down'}">${d > 0 ? '+' : ''}${d}</small>` : ''}</span>`; }).join('') || '<span class="muted">sin escaños asignados todavía</span>'}</div>
@@ -36302,10 +36322,12 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       </div>`;
     }).join('');
   }
-  function renderEsMap() {
-    const host = document.getElementById('es-map'); const es = live.espana, R = live.esRes;
+  function renderEsMap(o) {
+    o = o || {};
+    const host = document.getElementById(o.host || 'es-map'); const es = live.espana, R = o.R || live.esRes;
     if (!host || !es || !R || !live.esGeo) return;
-    const mode = live.esMapMode === 'change' ? 'change' : 'win';
+    const ref = !!R.ref;
+    const mode = !ref && live.esMapMode === 'change' ? 'change' : 'win';
     const byId = Object.fromEntries((R.provinces || []).map(p => [p.id, p]));
     const paths = live.esGeo.locations.map(loc => {
       const pr = byId[loc.id]; const inf = pr ? esProvInfo(pr) : {};
@@ -36318,7 +36340,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     const svg = host.querySelector('svg'), g = svg.querySelector('.es-labels'), tip = host.querySelector('#es-tooltip');
     svg.querySelectorAll('path').forEach(pth => {
       const pr = byId[pth.getAttribute('data-prov')]; if (!pr) return;
-      const inf = esProvInfo(pr); if (!inf.win) return;
+      const inf = esProvInfo(pr, ref); if (!inf.win) return;
       let bb; try { bb = pth.getBBox(); } catch (e) { return; }
       const small = bb.width < 46 || bb.height < 34;
       const cx = bb.x + bb.width / 2, cy = bb.y + bb.height / 2;
@@ -36335,8 +36357,8 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
         + (small ? '' : `<text x="${cx}" y="${cy + 11}" text-anchor="middle" style="fill:${col};stroke:${stroke}" class="es-lbl-party">${esc(esProvShort(inf.win.id, es))}</text>`));
     });
     const show = (ev, id) => {
-      const pr = byId[id]; if (!pr) return; const inf = esProvInfo(pr);
-      tip.innerHTML = `<b>${esc(pr.name)}</b> · ${pr.seats} esc.${pr.pctCounted != null ? ' · ' + fmtPct(pr.pctCounted, 1) + ' escrutado' : ''}<br>${inf.ps.slice(0, 5).map(p => { const o = inf.prev && inf.prev.parties && inf.prev.parties[p.id]; const d = o && !ES_NOCOMP.has(p.id) ? p.pct - o.pct : null;
+      const pr = byId[id]; if (!pr) return; const inf = esProvInfo(pr, ref);
+      tip.innerHTML = `<b>${esc(pr.name)}</b> · ${pr.seats} esc.${ref ? ' · resultado 2023' : ''}${pr.pctCounted != null ? ' · ' + fmtPct(pr.pctCounted, 1) + ' escrutado' : ''}<br>${inf.ps.slice(0, 5).map(p => { const o = inf.prev && inf.prev.parties && inf.prev.parties[p.id]; const d = o && !ES_NOCOMP.has(p.id) ? p.pct - o.pct : null;
         return `<span style="color:${esPCol(p.id, es)}">●</span> ${esc(esProvShort(p.id, es))} ${fmtPct(p.pct, 1)}${p.seats ? ` · ${p.seats} esc.` : ''}${d != null ? ` <small>(${d >= 0 ? '+' : ''}${d.toFixed(1).replace('.', ',')})</small>` : ''}`; }).join('<br>')}${inf.changed ? `<br><b>Cambia: antes ganaba ${esc(esProvShort(inf.win23.id, es))}</b>` : ''}`;
       const r = host.getBoundingClientRect(); tip.style.left = Math.max(100, Math.min(ev.clientX - r.left, r.width - 100)) + 'px'; tip.style.top = (ev.clientY - r.top) + 'px'; tip.classList.add('is-visible');
     };
@@ -36344,22 +36366,24 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       const id = pth.getAttribute('data-prov');
       pth.addEventListener('mousemove', ev => show(ev, id));
       pth.addEventListener('mouseleave', () => tip.classList.remove('is-visible'));
-      pth.addEventListener('click', () => { const c = document.querySelector(`.es-pcard[data-prov="${id}"]`); if (c) { c.scrollIntoView({ behavior: 'smooth', block: 'center' }); c.classList.add('is-hl'); setTimeout(() => c.classList.remove('is-hl'), 1600); } });
+      pth.addEventListener('click', () => { const c = document.querySelector(`${o.cards || '#es-prov-res'} .es-pcard[data-prov="${id}"]`); if (c) { c.scrollIntoView({ behavior: 'smooth', block: 'center' }); c.classList.add('is-hl'); setTimeout(() => c.classList.remove('is-hl'), 1600); } });
     });
-    const wins = {}; (R.provinces || []).forEach(pr => { const w = esProvInfo(pr); if (w.win) { const k = w.win.id; wins[k] = (wins[k] || 0) + 1; } });
-    const flips = (R.provinces || []).filter(pr => esProvInfo(pr).changed).length;
-    const lg = document.getElementById('es-map-legend');
+    const wins = {}; (R.provinces || []).forEach(pr => { const w = esProvInfo(pr, ref); if (w.win) { const k = w.win.id; wins[k] = (wins[k] || 0) + 1; } });
+    const flips = (R.provinces || []).filter(pr => esProvInfo(pr, ref).changed).length;
+    const lg = document.getElementById(o.legend || 'es-map-legend');
     if (lg) lg.innerHTML = mode === 'change'
       ? `<b>${flips}</b> de ${(R.provinces || []).length} provincias cambian de ganador respecto de 2023 (en color, el nuevo ganador; en gris, las que repiten).`
-      : Object.entries(wins).sort((a, b) => b[1] - a[1]).map(([id, n]) => `<span><i style="background:${esPCol(id, es)}"></i>${esc(esProvShort(id, es))} gana en <b>${n}</b></span>`).join('');
+      : (ref ? '<span>En 2023:</span>' : '') + Object.entries(wins).sort((a, b) => b[1] - a[1]).map(([id, n]) => `<span><i style="background:${esPCol(id, es)}"></i>${esc(esProvShort(id, es))} ${ref ? 'ganó' : 'gana'} en <b>${n}</b></span>`).join('');
   }
-  function wireEsMap() {
-    document.querySelectorAll('#es-map-mode [data-esmode]').forEach(b => b.addEventListener('click', () => {
+  function wireEsMap(o) {
+    o = o || {};
+    const sel = o.modeSel || '#es-map-mode';
+    document.querySelectorAll(`${sel} [data-esmode]`).forEach(b => b.addEventListener('click', () => {
       live.esMapMode = b.getAttribute('data-esmode');
-      document.querySelectorAll('#es-map-mode [data-esmode]').forEach(x => x.classList.toggle('is-on', x === b));
-      renderEsMap();
+      document.querySelectorAll(`${sel} [data-esmode]`).forEach(x => x.classList.toggle('is-on', x === b));
+      renderEsMap(o);
     }));
-    renderEsMap();
+    renderEsMap(o);
   }
   function esResultsNextCardHTML(es) {
     const R = live.esRes, need = (es.system && es.system.majority) || 176;
@@ -36769,8 +36793,8 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     if (esRes.status === 'fulfilled') live.espana = esRes.value;
     if (live.espana && esPhase(live.espana).id !== 'campaign') {
       try { live.esRes = await fetchJSON(ES_RES_URL); } catch (e) { /* todavía no publicado */ }
-      if (esResHas() && !live.esGeo) { try { live.esGeo = await fetchJSON(ES_GEO_URL); } catch (e) {} }
-      if (esResHas() && !live.es23) { try { live.es23 = await fetchJSON(ES_23_URL); } catch (e) {} }
+      if (!live.esGeo) { try { live.esGeo = await fetchJSON(ES_GEO_URL); } catch (e) {} }
+      if (!live.es23) { try { live.es23 = await fetchJSON(ES_23_URL); } catch (e) {} }
     }
     live.lastFetch = new Date();
     live.fetchOk = [liveRes, brRes, usRes, ilRes].some(r => r.status === 'fulfilled');
