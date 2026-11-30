@@ -1,0 +1,169 @@
+<!doctype html>
+<!-- Plantilla de video vertical (1080×1920) con datos del Atlas.
+     Se renderiza cuadro por cuadro con tools/video/render.js (Playwright + FFmpeg).
+     Parámetros: ?res=<json de resultados>&title=...&date=... -->
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,600&family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<style>
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0B1F3A; }
+  body { font-family: Inter, sans-serif; color: #F4EFE6; position: relative; }
+  .bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 30%, #17396A 0%, #0B1F3A 55%, #071426 100%); }
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.05) 2px, transparent 2px); background-size: 36px 36px; }
+  .scene { position: absolute; inset: 0; padding: 200px 80px 170px; display: flex; flex-direction: column; justify-content: center; }
+  .brand { position: absolute; left: 80px; right: 80px; top: 70px; display: flex; align-items: center; gap: 18px; font: 700 28px Inter; letter-spacing: .02em; }
+  .brand img { width: 64px; height: 64px; border-radius: 15px; }
+  .brand em { font-family: Newsreader, serif; font-style: italic; color: #FB923C; font-weight: 600; }
+  .live { margin-left: auto; font: 800 22px Inter; letter-spacing: .14em; color: #FFD54A; display: flex; align-items: center; gap: 10px; }
+  .live i { width: 14px; height: 14px; border-radius: 50%; background: #E4572E; display: inline-block; }
+  .kicker { font: 800 30px Inter; letter-spacing: .16em; text-transform: uppercase; color: #FB923C; }
+  h1 { font-family: Newsreader, serif; font-weight: 700; font-size: 132px; line-height: .98; color: #fff; margin: 26px 0 30px; }
+  h1 em { color: #FB923C; font-style: italic; }
+  .sub { font-size: 40px; line-height: 1.35; color: rgba(244,239,230,.85); }
+  .flag { width: 150px; height: 100px; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; margin-bottom: 40px; box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+  .flag b { flex: 1; } .flag b:nth-child(1), .flag b:nth-child(3) { background: #AA151B; } .flag b:nth-child(2) { flex: 2; background: #F1BF00; }
+  #s1 { justify-content: center; }
+  .h2 { font-family: Newsreader, serif; font-weight: 700; font-size: 84px; color: #fff; line-height: 1.02; }
+  .muted { color: rgba(244,239,230,.7); font-size: 32px; margin-top: 14px; }
+  svg.hemi { width: 940px; height: 540px; margin: 70px auto 0; display: block; overflow: visible; }
+  .count { text-anchor: middle; font-family: Newsreader, serif; font-weight: 700; fill: #fff; }
+  .leg { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 30px; margin-top: 46px; }
+  .leg div { display: flex; align-items: center; gap: 14px; font: 600 34px Inter; }
+  .leg i { width: 22px; height: 22px; border-radius: 50%; display: inline-block; flex: none; }
+  .leg b { margin-left: auto; font-family: 'JetBrains Mono', monospace; font-size: 40px; color: #fff; }
+  .bar { margin-top: 44px; }
+  .bar .t { display: flex; align-items: baseline; justify-content: space-between; font: 700 40px Inter; }
+  .bar .t small { font: 600 28px Inter; color: rgba(244,239,230,.7); margin-left: 12px; }
+  .bar .t b { font-family: 'JetBrains Mono', monospace; font-size: 54px; color: #fff; }
+  .bar .tr { height: 26px; border-radius: 13px; background: rgba(255,255,255,.1); margin-top: 12px; overflow: hidden; }
+  .bar .f { height: 100%; border-radius: 13px; width: 0; }
+  #s4 { justify-content: center; }
+  .maj { border-radius: 36px; background: rgba(255,255,255,.06); border: 2px solid rgba(255,255,255,.12); padding: 54px 50px 80px; margin-top: 36px; }
+  .maj .n { font-family: Newsreader, serif; font-weight: 700; font-size: 190px; line-height: 1; color: #fff; }
+  .maj .l { font: 700 40px Inter; margin-top: 8px; }
+  .maj .s { font: 600 32px Inter; color: rgba(244,239,230,.75); margin-top: 10px; }
+  .meter { position: relative; height: 34px; border-radius: 17px; background: rgba(255,255,255,.1); margin-top: 30px; overflow: visible; }
+  .meter .f { height: 100%; border-radius: 17px; width: 0; }
+  .meter .need { position: absolute; top: -14px; bottom: -14px; width: 5px; background: #fff; border-radius: 3px; }
+  .meter .need span { position: absolute; top: 66px; left: 50%; transform: translateX(-50%); font: 800 28px Inter; white-space: nowrap; }
+  svg.map { width: 940px; height: 820px; display: block; margin: 40px auto 0; }
+  svg.map path { stroke: #0B1F3A; stroke-width: 2; }
+  .mleg { display: flex; flex-wrap: wrap; gap: 16px 30px; justify-content: center; margin-top: 26px; font: 600 32px Inter; }
+  .mleg i { width: 22px; height: 22px; border-radius: 5px; display: inline-block; margin-right: 10px; vertical-align: -2px; }
+  #s6 { justify-content: center; align-items: center; text-align: center; }
+  #s6 img { width: 260px; height: 260px; border-radius: 58px; box-shadow: 0 30px 70px rgba(0,0,0,.4); }
+  #s6 .h2 { margin-top: 50px; font-size: 92px; }
+  .url { margin-top: 30px; font: 700 44px Inter; color: #FFD54A; }
+  .src { position: absolute; left: 80px; right: 80px; bottom: 70px; font: 600 24px Inter; color: rgba(244,239,230,.6); line-height: 1.4; }
+  .scene { opacity: 0; }
+</style></head><body>
+<div class="bg"></div><div class="dots"></div>
+<div class="brand"><img src="/icons/icon-192.png"><span>Atlas <em>Político</em> Electoral</span><span class="live" id="live"><i></i>RESULTADOS</span></div>
+
+<section class="scene" id="s1">
+  <div class="flag"><b></b><b></b><b></b></div>
+  <div class="kicker" id="k1"></div>
+  <h1 id="t1">Así quedó<br>el <em>Congreso</em></h1>
+  <div class="sub" id="sub1"></div>
+</section>
+<section class="scene" id="s2">
+  <div class="h2">350 escaños,<br>uno por uno</div>
+  <div class="muted" id="m2"></div>
+  <svg class="hemi" id="hemi" viewBox="-1.06 -1.06 2.12 1.14"></svg>
+  <div class="leg" id="leg"></div>
+</section>
+<section class="scene" id="s3">
+  <div class="h2">Votos y escaños</div>
+  <div class="muted">Entre paréntesis, escaños de 2023</div>
+  <div id="bars"></div>
+</section>
+<section class="scene" id="s4">
+  <div class="h2">¿Quién llega<br>a <span style="color:#FB923C">176</span>?</div>
+  <div id="majs"></div>
+</section>
+<section class="scene" id="s5">
+  <div class="h2">Provincia por provincia</div>
+  <div class="muted">El partido más votado en cada circunscripción</div>
+  <svg class="map" id="map"></svg>
+  <div class="mleg" id="mleg"></div>
+</section>
+<section class="scene" id="s6">
+  <img src="/icons/icon-512.png">
+  <div class="h2">Todos los datos,<br>provincia por provincia</div>
+  <div class="url">atlaspoliticoelectoral.com</div>
+</section>
+<div class="src" id="src"></div>
+
+<script>
+const Q = new URLSearchParams(location.search);
+const COL = { PP: '#1D84CE', PSOE: '#E30613', Vox: '#63BE21', Sumar: '#E51C55', Podemos: '#6B2E68', ERC: '#F6A623', Junts: '#20C0B2', EHBildu: '#A3C940', PNV: '#1E7F3E', BNG: '#76B6E4', CC: '#F2D600', UPN: '#2B4D9B', SALF: '#5A5A5A', Compromis: '#E8792E', AA: '#2E9E6B' };
+const LEAN = ['far-left', 'left', 'center-left', 'center', 'center-right', 'right', 'far-right', 'other'];
+const pct = v => v.toFixed(2).replace('.', ',') + '%';
+const num = n => Math.round(n).toLocaleString('es-AR');
+window.__ready = (async () => {
+  const [R, ES, GEO] = await Promise.all([fetch(Q.get('res') || '/data/especiales/espana-2026-resultados.json').then(r => r.json()), fetch('/data/especiales/espana-2026.json').then(r => r.json()), fetch('/data/geo/espana-provincias.json').then(r => r.json())]);
+  const L = id => (ES.lists || []).find(l => l.id === id) || {};
+  const short = id => L(id).short || id;
+  const parties = R.parties.filter(p => p.seats > 0).map(p => ({ ...p, lean: L(p.id).lean || 'other', bloc: L(p.id).bloc, color: COL[p.id] || '#999' }));
+  const p23 = Object.fromEntries(((ES.results2023 || {}).parties || []).map(p => [p.party, p.seats]));
+  const NOCOMP = new Set(['Sumar', 'Podemos', 'Compromis']);
+  const madrid = R.updatedAt ? new Date(R.updatedAt).toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Europe/Madrid' }) : '';
+  document.getElementById('k1').textContent = 'España · Elecciones generales';
+  document.getElementById('sub1').textContent = `Escrutinio del 29 de noviembre de 2026 con el ${pct(R.pctCounted)} contado`;
+  document.getElementById('m2').textContent = `Escrutinio provisional · ${pct(R.pctCounted)}`;
+  document.getElementById('src').textContent = `Fuente: Ministerio del Interior de España, escrutinio provisional (${pct(R.pctCounted)}, ${madrid} h de Madrid). Falta el voto desde el exterior (CERA).`;
+  // hemiciclo
+  const order = [...parties].sort((a, b) => LEAN.indexOf(a.lean) - LEAN.indexOf(b.lean) || b.seats - a.seats);
+  const total = 350, rows = 12, r0 = 0.36, radii = Array.from({ length: rows }, (_, i) => r0 + (1 - r0) * i / (rows - 1));
+  const sumR = radii.reduce((a, b) => a + b, 0); const per = radii.map(r => Math.round(total * r / sumR)); let d = total - per.reduce((a, b) => a + b, 0);
+  for (let i = rows - 1; d !== 0; i = (i - 1 + rows) % rows) { per[i] += Math.sign(d); d -= Math.sign(d); }
+  const seats = []; radii.forEach((r, i) => { for (let j = 0; j < per[i]; j++) { const a = Math.PI - Math.PI * j / (per[i] - 1); seats.push({ a, x: r * Math.cos(a), y: -r * Math.sin(a) }); } });
+  seats.sort((p, q) => q.a - p.a || (p.x * p.x + p.y * p.y) - (q.x * q.x + q.y * q.y));
+  const dotR = Math.min((1 - r0) / rows * 0.42, Math.PI * radii[0] / (per[0] - 1) * 0.42);
+  let k = 0, svg = ''; order.forEach(p => { for (let s = 0; s < p.seats; s++, k++) { const pt = seats[k]; svg += `<circle class="seat" cx="${pt.x.toFixed(4)}" cy="${pt.y.toFixed(4)}" r="${dotR.toFixed(4)}" fill="${p.color}"/>`; } });
+  svg += `<line x1="0" y1="-1.04" x2="0" y2="-0.3" stroke="rgba(255,255,255,.5)" stroke-width="0.008" stroke-dasharray="0.02 0.02"/><text class="count" x="0" y="-0.06" font-size="0.26" id="hc">0</text><text x="0" y="0.06" text-anchor="middle" font-size="0.065" fill="rgba(244,239,230,.7)" font-family="Inter" font-weight="700" letter-spacing="0.01">ESCAÑOS</text>`;
+  document.getElementById('hemi').innerHTML = svg;
+  document.getElementById('leg').innerHTML = parties.slice(0, 8).map(p => `<div><i style="background:${p.color}"></i>${short(p.id)}<b>${p.seats}</b></div>`).join('');
+  // barras
+  const top = parties.slice(0, 6), max = top[0].seats;
+  document.getElementById('bars').innerHTML = top.map(p => { const o = p23[p.id]; return `<div class="bar"><div class="t"><span>${short(p.id)}<small>${pct(p.pct)} · ${num(p.votes || 0)} votos</small></span><b>${p.seats}${o != null && !NOCOMP.has(p.id) ? `<small>(${o})</small>` : ''}</b></div><div class="tr"><div class="f" style="background:${p.color}" data-w="${(p.seats / max * 100).toFixed(1)}"></div></div></div>`; }).join('');
+  // mayorías
+  const sum = ids => parties.filter(p => ids.includes(p.id)).reduce((a, p) => a + p.seats, 0);
+  const inv = parties.filter(p => p.bloc === 'gobierno' || p.bloc === 'socios').reduce((a, p) => a + p.seats, 0);
+  const combos = [{ l: 'PP + Vox', n: sum(['PP', 'Vox']), c: 'linear-gradient(90deg,#1D84CE,#63BE21)' }, { l: 'Bloque de la investidura de 2023', n: inv, c: 'linear-gradient(90deg,#E30613,#E51C55)' }];
+  document.getElementById('majs').innerHTML = combos.map(c => `<div class="maj"><div class="n" data-n="${c.n}">0</div><div class="l">${c.l}</div><div class="s">${c.n >= 176 ? 'Supera la mayoría absoluta' : `Le faltan ${176 - c.n} escaños`}</div><div class="meter"><div class="f" style="background:${c.c}" data-w="${(c.n / 350 * 100).toFixed(1)}"></div><div class="need" style="left:${(176 / 350 * 100).toFixed(2)}%"><span>176</span></div></div></div>`).join('');
+  // mapa
+  const byId = Object.fromEntries((R.provinces || []).map(p => [p.id, p]));
+  const wins = {};
+  document.getElementById('map').setAttribute('viewBox', GEO.viewBox);
+  document.getElementById('map').innerHTML = GEO.locations.map(l => { const pr = byId[l.id]; const w = pr && [...pr.parties].sort((a, b) => b.pct - a.pct)[0]; if (w) wins[w.id] = (wins[w.id] || 0) + 1; return `<path class="prov" d="${l.path}" fill="${w ? (COL[w.id] || '#999') : '#2A3B55'}"/>`; }).join('');
+  document.getElementById('mleg').innerHTML = Object.entries(wins).sort((a, b) => b[1] - a[1]).map(([id, n]) => `<span><i style="background:${COL[id] || '#999'}"></i>${short(id)} en ${n}</span>`).join('');
+
+  // ---- línea de tiempo (pausada; el render la recorre cuadro por cuadro) ----
+  const tl = gsap.timeline({ paused: true });
+  const show = (id, at, dur) => { tl.fromTo('#' + id, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .6, ease: 'power3.out' }, at); tl.to('#' + id, { opacity: 0, y: -30, duration: .45, ease: 'power2.in' }, at + dur); };
+  show('s1', 0, 3.2);
+  tl.from('#t1', { scale: .92, duration: 1.2, ease: 'back.out(1.6)' }, .1);
+  show('s2', 3.6, 6.4);
+  const c = { n: 0 }; tl.to('.seat', { opacity: 1, scale: 1, transformOrigin: 'center', duration: .25, stagger: { each: 4 / 350 } }, 4.1);
+  tl.set('.seat', { opacity: 0 }, 0);
+  tl.to(c, { n: 350, duration: 4, ease: 'none', onUpdate: () => { document.getElementById('hc').textContent = Math.round(c.n); } }, 4.1);
+  tl.from('#leg div', { opacity: 0, x: -20, stagger: .08, duration: .4 }, 8.0);
+  show('s3', 10.4, 4.6);
+  tl.from('#bars .bar', { opacity: 0, y: 30, stagger: .15, duration: .5 }, 10.8);
+  document.querySelectorAll('#bars .f').forEach((f, i) => tl.to(f, { width: f.dataset.w + '%', duration: 1, ease: 'power2.out' }, 11.0 + i * .15));
+  show('s4', 15.4, 4.4);
+  document.querySelectorAll('#majs .maj').forEach((m, i) => { const n = m.querySelector('.n'), o = { v: 0 }; tl.from(m, { opacity: 0, y: 40, duration: .5 }, 15.8 + i * .7); tl.to(o, { v: +n.dataset.n, duration: 1.2, ease: 'power2.out', onUpdate: () => { n.textContent = Math.round(o.v); } }, 16 + i * .7); const f = m.querySelector('.meter .f'); tl.to(f, { width: f.dataset.w + '%', duration: 1.2, ease: 'power2.out' }, 16 + i * .7); });
+  show('s5', 20.2, 4.8);
+  tl.from('.prov', { opacity: 0, duration: .3, stagger: { each: 2.2 / 52, from: 'random' } }, 20.5);
+  tl.from('#mleg span', { opacity: 0, y: 14, stagger: .1, duration: .3 }, 23);
+  tl.fromTo('#s6', { opacity: 0, scale: .96 }, { opacity: 1, scale: 1, duration: .7, ease: 'power3.out' }, 25.4);
+  tl.to({}, { duration: 2.6 }, 26.1);
+  window.__tl = tl; window.__dur = tl.duration();
+  await document.fonts.ready;
+  return tl.duration();
+})();
+window.__seek = t => { window.__tl.seek(t, false); };
+</script>
+</body></html>
