@@ -1,6 +1,10 @@
 # Video: España 2026, así quedó el Congreso
 
-**Archivo:** `espana-congreso-vertical.mp4` (1080×1920, 29 s, sin audio). Sirve para Reels, TikTok, Shorts, historias y LinkedIn.
+**Archivos:**
+- `espana-congreso-vertical-voz.mp4`: 1080×1920, 31 s, con locución y música. Es el que conviene publicar.
+- `espana-congreso-vertical.mp4`: la misma versión, sin audio.
+
+Sirve para Reels, TikTok, Shorts, historias y LinkedIn.
 
 **Tipo:** orgánico. No es apto para anuncio en LinkedIn, porque muestra partidos y resultados.
 
@@ -32,3 +36,19 @@ En pantalla figura siempre la fuente: escrutinio provisional del Ministerio del 
 2. Corré `node tools/video/render.js <salida.mp4>`. Toma los datos de `data/especiales/espana-2026-resultados.json`.
 
 Para otra elección, se adapta `tools/video/congreso.html`: el título, la fuente y el mapa.
+
+## Locución y música
+
+**Guion** (`tools/video/locucion/espana-2026.tsv`):
+1. España votó. Así quedó el Congreso.
+2. Trescientos cincuenta escaños. El PP obtiene ciento treinta y dos; el PSOE, ciento dieciséis; y Vox, cincuenta y dos.
+3. El PP gana en votos. Vox suma diecinueve escaños más que en dos mil veintitrés.
+4. PP y Vox suman ciento ochenta y cuatro: superan la mayoría absoluta de ciento setenta y seis.
+5. El PP es el más votado en cuarenta de las cincuenta y dos provincias.
+6. Datos provisionales del Ministerio del Interior. Todo el detalle, en el Atlas.
+
+**Voz:** sintética, generada en el entorno de trabajo con Piper, voz "daniela" (español de Argentina). El modelo se entrenó con el corpus OpenSLR 61, de licencia CC BY-SA 4.0, así que corresponde atribuirlo. Crédito sugerido para la descripción: "Voz sintética: Piper (voz daniela, OpenSLR 61, CC BY-SA 4.0)".
+
+**Música:** base propia generada por código (`tools/video/musica.py`), sin derechos de terceros. Baja sola cuando entra la voz.
+
+**Cómo se rearma:** `tools/video/voz.sh <video_mudo.mp4> <locucion.tsv> <salida.mp4>`
