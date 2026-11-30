@@ -215,7 +215,18 @@
 })();
 </script>
 <style>html.i18n-wait body { opacity: 0; } body { transition: opacity .15s; }</style>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- PWA: se puede instalar como app en el celular y la compu -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="application-name" content="Atlas Político Electoral">
 <title>Atlas Político Electoral · 2026 — por Emmanuel Miranda, Martín Paratz y Ernesto Demian Abbott</title>
 <meta name="description" content="Cartografía interactiva del poder mundial en 2026: 197 países, sistemas electorales, ideologías de gobiernos, indicadores socioeconómicos comparados. Por Mg. Emmanuel Miranda, Lic. Martín Paratz y Abg. Ernesto Demian Abbott.">
 <meta name="author" content="Emmanuel Miranda, Martín Paratz, Ernesto Demian Abbott">
@@ -231,9 +242,13 @@
 <meta property="og:title" content="Atlas Político Electoral · 2026">
 <meta property="og:description" content="Cartografía interactiva del poder mundial en 2026: 197 países, sistemas electorales, ideologías de gobiernos, indicadores socioeconómicos comparados.">
 <meta property="og:locale" content="es_AR">
+<meta property="og:image" content="https://atlaspoliticoelectoral.com/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlaspoliticoelectoral.com/icons/og-image.png">
 <meta name="twitter:title" content="Atlas Político Electoral · 2026">
 <meta name="twitter:description" content="Cartografía interactiva del poder mundial en 2026 — 197 países comparados en 8 dimensiones.">
 
@@ -8154,17 +8169,17 @@
     </div>
     <div class="masthead-main">
       <a href="#" class="atlas-logo" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" aria-label="Volver al inicio del Atlas Político Electoral" title="Volver al inicio">
-        <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
-          <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.8"/>
-          <ellipse cx="32" cy="32" rx="29" ry="11" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
-          <ellipse cx="32" cy="32" rx="11" ry="29" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55"/>
-          <path d="M3 32 L61 32" stroke="currentColor" stroke-width="1.2" opacity="0.7"/>
-          <path d="M32 3 L32 61" stroke="currentColor" stroke-width="1.2" opacity="0.7"/>
-          <circle cx="20" cy="22" r="1.6" fill="var(--accent)"/>
-          <circle cx="40" cy="20" r="1.6" fill="var(--accent)"/>
-          <circle cx="44" cy="38" r="1.6" fill="var(--accent)"/>
-          <circle cx="22" cy="42" r="1.6" fill="var(--accent)"/>
-          <circle cx="30" cy="34" r="1.6" fill="var(--accent)"/>
+        <svg viewBox="0 0 512 512" width="56" height="56" aria-hidden="true">
+          <defs><clipPath id="mh-globe"><circle cx="256" cy="256" r="150"/></clipPath></defs>
+          <g clip-path="url(#mh-globe)" fill="none" stroke="currentColor" stroke-linecap="round">
+            <ellipse cx="256" cy="256" rx="62" ry="150" stroke-width="13" opacity=".85"/>
+            <path d="M106 256 H406" stroke-width="13" opacity=".85"/>
+            <path d="M124 186 Q256 214 388 186" stroke-width="10" opacity=".5"/>
+            <path d="M124 326 Q256 298 388 326" stroke-width="10" opacity=".5"/>
+          </g>
+          <circle cx="256" cy="256" r="150" fill="none" stroke="currentColor" stroke-width="16"/>
+          <circle cx="372" cy="150" r="58" fill="#E4572E" stroke="#0B1F3A" stroke-width="14"/>
+          <path d="M347 151 l17 18 l33 -36" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </a>
       <div class="masthead-grid">
@@ -8188,12 +8203,7 @@
 <!-- ===== TOPIC NAVIGATION — magazine-numbered style ===== -->
     <nav class="topic-nav topic-nav-sticky" id="topic-nav" aria-label="Navegación por tópico">
       <a href="#inicio" class="topic-nav-brand" onclick="window.__atlasGoTo('inicio');return false;" aria-label="Volver al inicio del Atlas" title="Volver al inicio">
-        <svg viewBox="0 0 64 64" width="24" height="24" aria-hidden="true">
-          <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2.2"/>
-          <ellipse cx="32" cy="32" rx="29" ry="11" fill="none" stroke="currentColor" stroke-width="1.4" opacity="0.6"/>
-          <ellipse cx="32" cy="32" rx="11" ry="29" fill="none" stroke="currentColor" stroke-width="1.4" opacity="0.6"/>
-          <path d="M3 32 L61 32" stroke="currentColor" stroke-width="1.4" opacity="0.75"/>
-        </svg>
+        <img src="/favicon.svg" width="26" height="26" alt="" style="border-radius:6px;display:block">
         <span class="topic-nav-brand-text">Atlas</span>
       </a>
       <a href="#espana" class="topic-nav-link is-special is-special-es" onclick="window.__scrollToSection(event, 'espana')">
@@ -37180,6 +37190,86 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     b.setAttribute('aria-pressed', b.dataset.lang === (window.ATLAS_LANG || 'es') ? 'true' : 'false');
     b.addEventListener('click', () => { if (b.dataset.lang !== window.ATLAS_LANG) window.__setLang(b.dataset.lang); });
   });
+})();
+</script>
+<!-- ===== Barra de pestañas (celular): navegación tipo app ===== -->
+<nav class="app-tabs" id="app-tabs" aria-label="Secciones principales">
+  <a href="#inicio" data-tab="inicio" onclick="return window.__atlasGoTo('inicio')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a>
+  <a href="#mapa" data-tab="mapa" onclick="return window.__atlasGoTo('mapa')"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="3.4" ry="8"/><path d="M4 12h16"/></svg><span>Mapa</span></a>
+  <a href="#especiales" data-tab="especiales" onclick="return window.__atlasGoTo('especiales')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 2.4 4.9 5.4.8-3.9 3.8.9 5.3-4.8-2.5-4.8 2.5.9-5.3L4.2 9.7l5.4-.8z"/></svg><span>Especiales</span></a>
+  <a href="#elecciones" data-tab="elecciones" onclick="return window.__atlasGoTo('elecciones')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg><span>Calendario</span></a>
+  <a href="#juegos" data-tab="juegos" onclick="return window.__atlasGoTo('juegos')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="10" rx="5"/><path d="M8 11v3M6.5 12.5h3M15.5 11.6h.01M17.5 13.4h.01"/></svg><span>Juegos</span></a>
+</nav>
+<style>
+  .app-tabs { display: none; }
+  @media (max-width: 760px) {
+    .app-tabs { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 1500;
+      background: rgba(255,255,255,.96); -webkit-backdrop-filter: saturate(1.4) blur(12px); backdrop-filter: saturate(1.4) blur(12px);
+      border-top: 1px solid var(--line, #E3E7EE); padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 20px rgba(11,22,40,.06); }
+    .app-tabs a { display: grid; justify-items: center; gap: 2px; padding: 4px 2px; color: #5B6678; text-decoration: none; font: 600 10.5px/1.1 Inter, system-ui, sans-serif; border-radius: 10px; -webkit-tap-highlight-color: transparent; }
+    .app-tabs svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .app-tabs a.is-on { color: #0B1F3A; }
+    .app-tabs a.is-on svg { stroke: #C2410C; stroke-width: 2.1; }
+    body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+    .pwa-install { bottom: calc(76px + env(safe-area-inset-bottom)) !important; }
+  }
+</style>
+<script>
+(function () {
+  var tabs = document.getElementById('app-tabs'); if (!tabs) return;
+  function sync() {
+    var v = document.body.getAttribute('data-view') || 'inicio';
+    if (document.documentElement.classList.contains('map-page')) v = 'mapa';
+    if (['brasil', 'eeuu', 'israel', 'espana', 'argentina'].indexOf(v) >= 0) v = 'especiales';
+    tabs.querySelectorAll('a').forEach(function (a) { var on = a.getAttribute('data-tab') === v; a.classList.toggle('is-on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  }
+  new MutationObserver(sync).observe(document.body, { attributes: true, attributeFilter: ['data-view'] });
+  new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+  sync();
+})();
+</script>
+<!-- ===== PWA: registro del service worker y botón para instalar ===== -->
+<style>
+  .pwa-install { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translate(-50%, 140%); z-index: 2000;
+    display: flex; align-items: center; gap: 12px; width: min(460px, calc(100vw - 24px)); box-sizing: border-box;
+    background: #0B1F3A; color: #F4EFE6; border-radius: 16px; padding: 12px 12px 12px 14px; box-shadow: 0 18px 40px rgba(11,22,40,.35);
+    font: 500 14px/1.35 Inter, system-ui, sans-serif; transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+  .pwa-install.is-on { transform: translate(-50%, 0); }
+  .pwa-install img { width: 44px; height: 44px; border-radius: 11px; flex: none; }
+  .pwa-install b { display: block; font-size: 15px; color: #fff; }
+  .pwa-install small { opacity: .8; }
+  .pwa-install .pwa-go { margin-left: auto; background: #F2C200; color: #0B1628; border: 0; border-radius: 999px; padding: 9px 15px; font: 700 14px Inter, system-ui, sans-serif; cursor: pointer; white-space: nowrap; }
+  .pwa-install .pwa-x { background: none; border: 0; color: #F4EFE6; opacity: .7; font-size: 20px; line-height: 1; cursor: pointer; padding: 4px; }
+  @media (display-mode: standalone) {
+    .topic-nav-sticky { padding-top: env(safe-area-inset-top); }
+    body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+  }
+</style>
+<div class="pwa-install" id="pwa-install" role="dialog" aria-label="Instalar el Atlas" hidden>
+  <img src="/icons/icon-192.png" alt="">
+  <div><b>Instalá el Atlas</b><small id="pwa-msg">Abrilo como app, con acceso directo y carga más rápida.</small></div>
+  <button type="button" class="pwa-go" id="pwa-go">Instalar</button>
+  <button type="button" class="pwa-x" id="pwa-x" aria-label="Ahora no">×</button>
+</div>
+<script>
+(function () {
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+  }
+  var box = document.getElementById('pwa-install'); if (!box) return;
+  var standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  var seen = 0; try { seen = +localStorage.getItem('atlas-pwa-dismiss') || 0; } catch (e) {}
+  if (standalone || Date.now() - seen < 14 * 864e5) return; // no insistir: se vuelve a ofrecer a las dos semanas
+  var deferred = null;
+  var show = function (msg, btn) { if (msg) document.getElementById('pwa-msg').textContent = msg; if (btn === false) document.getElementById('pwa-go').hidden = true; box.hidden = false; requestAnimationFrame(function () { box.classList.add('is-on'); }); };
+  var hide = function () { box.classList.remove('is-on'); setTimeout(function () { box.hidden = true; }, 400); try { localStorage.setItem('atlas-pwa-dismiss', String(Date.now())); } catch (e) {} };
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; setTimeout(function () { show(); }, 8000); });
+  document.getElementById('pwa-go').addEventListener('click', function () { if (!deferred) return hide(); deferred.prompt(); deferred.userChoice.finally(function () { deferred = null; hide(); }); });
+  document.getElementById('pwa-x').addEventListener('click', hide);
+  window.addEventListener('appinstalled', hide);
+  // iPhone y iPad no avisan: se explica cómo agregarlo desde Compartir
+  var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && /safari/i.test(navigator.userAgent) && !/crios|fxios/i.test(navigator.userAgent);
+  if (ios) setTimeout(function () { show('Tocá Compartir y después “Agregar a inicio” para tenerlo como app.', false); }, 12000);
 })();
 </script>
 </body>
