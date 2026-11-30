@@ -159,7 +159,7 @@ window.__ready = (async () => {
   tl.from('.prov', { opacity: 0, duration: .3, stagger: { each: 2.2 / 52, from: 'random' } }, 20.5);
   tl.from('#mleg span', { opacity: 0, y: 14, stagger: .1, duration: .3 }, 23);
   tl.fromTo('#s6', { opacity: 0, scale: .96 }, { opacity: 1, scale: 1, duration: .7, ease: 'power3.out' }, 25.4);
-  tl.to({}, { duration: 2.6 }, 26.1);
+  tl.to({}, { duration: 4.6 }, 26.1);
   window.__tl = tl; window.__dur = tl.duration();
   await document.fonts.ready;
   return tl.duration();
