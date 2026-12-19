@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-19T12:00:00-03:00",
+ "updatedAt": "2026-12-19T12:00:00-03:00",
  "refreshSeconds": 300,
  "specials": [
   {
@@ -7,10 +7,10 @@
    "view": "espana",
    "status": "active",
    "iso": "ESP",
-   "tag": "Especial · vota el 29 de noviembre",
+   "tag": "Especial · resultados",
    "title": "España 2026",
    "date": "2026-11-29",
-   "blurb": "Generales anticipadas del 29 de noviembre: 350 diputados en 52 provincias y 176 para la mayoría absoluta. Calculadora de mayorías con las encuestas, Congreso actual, candidatos y relación con Argentina."
+   "blurb": "El PP ganó con 132 escaños y suma 184 con Vox, por encima de los 176 de la mayoría. El mapa provincia por provincia con votos y cambios desde 2023, el Congreso escaño por escaño y la calculadora de mayorías. Sánchez sigue en funciones hasta la investidura."
   },
   {
    "id": "juegos",
@@ -27,7 +27,7 @@
    "tag": "Especial · resultados",
    "title": "EE.UU. · Midterms",
    "date": "2026-11-03",
-   "blurb": "Los demócratas recuperan el Congreso: 54 a 44 en el Senado y 254 a 165 en la Cámara (AP, 10/11). Resultados estado por estado y por condado, la Cámara distrito por distrito y fichas para compartir.",
+   "blurb": "Los demócratas recuperan el Congreso: desde el 3 de enero, 56 a 44 en el Senado (con los independientes) y 260 a 175 en la Cámara (provisorio). Resultados estado por estado y por condado, la Cámara distrito por distrito y fichas para compartir.",
    "view": "eeuu"
   },
   {
@@ -48,7 +48,7 @@
    "tag": "Especial · resultado",
    "title": "Israel 2026",
    "date": "2026-10-27",
-   "blurb": "Resultados oficiales: el bloque de Netanyahu suma 53 bancas, la oposición judía 48 y los partidos árabes 19. Herzog le encargó formar gobierno a Gadi Eisenkot, con plazo hasta el 6 de diciembre. Calculadora de coaliciones."
+   "blurb": "Resultados oficiales: el bloque de Netanyahu sumó 53 bancas, la oposición judía 48 y los partidos árabes 19. Gadi Eisenkot formó un gobierno minoritario y juró como primer ministro el 10 de diciembre."
   },
   {
    "id": "brasil-2026",
@@ -73,6 +73,34 @@
   }
  ],
  "notes": [
+  {
+   "date": "2026-12-19",
+   "tag": "Nuevo",
+   "text": "Nuevo en la portada: «Esto pasó en el mundo electoral en 2026», el informe de todas las elecciones nacionales del año, con filtros por mes, región y resultado."
+  },
+  {
+   "date": "2026-12-19",
+   "tag": "España",
+   "view": "espana",
+   "text": "España: con el voto del exterior, el último escaño de A Coruña pasó del BNG al PSOE (provisorio hasta el BOE). Queda PP 132, PSOE 117, Vox 52. Sánchez sigue en funciones y las Cortes se constituyen el 23 de diciembre."
+  },
+  {
+   "date": "2026-12-19",
+   "tag": "Resultados",
+   "text": "Gambia: Adama Barrow ganó un tercer mandato con el 39,25% de los votos frente al 34,50% de Ousainou Darboe (IEC). Dominica: el Partido Laborista de Skerrit ganó 16 de 21 bancas el 16 de diciembre (provisorio)."
+  },
+  {
+   "date": "2026-12-19",
+   "tag": "Israel",
+   "view": "israel",
+   "text": "Israel: Gadi Eisenkot juró como primer ministro el 10 de diciembre al frente de un gobierno minoritario de cinco partidos, aprobado por 58 a 50. Termina la etapa de Netanyahu."
+  },
+  {
+   "date": "2026-12-19",
+   "tag": "Próximas",
+   "view": "elecciones",
+   "text": "Próximas elecciones: Serbia elige presidente el 27 de diciembre; Nigeria vota el 16 de enero; Kirguistán, el 27; Camerún, el 7 de febrero; Sudán del Sur, el 11; Mongolia, el 25, y El Salvador, el 28."
+  },
   {
    "date": "2026-11-19",
    "tag": "Nuevo",

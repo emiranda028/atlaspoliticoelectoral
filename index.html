@@ -9610,10 +9610,11 @@ const Y26_HITOS = [
   { iso: 'COL', text: 'Abelardo de la Espriella ganó el balotaje frente a Iván Cepeda: el gobierno pasa de la izquierda a la derecha.' },
   { iso: 'SRB', text: 'La Lista Estudiantil ganó con mayoría absoluta y terminó con 14 años de gobiernos del SNS.' },
   { iso: 'BRA', text: 'Lula fue reelecto en el balotaje con el 51,8% frente a Flávio Bolsonaro.', view: 'brasil' },
-  { iso: 'ISR', text: 'Parlamento sin mayoría: el presidente Herzog encargó formar gobierno a Gadi Eisenkot.', view: 'israel' },
+  { iso: 'ISR', text: 'Parlamento sin mayoría. Gadi Eisenkot (Yashar) formó un gobierno minoritario y juró como primer ministro el 10 de diciembre: termina la etapa de Netanyahu.', view: 'israel' },
   { iso: 'BGR', text: 'Iliana Iotova es la primera mujer elegida presidenta de Bulgaria.' },
   { iso: 'USA', text: 'En las elecciones de medio mandato, los demócratas ganaron el control de las dos cámaras del Congreso.', view: 'eeuu' },
-  { iso: 'ESP', text: 'El PP fue primero con 132 escaños; con Vox suma 184, por encima de los 176 de la mayoría. Falta la investidura.', view: 'espana' }
+  { iso: 'GMB', text: 'Adama Barrow ganó un tercer mandato con el 39,3% en una elección a una sola vuelta.' },
+  { iso: 'ESP', text: 'El PP fue primero con 132 escaños; con Vox suma 184, por encima de los 176 de la mayoría. Sánchez sigue en funciones hasta la investidura.', view: 'espana' }
 ];
 const Y26_OUT = {
   cambio: { label: 'Cambió quién gobierna', color: 'var(--accent)' },
@@ -11767,8 +11768,8 @@ const COUNTRIES = [
       ]
     },
     nextElection: {
-      year: 2029,
-      type: "Presidencial"
+      year: 2027,
+      type: "Presidencial, legislativas y municipales (28 feb 2027)"
     },
     electors: 6200000,
     economy: {
@@ -12621,7 +12622,7 @@ const COUNTRIES = [
     region: "Europa",
     system: "Monarquía parlamentaria",
     leader: {
-      title: "Presidente del Gobierno",
+      title: "Presidente del Gobierno (en funciones)",
       name: "Pedro Sánchez",
       party: "PSOE",
       since: "2018-06-02",
@@ -12645,35 +12646,41 @@ const COUNTRIES = [
       }
     },
     lastElection: {
-      year: 2023,
-      type: "Generales (23 jul)",
-      turnout: 70.4,
+      year: 2026,
+      type: "Generales anticipadas (29 nov)",
+      turnout: 79.52,
+      note: "Votos del escrutinio provisional (99,97%, Ministerio del Interior). Escaños con el voto exterior (CERA) del escrutinio general: un escaño de A Coruña pasó del BNG al PSOE (provisorio hasta el BOE). Sánchez sigue en funciones hasta la investidura.",
       results: [
         {
           party: "PP (Feijóo)",
-          pct: 33.1,
-          seats: 137
+          pct: 32.53,
+          seats: 132
         },
         {
           party: "PSOE (Sánchez)",
-          pct: 31.7,
-          seats: 121
+          pct: 28.87,
+          seats: 117
         },
         {
-          party: "Vox",
-          pct: 12.4,
-          seats: 33
+          party: "Vox (Abascal)",
+          pct: 16.1,
+          seats: 52
         },
         {
-          party: "Sumar",
-          pct: 12.3,
-          seats: 31
+          party: "Frente Amplio / Sumar",
+          pct: 5.1,
+          seats: 10
+        },
+        {
+          party: "ERC",
+          pct: 3.0,
+          seats: 11
         }
       ]
     },
     nextElection: {
-      year: 2026,
-      type: "Generales anticipadas (29 nov 2026)"
+      year: 2030,
+      type: "Generales (a más tardar 2030; antes si no hay investidura)"
     },
     electors: 37500000,
     economy: {
@@ -12927,7 +12934,7 @@ const COUNTRIES = [
     region: "Europa",
     system: "Monarquía parlamentaria federal",
     leader: {
-      title: "Primer Ministro",
+      title: "Primer Ministro (en funciones)",
       name: "Bart De Wever",
       party: "Nueva Alianza Flamenca (N-VA)",
       since: "2025-02-03",
@@ -15475,12 +15482,12 @@ const COUNTRIES = [
     region: "Oriente Medio",
     system: "República parlamentaria",
     leader: {
-      title: "Primer Ministro (en funciones)",
-      name: "Benjamin Netanyahu",
-      party: "Likud",
-      since: "2022-12-29",
+      title: "Primer Ministro",
+      name: "Gadi Eisenkot",
+      party: "Yashar",
+      since: "2026-12-10",
       gender: "M",
-      wikiName: "Benjamin_Netanyahu"
+      wikiName: "Gadi_Eisenkot"
     },
     ideology: "right",
     legislature: {
@@ -17536,8 +17543,8 @@ const COUNTRIES = [
       ]
     },
     nextElection: {
-      year: 2027,
-      type: "Presidencial anticipada (fecha por fijar; entre fin dic 2026 y feb 2027)"
+      year: 2026,
+      type: "Presidencial anticipada (27 dic 2026)"
     },
     electors: 6500000,
     economy: {
@@ -18950,8 +18957,8 @@ const COUNTRIES = [
       ]
     },
     nextElection: {
-      year: 2032,
-      type: "Presidencial"
+      year: 2027,
+      type: "Legislativas y municipales (7 feb 2027)"
     },
     electors: 7800000,
     economy: {
@@ -20112,7 +20119,7 @@ const COUNTRIES = [
     },
     nextElection: {
       year: 2027,
-      type: "Presidencial"
+      type: "Presidencial extraordinaria (25 feb 2027)"
     },
     electors: 2200000,
     economy: {
@@ -20938,7 +20945,7 @@ const COUNTRIES = [
     },
     nextElection: {
       year: 2027,
-      type: "Generales (entre dic 2026 y feb 2027)"
+      type: "Generales y referéndum constitucional (propuesta: 3 feb 2027; plazo: 6 feb)"
     },
     electors: 700000,
     economy: {
@@ -25173,27 +25180,33 @@ const COUNTRIES = [
       }
     },
     lastElection: {
-      year: 2022,
-      type: "Parlamentarias (9 abr)",
-      turnout: 49.0,
+      year: 2026,
+      type: "Presidencial (5 dic)",
+      turnout: 68.83,
       results: [
         {
-          party: "NPP (Barrow)",
-          pct: 33.4,
-          seats: 19
+          party: "Adama Barrow (NPP)",
+          pct: 39.25
         },
         {
-          party: "UDP",
-          pct: 31.0,
-          seats: 15
+          party: "Ousainou Darboe (UDP)",
+          pct: 34.5
+        },
+        {
+          party: "Talib Ahmed Bensouda (UNITE)",
+          pct: 13.24
+        },
+        {
+          party: "Almameh Gibba (indep.)",
+          pct: 11.35
         }
       ]
     },
     nextElection: {
-      year: 2026,
-      type: "Presidencial (5 dic 2026)"
+      year: 2027,
+      type: "Parlamentarias"
     },
-    electors: 970000,
+    electors: 1146474,
     economy: {
       gdpGrowth: [
         {
@@ -27256,24 +27269,26 @@ const COUNTRIES = [
       }
     },
     lastElection: {
-      year: 2022,
-      type: "Generales (6 dic, boicot opositor)",
-      turnout: 51.0,
+      year: 2026,
+      type: "Generales anticipadas (16 dic)",
+      note: "Resultado provisorio (prensa regional; sin acta oficial consultada).",
       results: [
         {
-          party: "DLP (Skerrit)",
-          pct: 99.0,
-          seats: 19
+          party: "Dominica Labour Party (Skerrit)",
+          seats: 16
         },
         {
-          party: "Independientes",
-          pct: 1.0,
-          seats: 2
+          party: "United Workers' Party",
+          seats: 4
+        },
+        {
+          party: "Independiente",
+          seats: 1
         }
       ]
     },
     nextElection: {
-      year: 2027,
+      year: 2031,
       type: "Generales"
     },
     electors: 75000,
@@ -32346,15 +32361,19 @@ const KNOWN_ELECTION_DATES = {
   'BIH': { day: 1,  month: 9,  year: 2030 },   // Bosnia — próximas generales oct 2030 (votó el 4 oct 2026)
   'LVA': { day: 1,  month: 9,  year: 2030 },   // Letonia — próximas parlamentarias oct 2030 (votó el 3 oct 2026)
 
-  'GMB': { day: 5, month: 11, year: 2026 },   // actualizado sep 2026
+  'SRB': { day: 27, month: 11, year: 2026 },  // Serbia — presidencial anticipada (convocada el 26/11/2026)
   // ============ 2027 ============
   'NGA': { day: 16, month: 0,  year: 2027 },   // Nigeria — presidencial 16 ene 2027
+  'KGZ': { day: 27, month: 0,  year: 2027 },   // Kirguistán — presidencial (CEC vía Kabar, dic 2026; provisorio)
+  'CMR': { day: 7,  month: 1,  year: 2027 },   // Camerún — legislativas y municipales (decreto 2026/345; provisorio)
+  'SSD': { day: 11, month: 1,  year: 2027 },   // Sudán del Sur — generales (NEC, 14/11/2026; provisorio)
+  'MNG': { day: 25, month: 1,  year: 2027 },   // Mongolia — presidencial extraordinaria (convocada el 4/12/2026)
+  'SLV': { day: 28, month: 1,  year: 2027 },   // El Salvador — presidencial, legislativas y municipales (TSE, 30/9/2026)
   'ARG': { day: 24, month: 9,  year: 2027 },   // Argentina — presidencial 24 oct 2027
   'POL': { day: 15, month: 9,  year: 2027 },   // Polonia — parlamentarias oct 2027
-  'ESP': { day: 29, month: 10, year: 2026 },   // España — generales anticipadas 29 nov 2026 (convocadas el 5 oct)
   'ITA': { day: 30, month: 5,  year: 2027 },   // Italia — generales 2027
 
-  'FJI': { day: 6, month: 1, year: 2027 },   // plazo constitucional máximo; sin convocatoria (FEO, 24/11/2026)
+  'FJI': { day: 6, month: 1, year: 2027 },   // plazo constitucional máximo; Rabuka propuso el 3/2 (writ pendiente, FEO 19/12/2026)
   'FRA': { day: 18, month: 3, year: 2027 },   // actualizado sep 2026
   'MEX': { day: 6, month: 5, year: 2027 },   // actualizado sep 2026
   'FIN': { day: 18, month: 3, year: 2027 },   // actualizado sep 2026
@@ -36572,9 +36591,9 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     ];
     const final = R.pctCounted >= 100 || !!(live.espana && live.espana.dates && esPhase(live.espana).id === 'final');
     return `<section class="esp-sec es-live" id="es-sec-resultados">
-      <div class="esp-sec-head"><span class="kicker">${final ? 'Resultado' : 'En vivo'} · Escrutinio ${final ? 'provisional completo' : 'provisional'}</span>
-        <h3>${final ? 'Así queda el Congreso con el escrutinio provisional' : 'El Congreso, escaño por escaño'}</h3>
-        <p>${final ? 'Reparto de los 350 escaños con el ' + fmtPct(Math.min(R.pctCounted, 100), 2) + ' escrutado. Falta sumar el voto de los españoles en el exterior (CERA), que se cuenta en el escrutinio general desde el miércoles y puede mover algún escaño.' : `Se actualiza solo a medida que avanza el conteo. Con el ${fmtPct(R.pctCounted, 1)} escrutado los escaños todavía pueden moverse, sobre todo en las provincias más chicas.`} Es el escrutinio provisional del Ministerio del Interior: el definitivo lo hacen las juntas electorales a partir del miércoles.</p></div>
+      <div class="esp-sec-head"><span class="kicker">${final ? 'Resultado' : 'En vivo'} · ${R.cera ? 'con el voto exterior (provisorio)' : 'Escrutinio provisional'}</span>
+        <h3>${final ? (R.cera ? 'Así queda el Congreso' : 'Así queda el Congreso con el escrutinio provisional') : 'El Congreso, escaño por escaño'}</h3>
+        <p>${final ? 'Reparto de los 350 escaños con el ' + fmtPct(Math.min(R.pctCounted, 100), 2) + ' escrutado' + (R.cera ? '. ' + R.cera.text : '. Falta sumar el voto de los españoles en el exterior (CERA), que se cuenta en el escrutinio general y puede mover algún escaño.') : `Se actualiza solo a medida que avanza el conteo. Con el ${fmtPct(R.pctCounted, 1)} escrutado los escaños todavía pueden moverse, sobre todo en las provincias más chicas.`} ${final ? (R.cera ? '' : 'Los votos son los del escrutinio provisional del Ministerio del Interior; el resultado oficial lo proclaman las juntas electorales.') : 'Es el escrutinio provisional del Ministerio del Interior: el definitivo lo hacen las juntas electorales a partir del miércoles.'}</p></div>
       <div class="es-live-progress">
         <div><span>Escrutado</span><b>${fmtPct(R.pctCounted, 2)}</b><div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(R.pctCounted, 100)}%;background:#AA151B"></div></div></div>
         ${R.turnout != null ? `<div><span>Participación</span><b>${fmtPct(R.turnout, 2)}</b><small>sin el voto del exterior (CERA)</small></div>` : ''}
@@ -36717,7 +36736,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     const COL = { PP: '#1D84CE', PSOE: '#E30613', Vox: '#63BE21', Sumar: '#E51C55', Podemos: '#6B2E68' };
     const final = R.pctCounted >= 100 || !!(live.espana && live.espana.dates && esPhase(live.espana).id === 'final');
     return `
-      <div class="next-card-kicker"><span class="live-dot" style="background:#F1BF00"></span>${final ? 'Generales del 29-N · escrutinio provisional ' + fmtPct(Math.min(R.pctCounted, 100), 2) : 'En vivo · ' + esc(esResStatus())}</div>
+      <div class="next-card-kicker"><span class="live-dot" style="background:#F1BF00"></span>${final ? 'Generales del 29-N · ' + (R.cera ? 'con el voto exterior (provisorio)' : 'escrutinio provisional ' + fmtPct(Math.min(R.pctCounted, 100), 2)) : 'En vivo · ' + esc(esResStatus())}</div>
       <div class="next-card-title">${flagOf('ESP')} España: ${final ? 'así queda el Congreso' : 'el escrutinio, en vivo'}</div>
       <div class="nc-res">${ps.map(p => `<div class="nc-row"><span>${esc(p.party)} <small>${p.pct != null ? fmtPct(p.pct, 1) : ''}</small></span><b>${p.seats} <small>escaños</small></b><div class="nc-track"><div style="width:${Math.min(p.seats / need * 100, 100)}%;background:${COL[p.id] || leanColor(p.lean)}"></div></div></div>`).join('')}</div>
       <div class="next-card-sub">PP + Vox: <b>${pv}</b> escaños (${pv >= need ? 'alcanzan' : 'no llegan a'} los ${need})${R.turnout != null ? ` · participación ${fmtPct(R.turnout, 1)}` : ''}</div>

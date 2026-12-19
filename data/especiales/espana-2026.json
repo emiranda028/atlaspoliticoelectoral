@@ -1,8 +1,8 @@
 {
  "id": "espana-2026",
  "title": "Elecciones generales 2026",
- "updatedAt": "2026-11-29T14:20:00-03:00",
- "lede": "España vuelve a las urnas el domingo 29 de noviembre, ocho meses antes de lo previsto: Pedro Sánchez disolvió las Cortes después de que el Congreso le tumbara dos decretos de vivienda. En las últimas encuestas antes de la veda, el PP sale primero en 20 de 23 y la suma con Vox supera los 176 diputados de la mayoría absoluta en 21; el PSOE recortó distancia en la última semana y el CIS, SW Demoscopia y Cluster17 lo ponen adelante. Tras el choque de trenes de Urda renunció el ministro Óscar Puente.",
+ "updatedAt": "2026-12-19T12:00:00-03:00",
+ "lede": "España votó el domingo 29 de noviembre, ocho meses antes de lo previsto. El PP fue el más votado (32,5%) y sacó 132 escaños; el PSOE, 117, y Vox, 52. PP y Vox suman 184, por encima de los 176 de la mayoría absoluta. Con el voto del exterior, el último escaño de A Coruña pasó del BNG al PSOE (provisorio hasta el BOE). Pedro Sánchez sigue como presidente en funciones: las Cortes se constituyen el 23 de diciembre y después llegan la ronda de consultas del rey y la investidura.",
  "dates": {
   "pollsOpen": "2026-11-29T09:00:00+01:00",
   "pollsClose": "2026-11-29T20:00:00+01:00",
@@ -1755,6 +1755,14 @@
   {
    "date": "2026-11-29",
    "label": "Elecciones generales (29N)"
+  },
+  {
+   "date": "2026-11-30",
+   "label": "Real Decreto 1084/2026: Sánchez cesa y sigue como presidente en funciones (BOE, 1/12)"
+  },
+  {
+   "date": "2026-12-04",
+   "label": "Escrutinio general con el voto exterior (CERA): un escaño de A Coruña pasa del BNG al PSOE (provisorio)"
   },
   {
    "date": "2026-12-16",
