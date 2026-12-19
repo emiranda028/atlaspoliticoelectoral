@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-24",
+ "updatedAt": "2026-12-19",
  "note": "Resúmenes elaborados por el equipo del Atlas a partir de organismos electorales y prensa. Las fechas marcadas como estimadas no están oficialmente convocadas.",
  "briefs": {
   "AGO": {
@@ -199,7 +199,7 @@
    ],
    "polls": "Encuestas de 2026 (Reale Dalla Torre, Mide, entre otras) ubican a Milei primero y a Kicillof segundo, con balotaje ajustado entre ambos.",
    "stake": "¿Logra Milei la reelección o el peronismo recupera la Casa Rosada?",
-   "summary": "Argentina elige presidente el cuarto domingo de octubre de 2027, según el Código Electoral. Las PASO fueron suspendidas en 2025 por la Ley 27.783 y su realización en 2027 depende de la reforma electoral que se discute en el Congreso: el 18 de noviembre de 2026 pasó a la firma en el Senado un dictamen que las suspende solo para 2027; falta la votación en el recinto.",
+   "summary": "Argentina elige presidente el cuarto domingo de octubre de 2027, según el Código Electoral. Las PASO, suspendidas en 2025 por la Ley 27.783, tampoco se harán en 2027: el Congreso sancionó su suspensión solo para esa elección (Senado, 26/11/2026; Diputados, 16/12/2026, provisorio hasta la publicación en el Boletín Oficial).",
    "result": null,
    "sources": [
     {
@@ -625,9 +625,9 @@
    }
   },
   "DMA": {
-   "date": "2028-05-15",
-   "dateConfirmed": false,
-   "status": "upcoming",
+   "date": "2026-12-16",
+   "dateConfirmed": true,
+   "status": "held",
    "offices": "21 escaños electos de la Cámara de la Asamblea",
    "electorate": null,
    "electorateNote": "Sin dato verificado",
@@ -651,9 +651,17 @@
    ],
    "polls": null,
    "stake": "¿Extiende el Partido Laborista su hegemonía de más de dos décadas?",
-   "summary": "Tras la elección anticipada del 6 de diciembre de 2022, boicoteada por la oposición, la siguiente vence a más tardar a comienzos de 2028 (Wikipedia cita el 6 de mayo de 2028), por lo que podría no celebrarse en 2027. No hay fecha anunciada.",
-   "result": null,
+   "summary": "Skerrit adelantó las elecciones, que vencían en 2028. La oposición, que boicoteó la votación de 2022, volvió a competir.",
+   "result": "El Dominica Labour Party de Roosevelt Skerrit ganó 16 de las 21 bancas en las generales anticipadas; el United Workers' Party sacó 4 y un independiente, 1. Skerrit sigue como primer ministro. Dato provisorio: sin acta oficial consultada.",
    "sources": [
+    {
+     "label": "Caribbean360 – Skerrit gana otra vez: 16 bancas",
+     "url": "https://caribbean360.com/dominica-s-skerrit-wins-again-16-seats-a-stronger-opposition-and-a-cbi-clock"
+    },
+    {
+     "label": "Yahoo News – Dominica va a las urnas",
+     "url": "https://www.yahoo.com/news/articles/dominica-heads-polls-skerrit-looks-120848020.html"
+    },
     {
      "label": "Wikipedia: next Dominican general election",
      "url": "https://en.wikipedia.org/wiki/2027_Dominican_general_election"
@@ -772,6 +780,26 @@
    "why": "España es la cuarta economía de la eurozona y uno de los últimos grandes gobiernos socialdemócratas de Europa; un relevo con Vox en el gobierno movería el mapa político de la UE. La votación funciona además como plebiscito sobre la crisis de la vivienda, el gran tema social del país.",
    "sources": [
     {
+     "label": "BOE – Real Decreto 1084/2026 (cese de Sánchez, en funciones)",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185"
+    },
+    {
+     "label": "Congreso de los Diputados – sesión constitutiva del 23 de diciembre",
+     "url": "https://www.congreso.es/"
+    },
+    {
+     "label": "Ministerio del Interior – escrutinio provisional",
+     "url": "https://resultados.29neleccionesgenerales.com/escrutinio/congreso"
+    },
+    {
+     "label": "COPE – el voto CERA da al PSOE un escaño en A Coruña",
+     "url": "https://www.cope.es/emisoras/galicia/a-coruna-provincia/noticias/voto-cera-le-da-psoe-escano-coruna-arrebata-bng-20261204_3488910.html"
+    },
+    {
+     "label": "The Objective – el PSOE le arrebata un escaño al BNG",
+     "url": "https://theobjective.com/espana/politica/2026-12-04/psoe-arrebata-bng-escano-coruna/"
+    },
+    {
      "label": "France 24 – Sánchez convoca elecciones anticipadas",
      "url": "https://www.france24.com/en/europe/20261005-spanish-pm-sanchez-calls-snap-election-for-november-29"
     },
@@ -800,9 +828,9 @@
      "url": "https://www.theolivepress.es/spain-news/2026/10/05/who-will-win-spains-snap-election-on-november-29-and-what-do-the-five-main-parties-stand-for/"
     }
    ],
-   "status": "upcoming",
+   "status": "held",
    "dateConfirmed": true,
-   "result": null,
+   "result": "El PP fue el más votado (32,5%) y obtuvo 132 escaños; el PSOE, 117, y Vox, 52. PP y Vox suman 184, por encima de los 176 de la mayoría absoluta. Con el voto del exterior (CERA), el último escaño de A Coruña pasó del BNG al PSOE (provisorio hasta que la Junta Electoral Central publique el resultado en el BOE). Participación provisional: 79,5%. Pedro Sánchez sigue como presidente en funciones (Real Decreto 1084/2026); las Cortes se constituyen el 23 de diciembre y después llega la investidura.",
    "verified": true,
    "argentina": {
     "level": "relación tensa",
@@ -1046,9 +1074,21 @@
    ],
    "polls": null,
    "stake": "¿Retiene Rabuka el poder en la primera elección tras la disolución de FijiFirst, el partido de Bainimarama?",
-   "summary": "Todavía no hay convocatoria: la Oficina Electoral no publicó fecha. La Constitución obliga a votar a más tardar el 6 de febrero de 2027 (la fecha que se muestra es ese límite), y Rabuka anticipó que sería entre el 24 de diciembre de 2026 y la primera semana de febrero. Antes, la Oficina Electoral informó en octubre de 2026 un referéndum nacional propuesto para el 9 de diciembre de 2026 (pendiente confirmar si ya está convocado). Hay un récord de diez partidos registrados.",
+   "summary": "Todavía no hay convocatoria: la Oficina Electoral (FEO) dice que el plazo para emitir el decreto (writ) vence el 24 de diciembre de 2026, y la Constitución obliga a votar a más tardar el 6 de febrero de 2027 (la fecha que se muestra es ese límite). El primer ministro Rabuka propuso votar el 3 de febrero, junto con un referéndum: el 17 de diciembre el Parlamento aprobó por 35 a 17 la reforma que reemplaza la Constitución de 2013 y la somete a consulta. El referéndum que se mencionaba para el 9 de diciembre no se hizo. Hay un récord de diez partidos registrados.",
    "result": null,
    "sources": [
+    {
+     "label": "FEO – el plazo del writ vence el 24/12/2026",
+     "url": "https://www.feo.org.fj/feo-ramps-up-urban-voter-registration-as-writ-deadline-draws-near/"
+    },
+    {
+     "label": "Fijivillage – Rabuka sugiere el 3 de febrero",
+     "url": "https://www.fijivillage.com/news/pm-suggests-feb-3rd-2027-for-elections-and-referendum-6813e1/"
+    },
+    {
+     "label": "FBC News – se aprueba la reforma constitucional",
+     "url": "https://www.fbcnews.com.fj/news/constitution-bill-passes-as-fiji-moves-towards-referendum/"
+    },
     {
      "label": "Oficina Electoral de Fiyi: preparativos de la elección y del referéndum",
      "url": "https://www.feo.org.fj/supervisor-of-elections-briefs-political-parties-on-general-election-and-national-referendum-preparations/"
@@ -1262,7 +1302,7 @@
   "GMB": {
    "date": "2026-12-05",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "held",
    "offices": "Presidente de la República",
    "electorate": null,
    "electorateNote": "Sin cifra final: 962.157 en 2021 más 212.095 inscriptos en el registro complementario de 2026 (IEC)",
@@ -1307,8 +1347,16 @@
    "polls": "La encuesta de CepRass para Gambia Participates (agosto de 2026) da Barrow 32%, Darboe 25%, Bensouda 19% y 17% de indecisos.",
    "stake": "¿Consigue Barrow un tercer mandato frente a una oposición dividida?",
    "summary": "La Comisión Electoral Independiente confirmó el 5 de diciembre y aceptó 8 candidaturas: Adama Barrow (NPP), Ousainou Darboe (UDP), Talib Ahmed Bensouda (UNITE), Modou Lamin Sima (APC), Ebrima Tabora Manneh (PAP) y tres independientes, Isatou Touray, Lamin J. Darbo y Almameh Gibba. Se vota a una sola vuelta, por mayoría simple.",
-   "result": null,
+   "result": "Adama Barrow (NPP) fue reelecto para un tercer mandato con 309.774 votos (39,25%), frente a 272.222 (34,50%) de Ousainou Darboe (UDP), 104.499 (13,24%) de Talib Ahmed Bensouda (UNITE) y 89.594 (11,35%) de Almameh Gibba (independiente). Votaron 789.134 de 1.146.474 inscriptos (68,8%). La IEC proclamó el resultado el 6 de diciembre; no hay fecha oficial de asunción.",
    "sources": [
+    {
+     "label": "IEC – The Gambia Presidential Election Results 2026 (PDF)",
+     "url": "https://iec.gm/download/the-gambia-presidential-election-results-2026/"
+    },
+    {
+     "label": "Misión de observación de la UE – declaración preliminar",
+     "url": "https://www.eeas.europa.eu/sites/default/files/2026/documents/EU%20EOM%20The%20Gambia%202026%20Preliminary%20Statement_0.pdf"
+    },
     {
      "label": "Comisión Electoral Independiente de Gambia",
      "url": "https://iec.gm/"
@@ -1706,8 +1754,16 @@
    "polls": "Kan 11/Kantar (11 de octubre): Yashar 22, Likud 20, Juntos 12, Otzma Yehudit 9, Yisrael Beiteinu 8, Demócratas 8, Judaísmo Unido de la Torá 8, Lista Conjunta 8, Shas 7, Ra'am 5, Sionismo Religioso 5, Amcha Yisrael 4, Reservistas 4; la coalición sumaría 53, el bloque de Eisenkot 50 y los partidos árabes 13.",
    "stake": "¿Retiene Netanyahu el poder, o consigue el bloque de Eisenkot y Bennett armar una mayoría de 61?",
    "summary": "Restaban contar entre 430.000 y 480.000 votos de doble sobre (soldados, diplomáticos), y los resultados oficiales se publican el 4 de noviembre. Tras recibirlos, el presidente Isaac Herzog abrirá consultas con cada bancada y decidirá si encarga formar gobierno a Netanyahu o a Eisenkot; todavía no encargó a nadie y pidió a los partidos evitar otra elección. Eisenkot descartó un gobierno de unidad bajo Netanyahu, y la oposición solo llegaría a 67 bancas apoyándose en los partidos árabes, una opción que parte de ese bloque resiste.",
-   "result": "Parlamento sin mayoría: el bloque de Netanyahu cae a 53 escaños, el bloque de Eisenkot obtiene 48 y los partidos árabes 19. El 8 nov el presidente Herzog encargó formar gobierno a Gadi Eisenkot (Yashar); Netanyahu sigue como primer ministro en funciones.",
+   "result": "Parlamento sin mayoría: el bloque de Netanyahu cayó a 53 escaños, el de Eisenkot obtuvo 48 y los partidos árabes 19. Herzog encargó formar gobierno a Gadi Eisenkot (Yashar), que juró como primer ministro el 10 de diciembre al frente de un gobierno minoritario de cinco partidos (Yashar, Yesh Atid, Los Demócratas, Yisrael Beytenu y Judaísmo Unido de la Torá), aprobado por la Knéset por 58 a 50. Termina la etapa de Netanyahu. Dato provisorio: falta el acta oficial de la Knéset.",
    "sources": [
+    {
+     "label": "Times of Israel – Eisenkot jura como primer ministro",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
+    {
+     "label": "Al Jazeera – Eisenkot gana el voto de confianza",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
     {
      "label": "en.wikipedia.org",
      "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
@@ -3038,8 +3094,16 @@
    "polls": "Las encuestas divergen: Faktor Plus (publicada el 21 de septiembre) da 48,6% a la lista de Vučić y 37,1% a la Lista Estudiantil, mientras que NSPM (publicada el 30 de septiembre, campo de comienzos de septiembre) pone adelante a los estudiantes con 44,4% contra 41,7%.",
    "stake": "¿Puede la lista surgida de las protestas estudiantiles terminar con más de una década de dominio del SNS?",
    "summary": "La Lista Estudiantil puede gobernar sin socios, pero todavía no presentó candidato a primer ministro. Entre los nombres que circulan figuran el cardiólogo Ilija Srdanović y el exgobernador del Banco Nacional Dejan Šoškić. La Asamblea debe constituirse dentro de los 30 días posteriores a la proclamación de los resultados oficiales, y la propuesta de primer ministro le corresponde al presidente interino, Aleksandar Čupić (presidente de la Asamblea desde el 19 de noviembre; provisorio); el primer ministro saliente es Đuro Macut (independiente).",
-   "result": "La Lista Estudiantil ganó por mayoría absoluta (140 de 250 escaños) y terminó con 14 años de gobiernos del SNS. Vučić, que había dimitido como presidente para encabezar la lista, reconoció la derrota. El nuevo parlamento se constituyó el 17 nov y eligió presidente de la Asamblea a Aleksandar Čupić el 19 de noviembre. Según el art. 120 de la Constitución, el presidente de la Asamblea ejerce la presidencia de la República de forma interina (dato provisorio: falta el acto oficial de asunción); la presidencial anticipada todavía no tiene fecha.",
+   "result": "La Lista Estudiantil ganó por mayoría absoluta (140 de 250 escaños) y terminó con 14 años de gobiernos del SNS. Vučić, que había dimitido como presidente para encabezar la lista, reconoció la derrota. El nuevo parlamento se constituyó el 17 nov y eligió presidente de la Asamblea a Aleksandar Čupić el 19 de noviembre. Según el art. 120 de la Constitución, el presidente de la Asamblea ejerce la presidencia de la República de forma interina ; Čupić convocó la presidencial anticipada para el 27 de diciembre de 2026, con tres candidatos: Bogoljub Karić, Ivica Dačić y Radomir Saičić (lista provisoria).",
    "sources": [
+    {
+     "label": "Gobierno de Serbia – presidencial convocada para el 27 de diciembre",
+     "url": "https://www.srbija.gov.rs/vest/en/291453/presidential-election-called-for-27-december.php"
+    },
+    {
+     "label": "RTV – orden de los candidatos por sorteo de la RIK",
+     "url": "https://www.rtv.rs/sr_ci/izbori-2026/predsednicki-izbori/zrebom-utvrdjen-redosled-kandidata-broj-jedan-karic-broj-dva-dacic-pod-tri-saicic_1765470.html"
+    },
     {
      "label": "Gobierno de Serbia: Čupić, presidente de la Asamblea (19/11/2026)",
      "url": "https://www.srbija.gov.rs/vest/1011624/aleksandar-cupic-izabran-za-predsednika-skupstine-srbije.php"
@@ -3372,8 +3436,12 @@
     }
    ],
    "stake": "¿Recuperan los demócratas la Cámara y también el Senado?",
-   "result": "Los demócratas ganaron el control de las dos cámaras: al menos 257 bancas en la Cámara de Representantes (7 sin definir) y 56 en el Senado contando a los independientes. Dos bancas del Senado son provisorias hasta la certificación estatal: en Alaska ganó Mary Peltola (50,1% contra 45,8% de Dan Sullivan, con el 100% de las mesas; llamado de AP el 17 de noviembre; certificación prevista para el 25 de noviembre) y en Misisipi, Scott Colom a Cindy Hyde-Smith (llamado de AP el 11 de noviembre). Trump sigue como presidente, pero desde enero de 2027 tendrá un Congreso opositor.",
+   "result": "Los demócratas ganaron el control de las dos cámaras. Desde el 3 de enero de 2027 tendrán 56 bancas en el Senado contando a los dos independientes (44 republicanos) y 260 en la Cámara de Representantes (dato provisorio hasta la jura). En Alaska, el resultado oficial certificado da a Mary Peltola 144.583 votos (50,14%) frente a 45,78% de Dan Sullivan. En Misisipi, Scott Colom ganó a Cindy Hyde-Smith por 49,4% a 48,5% (provisorio: no consultamos el acta de certificación). Trump sigue como presidente, con un Congreso opositor.",
    "sources": [
+    {
+     "label": "Washington Post – el tamaño de la mayoría demócrata en la Cámara (13/12)",
+     "url": "https://www.washingtonpost.com/politics/2026/12/13/size-democrats-historic-house-majority-is-set-following-final-midterms-races/"
+    },
     {
      "label": "División Electoral de Alaska: resultados oficiales (informe resumen)",
      "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"

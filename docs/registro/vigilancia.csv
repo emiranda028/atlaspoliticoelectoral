@@ -1,5 +1,5 @@
 prioridad,tipo,pais_o_distrito,que_vigilar,fecha,fuente_oficial,frecuencia,estado,donde_impacta
-alta,eleccion,España,Resultados de las generales (provisorio y definitivo),2026-11-29,Ministerio del Interior (infoelectoral.interior.gob.es); Junta Electoral Central,noche electoral y al definitivo,en curso,especial España; ficha ESP; calendario; contador de gobiernos
+alta,eleccion,España,Resultado oficial de la JEC en el BOE; constitución de las Cortes (23/12) e investidura,2026-12-23,Junta Electoral Central (BOE); Congreso de los Diputados,semanal,en curso,especial España; ficha ESP; calendario; contador de gobiernos
 alta,pendiente,EE.UU.,Senado: certificación de Alaska (Peltola ganó por llamado de AP; provisorio),2026-11-25,Secretaría de Estado / División Electoral de Alaska (certificación),semanal hasta certificar,provisorio,especial EE.UU.; ficha USA
 alta,eleccion,Gambia,Presidencial,2026-12-05,Comisión Electoral Independiente de Gambia,noche electoral,proxima,ficha GMB; calendario
 alta,eleccion,Fiyi,Parlamentarias: fecha sin convocatoria (plazo constitucional máximo),2027-02-06,Oficina Electoral de Fiyi,semana de la elección,sin fecha,ficha FJI; calendario
@@ -33,3 +33,10 @@ media,eleccion,Fiyi,"Referéndum nacional: confirmar si ya está convocado (la p
 media,dato,Argentina · INDEC,Estimador mensual de actividad (EMAE),2026-12-21,INDEC (calendario de difusión),mensual,continuo,ficha ARG; especial Argentina 2027
 media,dato,Argentina · INDEC,Distribución del ingreso (EPH),2026-12-23,INDEC (calendario de difusión),trimestral,continuo,ficha ARG; especial Argentina 2027
 media,pendiente,Botsuana,Porcentajes de las legislativas 2024 en la fuente oficial (sitio del IEC caído),,Comisión Electoral Independiente de Botsuana,mensual,pendiente,ficha BWA
+alta,eleccion,Serbia,Presidencial anticipada,2026-12-27,RIK (rik.parlament.gov.rs),noche electoral,pendiente,ficha SRB; calendario; informe 2026
+alta,pendiente,Israel,Clasificación ideológica del gobierno de Eisenkot (la decide Emmanuel),,—,una vez,pendiente,ficha ISR; contador de gobiernos; informe 2026
+alta,pendiente,Argentina,Número de ley y publicación de la reforma electoral en el Boletín Oficial,,boletinoficial.gob.ar,diaria,pendiente,especial Argentina; calendario ARG
+media,pendiente,Fiyi,Emisión del writ (plazo 24/12) y fecha de las generales,2026-12-24,feo.org.fj,semanal,pendiente,ficha FJI; calendario
+media,pendiente,EE.UU. · Misisipi,Certificación estatal del Senado,,sos.ms.gov,una vez,pendiente,especial EE.UU.
+media,pendiente,Argentina · Misiones,Publicación del decreto de convocatoria del 4/4/2027,,Boletín Oficial de Misiones,semanal,pendiente,especial Argentina
+media,pendiente,Argentina · Neuquén,Oficialización de listas (≈22/12),2026-12-22,Justicia Electoral de Neuquén,una vez,pendiente,especial Argentina

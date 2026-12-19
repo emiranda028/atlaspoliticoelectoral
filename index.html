@@ -6411,6 +6411,86 @@
   @media (max-width: 600px) { .cbx-ideo { display: none; } }
 
   /* ===== Contador de gobiernos ===== */
+  /* ===== Portada reordenada: mapa arriba, lo demás debajo ===== */
+  /* Hero más compacto para que el mapa entre en la primera pantalla */
+  #portada > .portada-inner { padding-top: 22px; padding-bottom: 0; }
+  #portada .portada-title { font-size: clamp(30px, 3.7vw, 48px); margin: 12px 0 10px; }
+  #portada .portada-lede { font-size: 16px; margin-bottom: 16px; }
+  .portada-to-map { padding: 14px 0 10px; margin-top: 22px; }
+  .portada-to-map h2 { font-size: 22px; }
+  .portada-to-map p { font-size: 13.5px; }
+  html.map-page #portada-more { display: none !important; }
+  .portada-more .portada-inner { padding-top: 28px; padding-bottom: 32px; }
+  .portada-more .wgov { margin-top: 32px; }
+  .portada-duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 40px; }
+  .portada-duo > .portada-sec { margin-top: 28px; }
+  @media (max-width: 960px) { .portada-duo { grid-template-columns: 1fr; } }
+  /* ===== 2026 en el mundo electoral ===== */
+  .y26 { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 18px; padding: 22px 24px 16px; }
+  .y26:empty { display: none; }
+  .y26-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; align-items: flex-end; margin-bottom: 16px; }
+  .y26-head h2 { font: 700 clamp(24px, 3vw, 34px)/1.1 var(--font-serif); color: var(--ink); margin: 4px 0 6px; font-style: normal; }
+  .y26-lede { margin: 0; font-size: 15px; color: var(--ink-soft); max-width: 620px; }
+  .y26-kpis { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .y26-kpi { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .y26-kpi b { display: block; font: 700 26px/1.1 var(--font-serif); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .y26-kpi span { display: block; font-size: 12px; line-height: 1.35; color: var(--muted); margin-top: 4px; }
+  .y26-cal { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; margin-bottom: 16px; }
+  .y26-mo { display: flex; flex-direction: column; align-items: center; gap: 4px; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px 2px 5px; cursor: pointer; min-height: 86px; }
+  .y26-mo:hover:not(:disabled) { border-color: var(--ink-soft); }
+  .y26-mo:disabled { cursor: default; opacity: .5; }
+  .y26-mo.is-sel { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink) inset; background: var(--surface); }
+  .y26-mo.is-fut { border-style: dashed; }
+  .y26-mo-l { font: 700 11px var(--font-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .y26-mo-f { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; flex: 1; align-content: flex-start; padding: 0 3px; }
+  .y26-dot { width: 9px; height: 9px; border-radius: 50%; display: block; }
+  .y26-mo b { font: 700 14px var(--font-sans); font-variant-numeric: tabular-nums; }
+  .y26-body { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 20px; }
+  .y26-outs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .y26-outs button { display: inline-flex; align-items: center; gap: 6px; font: 600 12.5px var(--font-sans); color: var(--ink-soft); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+  .y26-outs button i { width: 9px; height: 9px; border-radius: 50%; }
+  .y26-outs button small { color: var(--muted); font-weight: 600; }
+  .y26-outs button.is-active { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+  .y26-outs button.is-active small { color: inherit; opacity: .75; }
+  .y26-filt { font-size: 13px; color: var(--ink-soft); margin: 4px 0 8px; }
+  .y26-filt button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+  .y26-list { display: flex; flex-direction: column; }
+  .y26-row { display: grid; grid-template-columns: 52px minmax(0, 1.3fr) minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px; align-items: center; text-align: left; font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid var(--line); padding: 9px 4px; cursor: pointer; }
+  .y26-row:hover { background: var(--bg); }
+  .y26-date { font: 700 12px var(--font-mono); color: var(--muted); text-transform: uppercase; }
+  .y26-c { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: center; min-width: 0; }
+  .y26-c > :first-child { grid-row: span 2; }
+  .y26-c b { font-size: 14.5px; color: var(--ink); }
+  .y26-c small { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .y26-w { font-size: 13px; color: var(--ink-soft); min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .y26-w em { font-style: normal; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .y26-o { font-size: 12px; color: var(--ink-soft); display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; }
+  .y26-o > i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .y26-shift { flex-basis: 100%; padding-left: 15px; font-weight: 600; color: var(--ink); }
+  .y26-more { margin-top: 10px; font: 600 13.5px var(--font-sans); color: var(--ink); background: none; border: 1px solid var(--line-strong); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+  .y26-empty { color: var(--muted); font-size: 14px; }
+  .y26-hitos { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; align-self: start; }
+  .y26-hitos h3 { font: 700 18px var(--font-serif); margin: 0 0 8px; color: var(--ink); }
+  .y26-hitos ol { list-style: none; margin: 0; padding: 0; }
+  .y26-hitos li + li { border-top: 1px solid var(--line); }
+  .y26-hitos button { display: grid; grid-template-columns: 48px 1fr; gap: 8px; width: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 0; padding: 9px 0; cursor: pointer; }
+  .y26-hitos button:hover .y26-ht b { text-decoration: underline; }
+  .y26-hd { font: 700 11.5px var(--font-mono); color: var(--accent); text-transform: uppercase; padding-top: 2px; }
+  .y26-ht { font-size: 13.5px; line-height: 1.45; color: var(--ink-soft); }
+  .y26-ht b { color: var(--ink); }
+  .y26-ht > :first-child { margin-right: 5px; vertical-align: -2px; }
+  @media (max-width: 1100px) { .y26-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); } .y26-body { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) {
+    .y26 { padding: 16px 14px 12px; border-radius: 14px; }
+    .y26-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .y26-kpi b { font-size: 22px; }
+    .y26-cal { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .y26-mo { min-height: 70px; }
+    .y26-row { grid-template-columns: 44px minmax(0, 1fr); row-gap: 3px; }
+    .y26-w, .y26-o { grid-column: 2; }
+    .y26-head .seg { overflow-x: auto; flex-wrap: nowrap; max-width: 100%; }
+    .y26-head .seg button { white-space: nowrap; flex: 0 0 auto; }
+  }
   .wgov { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px 18px; margin: 28px 0 0; }
   .wg-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 24px; align-items: flex-end; margin-bottom: 16px; }
   .wg-kicker { font: 700 11px var(--font-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
@@ -8287,7 +8367,7 @@
         <h2 class="portada-title">Quién gobierna el mundo y <em>quién vota ahora</em>.</h2>
         <p class="portada-lede">
           Buscá un país para ver quién lo gobierna, cómo se elige y cuándo vuelve a votar.
-          O entrá a un especial: la cobertura de las elecciones que están pasando, con datos que se actualizan solos.
+          Abajo, el mapa del mundo y el informe de todo lo que se votó en 2026.
         </p>
         <form class="portada-search" id="portada-search" role="search" autocomplete="off">
           <label for="portada-search-input" class="sr-only">Buscar país</label>
@@ -8296,10 +8376,10 @@
         </form>
         <div class="portada-search-hint" id="portada-search-hint" aria-live="polite"></div>
         <div class="portada-quick">
-          <a class="quick-link is-special is-es" href="#espana" onclick="return window.__atlasGoTo('espana')"><img class="flag-img ql-flag" src="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/4x3/es.svg" alt="" crossorigin="anonymous"> España vota el 29-N</a>
+          <a class="quick-link is-special" href="#anio-2026" onclick="return window.__y26Go()"><span class="ql-icon">📅</span> 2026, el año electoral</a>
+          <a class="quick-link" href="#espana" onclick="return window.__atlasGoTo('espana')"><img class="flag-img ql-flag" src="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/4x3/es.svg" alt="" crossorigin="anonymous"> Resultados España</a>
           <a class="quick-link is-games" href="#juegos" onclick="return window.__playGame()"><span class="ql-icon">🎮</span> Juegos <small class="ql-new">Nuevo</small></a>
           <a class="quick-link" href="#eeuu" onclick="return window.__atlasGoTo('eeuu')"><img class="flag-img ql-flag" src="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/4x3/us.svg" alt="" crossorigin="anonymous"> Resultados EE.UU.</a>
-          <a class="quick-link" href="#nav-map" onclick="return window.__portadaToMap()"><span class="ql-icon">🗺️</span> Mapa</a>
           <a class="quick-link" href="#elecciones" onclick="return window.__atlasGoTo('elecciones')"><span class="ql-icon">🗳️</span> Calendario</a>
           <a class="quick-link" href="#analisis" onclick="return window.__atlasGoTo('analisis')"><span class="ql-icon">📊</span> Análisis</a>
           <a class="quick-link" href="#cambio" onclick="return window.__atlasGoTo('cambio')"><span class="ql-icon">🔄</span> ¿Cambio o continuidad?</a>
@@ -8308,53 +8388,9 @@
       <aside class="next-card" id="next-card" aria-live="polite"></aside>
     </div>
 
-    <section class="wgov" id="world-gov" aria-label="Quién gobierna el mundo"></section>
-
-    <section class="portada-games" aria-label="Juegos del Atlas">
-      <div class="pg-head">
-        <span class="pg-badge">Nuevo</span>
-        <h2>Juegos del Atlas</h2>
-        <p>Gobernar, negociar, contar votos. Con los datos del Atlas y los actores reales de la política.</p>
-        <a class="pg-all" href="#juegos" onclick="return window.__playGame()">Ver los juegos <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="pg-cards">
-        <a class="pg-card is-rosca" href="#juegos" onclick="return window.__playGame('rosca')"><span class="pg-ico">🏛️</span><b>La rosca: PASO o no PASO</b><span>Llevás adelante la Jefatura de Gabinete y tenés que sacar las PASO de 2027. Gobernadores, bloques, paros y escándalos.</span><em>Jugar →</em></a>
-        <a class="pg-card is-pais" href="#juegos" onclick="return window.__playGame('pais')"><span class="pg-ico">🌎</span><b>¿Qué país gobernarías?</b><span>14 decisiones sorteadas de un banco de más de 100. Descubrí a qué país del mundo se parece tu forma de gobernar.</span><em>Jugar →</em></a>
-        <a class="pg-card is-prode" href="#juegos" onclick="return window.__playGame('prode')"><span class="pg-ico">🗳️</span><b>Prode electoral 2027</b><span>Predecí quién gana la presidencia y cada gobernación. Neuquén vota primero, en febrero.</span><em>Jugar →</em></a>
-        <a class="pg-card is-percep" href="#juegos" onclick="return window.__playGame('percepcion')"><span class="pg-ico">🔍</span><b>Test de percepción</b><span>¿Cuánto sabés de la Argentina real? Pobreza, desempleo, votos y bancas.</span><em>Jugar →</em></a>
-        <a class="pg-card is-trivia" href="#juegos" onclick="return window.__playGame('trivia')"><span class="pg-ico">❓</span><b>¿Quién gobierna?</b><span>Líderes, sistemas electorales, economía y elecciones: diez preguntas con los datos de 197 países.</span><em>Jugar →</em></a>
-      </div>
-    </section>
-
-    <div class="portada-pulse" id="portada-pulse"></div>
-
-    <div class="portada-sec">
-      <div class="portada-sec-head">
-        <h2>Especiales</h2>
-        <span class="kicker">Coberturas a fondo</span>
-      </div>
-      <div class="especiales-grid" id="especiales-grid"></div>
-    </div>
-
-    <div class="portada-sec">
-      <div class="portada-sec-head">
-        <h2>Se vota pronto</h2>
-        <span class="kicker"><a href="#elecciones" onclick="return window.__atlasGoTo('elecciones')" style="color:inherit">Ver calendario completo →</a></span>
-      </div>
-      <div class="agenda-list" id="portada-agenda"></div>
-    </div>
-
-    <div class="portada-sec" id="portada-feed-wrap" hidden>
-      <div class="portada-sec-head">
-        <h2>Últimas actualizaciones</h2>
-        <span class="kicker" id="portada-feed-kicker">Notas del editor</span>
-      </div>
-      <ul class="feed-list" id="portada-feed"></ul>
-    </div>
-
     <div class="portada-to-map" id="portada-to-map">
       <div>
-        <h2>Explorá el mapa</h2>
+        <h2>El mapa: quién gobierna cada país</h2>
         <p>Tocá un país para ver su ficha. Filtrá por ideología, continente o sistema de gobierno.</p>
       </div>
     </div>
@@ -8446,6 +8482,60 @@
 </div>
 
 <section class="stats-bar" id="stats-bar"></section>
+<!-- Rest of the front page, below the map (home view only) -->
+<section class="portada portada-more" id="portada-more" aria-label="Lo más importante">
+  <div class="portada-inner">
+    <section class="y26" id="anio-2026" aria-label="2026 en el mundo electoral"></section>
+
+    <div class="portada-pulse" id="portada-pulse"></div>
+
+    <div class="portada-duo">
+    <div class="portada-sec">
+      <div class="portada-sec-head">
+        <h2>Se vota pronto</h2>
+        <span class="kicker"><a href="#elecciones" onclick="return window.__atlasGoTo('elecciones')" style="color:inherit">Ver calendario completo →</a></span>
+      </div>
+      <div class="agenda-list" id="portada-agenda"></div>
+    </div>
+
+    <div class="portada-sec" id="portada-feed-wrap" hidden>
+      <div class="portada-sec-head">
+        <h2>Últimas actualizaciones</h2>
+        <span class="kicker" id="portada-feed-kicker">Notas del editor</span>
+      </div>
+      <ul class="feed-list" id="portada-feed"></ul>
+    </div>
+
+    </div>
+
+    <section class="wgov" id="world-gov" aria-label="Quién gobierna el mundo"></section>
+
+    <div class="portada-sec">
+      <div class="portada-sec-head">
+        <h2>Especiales</h2>
+        <span class="kicker">Coberturas a fondo</span>
+      </div>
+      <div class="especiales-grid" id="especiales-grid"></div>
+    </div>
+
+    <section class="portada-games" aria-label="Juegos del Atlas">
+      <div class="pg-head">
+        <span class="pg-badge">Nuevo</span>
+        <h2>Juegos del Atlas</h2>
+        <p>Gobernar, negociar, contar votos. Con los datos del Atlas y los actores reales de la política.</p>
+        <a class="pg-all" href="#juegos" onclick="return window.__playGame()">Ver los juegos <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="pg-cards">
+        <a class="pg-card is-rosca" href="#juegos" onclick="return window.__playGame('rosca')"><span class="pg-ico">🏛️</span><b>La rosca: PASO o no PASO</b><span>Llevás adelante la Jefatura de Gabinete y tenés que sacar las PASO de 2027. Gobernadores, bloques, paros y escándalos.</span><em>Jugar →</em></a>
+        <a class="pg-card is-pais" href="#juegos" onclick="return window.__playGame('pais')"><span class="pg-ico">🌎</span><b>¿Qué país gobernarías?</b><span>14 decisiones sorteadas de un banco de más de 100. Descubrí a qué país del mundo se parece tu forma de gobernar.</span><em>Jugar →</em></a>
+        <a class="pg-card is-prode" href="#juegos" onclick="return window.__playGame('prode')"><span class="pg-ico">🗳️</span><b>Prode electoral 2027</b><span>Predecí quién gana la presidencia y cada gobernación. Neuquén vota primero, en febrero.</span><em>Jugar →</em></a>
+        <a class="pg-card is-percep" href="#juegos" onclick="return window.__playGame('percepcion')"><span class="pg-ico">🔍</span><b>Test de percepción</b><span>¿Cuánto sabés de la Argentina real? Pobreza, desempleo, votos y bancas.</span><em>Jugar →</em></a>
+        <a class="pg-card is-trivia" href="#juegos" onclick="return window.__playGame('trivia')"><span class="pg-ico">❓</span><b>¿Quién gobierna?</b><span>Líderes, sistemas electorales, economía y elecciones: diez preguntas con los datos de 197 países.</span><em>Jugar →</em></a>
+      </div>
+    </section>
+
+  </div>
+</section>
 
 
 
@@ -9499,6 +9589,157 @@ function wgShiftsHTML(D) {
       <p class="wg-shift-rest"><b>${C0.length}</b> mantuvieron la misma orientación${O.length ? ` y <b>${O.length}</b> tuvieron cambios fuera del eje izquierda-derecha (golpes, transiciones o gobiernos interinos: ${O.map(x => escapeHtml(x.c.name)).join(', ')})` : ''}. <a href="#cambio" onclick="return window.__atlasGoTo && window.__atlasGoTo('cambio')">Ver el detalle en ¿Cambio o continuidad? →</a></p>
     </div>`;
 }
+/* ===========================================================
+   2026 EN EL MUNDO ELECTORAL — informe dinámico de portada.
+   Se calcula solo con la base (COUNTRIES): cada país cuya última
+   elección nacional cargada es de 2026 entra al informe. Cuando se
+   carga una elección nueva, el informe se actualiza sin tocar nada.
+   «Cambió quién gobierna»: quien encabeza el gobierno asumió después
+   de la elección (leader.since ≥ fecha de la elección − 3 días).
+   La orientación anterior sale de PREVIOUS_IDEOLOGY (ver Metodología).
+   =========================================================== */
+const Y26_YEAR = 2026;
+const Y26_MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const Y26_MES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+// Hitos editoriales: solo se muestran si la elección del país ya está cargada en la base.
+const Y26_HITOS = [
+  { iso: 'HUN', text: 'Péter Magyar (Tisza) le ganó a Viktor Orbán, que gobernaba desde 2010.' },
+  { iso: 'BGD', text: 'Primera elección tras la caída de Sheikh Hasina: ganó el BNP y Tarique Rahman asumió como primer ministro.' },
+  { iso: 'PRT', text: 'António José Seguro (PS) ganó la presidencial con el 66,8% frente a André Ventura (Chega).' },
+  { iso: 'PER', text: 'Keiko Fujimori ganó la presidencia en su cuarto intento, por 50,1% a 49,9%.' },
+  { iso: 'COL', text: 'Abelardo de la Espriella ganó el balotaje frente a Iván Cepeda: el gobierno pasa de la izquierda a la derecha.' },
+  { iso: 'SRB', text: 'La Lista Estudiantil ganó con mayoría absoluta y terminó con 14 años de gobiernos del SNS.' },
+  { iso: 'BRA', text: 'Lula fue reelecto en el balotaje con el 51,8% frente a Flávio Bolsonaro.', view: 'brasil' },
+  { iso: 'ISR', text: 'Parlamento sin mayoría. Gadi Eisenkot (Yashar) formó un gobierno minoritario y juró como primer ministro el 10 de diciembre: termina la etapa de Netanyahu.', view: 'israel' },
+  { iso: 'BGR', text: 'Iliana Iotova es la primera mujer elegida presidenta de Bulgaria.' },
+  { iso: 'USA', text: 'En las elecciones de medio mandato, los demócratas ganaron el control de las dos cámaras del Congreso.', view: 'eeuu' },
+  { iso: 'GMB', text: 'Adama Barrow ganó un tercer mandato con el 39,3% en una elección a una sola vuelta.' },
+  { iso: 'ESP', text: 'El PP fue primero con 132 escaños; con Vox suma 184, por encima de los 176 de la mayoría. Sánchez sigue en funciones hasta la investidura.', view: 'espana' }
+];
+const Y26_OUT = {
+  cambio: { label: 'Cambió quién gobierna', color: 'var(--accent)' },
+  sigue: { label: 'Siguió el mismo gobierno', color: 'var(--c-center)' },
+  nd: { label: 'Sin competencia democrática', color: 'var(--c-auth)' }
+};
+const Y26_STATE = { region: 'all', out: null, month: null, all: false };
+function y26Date(c) {
+  const t = (c.lastElection && c.lastElection.type) || '';
+  const m = [...t.matchAll(/(\d{1,2}) (ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)/g)].pop();
+  if (!m) return null;
+  return new Date(Y26_YEAR, Y26_MES.indexOf(m[2]), +m[1]);
+}
+function y26Items() {
+  return COUNTRIES.filter(c => c.lastElection && c.lastElection.year === Y26_YEAR).map(c => {
+    const d = y26Date(c);
+    const L = c.leader || {};
+    const since = L.since ? new Date(L.since + 'T12:00:00') : null;
+    const nd = c.ideology === 'authoritarian' || c.ideology === 'dictatorship';
+    const changed = !!(d && since && since.getTime() >= d.getTime() - 3 * 86400000);
+    const prev = (typeof PREVIOUS_IDEOLOGY !== 'undefined' && PREVIOUS_IDEOLOGY[c.iso]) || null;
+    const shift = changed && prev && typeof classifyShift === 'function' ? classifyShift(prev, c.ideology) : null;
+    const res = (c.lastElection.results || [])[0] || null;
+    return { c, d, nd, changed, prev, shift, res, out: nd ? 'nd' : changed ? 'cambio' : 'sigue' };
+  }).filter(x => x.d).sort((a, b) => a.d - b.d);
+}
+function y26FmtM(n) {
+  if (!n) return '—';
+  if (n >= 1e9) return (n / 1e9).toLocaleString('es-AR', { maximumFractionDigits: 2 }) + ' mil millones';
+  return Math.round(n / 1e6).toLocaleString('es-AR') + ' millones';
+}
+function y26HTML() {
+  const all = y26Items();
+  if (!all.length) return '';
+  const reg = WG_REGIONS.find(r => r.id === Y26_STATE.region) || WG_REGIONS[0];
+  const inReg = all.filter(x => reg.test(x.c.region || ''));
+  const list = inReg.filter(x => (!Y26_STATE.out || x.out === Y26_STATE.out) && (Y26_STATE.month == null || x.d.getMonth() === Y26_STATE.month));
+  const ideo = k => (IDEOLOGIES[k] || IDEOLOGIES.other);
+  const n = inReg.length, ch = inReg.filter(x => x.out === 'cambio'), nd = inReg.filter(x => x.out === 'nd');
+  const toR = ch.filter(x => x.shift === 'shift-right').length, toL = ch.filter(x => x.shift === 'shift-left').length;
+  const electors = inReg.reduce((a, x) => a + (x.c.electors || 0), 0);
+  const comp = inReg.filter(x => !x.nd && x.c.lastElection.turnout);
+  const turn = comp.length ? comp.reduce((a, x) => a + x.c.lastElection.turnout, 0) / comp.length : null;
+  const women = ch.filter(x => x.c.leader && x.c.leader.gender === 'F');
+  const where = reg.id === 'all' ? '' : ` en ${reg.label}`;
+  const pctTxt = v => v == null ? '—' : v.toLocaleString('es-AR', { maximumFractionDigits: 1 }) + '%';
+  const kpis = [
+    { b: n, s: `elecciones nacionales${where} con resultados en el Atlas` },
+    { b: y26FmtM(electors), s: 'de personas habilitadas para votar en esas elecciones' },
+    { b: ch.length, s: `países cambiaron quién encabeza el gobierno: ${toR} giraron a la derecha y ${toL} a la izquierda` },
+    { b: nd.length, s: 'se votaron en regímenes autoritarios o dictaduras, sin competencia real' },
+    { b: pctTxt(turn), s: 'de participación promedio en las elecciones competitivas' },
+    { b: women.length, s: `mujeres llegaron a encabezar el gobierno${women.length ? ': ' + women.map(x => escapeHtml(x.c.name)).join(', ') : ''}` }
+  ];
+  const now = new Date();
+  const months = Y26_MES.map((m, i) => {
+    const xs = inReg.filter(x => x.d.getMonth() === i);
+    const fut = now.getFullYear() === Y26_YEAR && i > now.getMonth();
+    return `<button type="button" class="y26-mo${Y26_STATE.month === i ? ' is-sel' : ''}${fut ? ' is-fut' : ''}" data-y26mo="${i}" ${xs.length ? '' : 'disabled'} aria-pressed="${Y26_STATE.month === i}" aria-label="${Y26_MES_L[i]}: ${xs.length} elecciones">
+      <span class="y26-mo-l">${m}</span>
+      <span class="y26-mo-f">${xs.map(x => `<i class="y26-dot" style="background:${Y26_OUT[x.out].color}" title="${escapeHtml(x.c.name)}"></i>`).join('')}</span>
+      <b>${xs.length || ''}</b></button>`;
+  }).join('');
+  const outBtns = [['', 'Todas', n]].concat(Object.keys(Y26_OUT).map(k => [k, Y26_OUT[k].label, inReg.filter(x => x.out === k).length]))
+    .map(([k, l, c]) => `<button type="button" data-y26out="${k}" class="${(Y26_STATE.out || '') === k ? 'is-active' : ''}">${k ? `<i style="background:${Y26_OUT[k].color}"></i>` : ''}${l} <small>${c}</small></button>`).join('');
+  const shown = Y26_STATE.all || Y26_STATE.month != null || Y26_STATE.out ? list : list.slice(-10).reverse();
+  const rows = (Y26_STATE.all || Y26_STATE.month != null || Y26_STATE.out ? shown.slice().reverse() : shown).map(x => {
+    const c = x.c, r = x.res, le = c.lastElection;
+    const arrow = x.out === 'cambio' && x.prev
+      ? `<span class="y26-shift">${x.prev === c.ideology ? 'Misma orientación: ' + escapeHtml(ideo(c.ideology).short) : escapeHtml(ideo(x.prev).short) + ' → ' + escapeHtml(ideo(c.ideology).short)}</span>` : '';
+    const val = !r ? '' : r.pct != null && !le.results.some(z => z.pct > 100) ? pctTxt(r.pct) : r.seats ? r.seats + ' escaños' : '';
+    return `<button type="button" class="y26-row" data-iso="${c.iso}">
+      <span class="y26-date">${x.d.getDate()} ${Y26_MES[x.d.getMonth()]}</span>
+      <span class="y26-c">${flagOf(c.iso)}<b>${escapeHtml(c.name)}</b><small>${escapeHtml(le.type.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+·.*$/, '').trim())}</small></span>
+      <span class="y26-w">${r ? `<span>${escapeHtml(r.party)}</span>${val ? ` <em>${val}</em>` : ''}` : '—'}</span>
+      <span class="y26-o"><i style="background:${Y26_OUT[x.out].color}"></i>${Y26_OUT[x.out].label}${arrow}</span>
+    </button>`;
+  }).join('');
+  const more = !(Y26_STATE.all || Y26_STATE.month != null || Y26_STATE.out) && list.length > 10
+    ? `<button type="button" class="y26-more" data-y26all="1">Ver las ${list.length} elecciones →</button>` : '';
+  const filt = Y26_STATE.month != null || Y26_STATE.out
+    ? `<p class="y26-filt">${list.length} ${list.length === 1 ? 'elección' : 'elecciones'}${Y26_STATE.month != null ? ' en ' + Y26_MES_L[Y26_STATE.month] : ''}${Y26_STATE.out ? ' · ' + Y26_OUT[Y26_STATE.out].label.toLowerCase() : ''}. <button type="button" data-y26clear="1">Quitar filtros</button></p>` : '';
+  const loaded = new Set(all.map(x => x.c.iso));
+  const hitos = Y26_HITOS.filter(h => loaded.has(h.iso)).map(h => {
+    const x = all.find(z => z.c.iso === h.iso);
+    return { h, x };
+  }).filter(o => reg.test(o.x.c.region || '')).sort((a, b) => a.x.d - b.x.d);
+  return `<div class="y26-head">
+      <div><span class="wg-kicker">Destacado · informe del año</span><h2>Esto pasó en el mundo electoral en ${Y26_YEAR}</h2>
+      <p class="y26-lede">Todas las elecciones nacionales del año en un solo lugar: quién ganó, dónde cambió el gobierno y hacia dónde giró. Tocá un mes o un país para ver el detalle.</p></div>
+      <div class="seg wg-regions" role="tablist" aria-label="Región">${WG_REGIONS.map(r => `<button type="button" data-y26reg="${r.id}" class="${Y26_STATE.region === r.id ? 'is-active' : ''}">${r.label}</button>`).join('')}</div>
+    </div>
+    <div class="y26-kpis">${kpis.map(k => `<div class="y26-kpi"><b>${k.b}</b><span>${k.s}</span></div>`).join('')}</div>
+    <div class="y26-cal" role="group" aria-label="Elecciones por mes">${months}</div>
+    <div class="y26-body">
+      <div class="y26-main">
+        <div class="y26-outs" role="group" aria-label="Filtrar por resultado">${outBtns}</div>
+        ${filt}
+        <div class="y26-list">${rows || '<p class="y26-empty">No hay elecciones con ese filtro.</p>'}</div>
+        ${more}
+      </div>
+      ${hitos.length ? `<aside class="y26-hitos"><h3>Los momentos del año</h3><ol>${hitos.map(({ h, x }) => `<li><button type="button" data-iso="${h.iso}"${h.view ? ` data-view="${h.view}"` : ''}><span class="y26-hd">${x.d.getDate()} ${Y26_MES[x.d.getMonth()]}</span><span class="y26-ht">${flagOf(h.iso)}<b>${escapeHtml(x.c.name)}.</b> ${escapeHtml(h.text)}</span></button></li>`).join('')}</ol></aside>` : ''}
+    </div>
+    <p class="wg-src">Se calcula con la base del Atlas y se actualiza solo cuando se carga una elección nueva. «Cambió quién gobierna»: quien encabeza el gobierno asumió después de esa elección. La orientación (antes → después) sigue la clasificación del Atlas (ver Metodología). Habilitados: padrón oficial de cada país, cuando está disponible.</p>`;
+}
+function renderY26() {
+  const el = document.getElementById('anio-2026');
+  if (!el) return;
+  el.innerHTML = y26HTML();
+  const re = () => renderY26();
+  el.querySelectorAll('[data-y26reg]').forEach(b => b.addEventListener('click', () => { Y26_STATE.region = b.dataset.y26reg; Y26_STATE.month = null; re(); }));
+  el.querySelectorAll('[data-y26out]').forEach(b => b.addEventListener('click', () => { Y26_STATE.out = b.dataset.y26out || null; re(); }));
+  el.querySelectorAll('[data-y26mo]').forEach(b => b.addEventListener('click', () => { const m = +b.dataset.y26mo; Y26_STATE.month = Y26_STATE.month === m ? null : m; re(); }));
+  el.querySelectorAll('[data-y26all]').forEach(b => b.addEventListener('click', () => { Y26_STATE.all = true; re(); }));
+  el.querySelectorAll('[data-y26clear]').forEach(b => b.addEventListener('click', () => { Y26_STATE.month = null; Y26_STATE.out = null; re(); }));
+  el.querySelectorAll('.y26-row, .y26-hitos button').forEach(b => b.addEventListener('click', () => {
+    if (b.dataset.view && window.__atlasGoTo) { window.__atlasGoTo(b.dataset.view); return; }
+    if (window.__atlasJumpTo) window.__atlasJumpTo(b.dataset.iso);
+  }));
+}
+window.__y26Go = function () {
+  const el = document.getElementById('anio-2026');
+  if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: 'smooth' });
+  return false;
+};
 function renderWorldGov() {
   const el = document.getElementById('world-gov');
   if (!el) return;
@@ -11527,8 +11768,8 @@ const COUNTRIES = [
       ]
     },
     nextElection: {
-      year: 2029,
-      type: "Presidencial"
+      year: 2027,
+      type: "Presidencial, legislativas y municipales (28 feb 2027)"
     },
     electors: 6200000,
     economy: {
@@ -12381,7 +12622,7 @@ const COUNTRIES = [
     region: "Europa",
     system: "Monarquía parlamentaria",
     leader: {
-      title: "Presidente del Gobierno",
+      title: "Presidente del Gobierno (en funciones)",
       name: "Pedro Sánchez",
       party: "PSOE",
       since: "2018-06-02",
@@ -12405,35 +12646,41 @@ const COUNTRIES = [
       }
     },
     lastElection: {
-      year: 2023,
-      type: "Generales (23 jul)",
-      turnout: 70.4,
+      year: 2026,
+      type: "Generales anticipadas (29 nov)",
+      turnout: 79.52,
+      note: "Votos del escrutinio provisional (99,97%, Ministerio del Interior). Escaños con el voto exterior (CERA) del escrutinio general: un escaño de A Coruña pasó del BNG al PSOE (provisorio hasta el BOE). Sánchez sigue en funciones hasta la investidura.",
       results: [
         {
           party: "PP (Feijóo)",
-          pct: 33.1,
-          seats: 137
+          pct: 32.53,
+          seats: 132
         },
         {
           party: "PSOE (Sánchez)",
-          pct: 31.7,
-          seats: 121
+          pct: 28.87,
+          seats: 117
         },
         {
-          party: "Vox",
-          pct: 12.4,
-          seats: 33
+          party: "Vox (Abascal)",
+          pct: 16.1,
+          seats: 52
         },
         {
-          party: "Sumar",
-          pct: 12.3,
-          seats: 31
+          party: "Frente Amplio / Sumar",
+          pct: 5.1,
+          seats: 10
+        },
+        {
+          party: "ERC",
+          pct: 3.0,
+          seats: 11
         }
       ]
     },
     nextElection: {
-      year: 2026,
-      type: "Generales anticipadas (29 nov 2026)"
+      year: 2030,
+      type: "Generales (a más tardar 2030; antes si no hay investidura)"
     },
     electors: 37500000,
     economy: {
@@ -12687,7 +12934,7 @@ const COUNTRIES = [
     region: "Europa",
     system: "Monarquía parlamentaria federal",
     leader: {
-      title: "Primer Ministro",
+      title: "Primer Ministro (en funciones)",
       name: "Bart De Wever",
       party: "Nueva Alianza Flamenca (N-VA)",
       since: "2025-02-03",
@@ -15235,12 +15482,12 @@ const COUNTRIES = [
     region: "Oriente Medio",
     system: "República parlamentaria",
     leader: {
-      title: "Primer Ministro (en funciones)",
-      name: "Benjamin Netanyahu",
-      party: "Likud",
-      since: "2022-12-29",
+      title: "Primer Ministro",
+      name: "Gadi Eisenkot",
+      party: "Yashar",
+      since: "2026-12-10",
       gender: "M",
-      wikiName: "Benjamin_Netanyahu"
+      wikiName: "Gadi_Eisenkot"
     },
     ideology: "right",
     legislature: {
@@ -17296,8 +17543,8 @@ const COUNTRIES = [
       ]
     },
     nextElection: {
-      year: 2027,
-      type: "Presidencial anticipada (fecha por fijar; entre fin dic 2026 y feb 2027)"
+      year: 2026,
+      type: "Presidencial anticipada (27 dic 2026)"
     },
     electors: 6500000,
     economy: {
@@ -18710,8 +18957,8 @@ const COUNTRIES = [
       ]
     },
     nextElection: {
-      year: 2032,
-      type: "Presidencial"
+      year: 2027,
+      type: "Legislativas y municipales (7 feb 2027)"
     },
     electors: 7800000,
     economy: {
@@ -19872,7 +20119,7 @@ const COUNTRIES = [
     },
     nextElection: {
       year: 2027,
-      type: "Presidencial"
+      type: "Presidencial extraordinaria (25 feb 2027)"
     },
     electors: 2200000,
     economy: {
@@ -20698,7 +20945,7 @@ const COUNTRIES = [
     },
     nextElection: {
       year: 2027,
-      type: "Generales (entre dic 2026 y feb 2027)"
+      type: "Generales y referéndum constitucional (propuesta: 3 feb 2027; plazo: 6 feb)"
     },
     electors: 700000,
     economy: {
@@ -24933,27 +25180,33 @@ const COUNTRIES = [
       }
     },
     lastElection: {
-      year: 2022,
-      type: "Parlamentarias (9 abr)",
-      turnout: 49.0,
+      year: 2026,
+      type: "Presidencial (5 dic)",
+      turnout: 68.83,
       results: [
         {
-          party: "NPP (Barrow)",
-          pct: 33.4,
-          seats: 19
+          party: "Adama Barrow (NPP)",
+          pct: 39.25
         },
         {
-          party: "UDP",
-          pct: 31.0,
-          seats: 15
+          party: "Ousainou Darboe (UDP)",
+          pct: 34.5
+        },
+        {
+          party: "Talib Ahmed Bensouda (UNITE)",
+          pct: 13.24
+        },
+        {
+          party: "Almameh Gibba (indep.)",
+          pct: 11.35
         }
       ]
     },
     nextElection: {
-      year: 2026,
-      type: "Presidencial (5 dic 2026)"
+      year: 2027,
+      type: "Parlamentarias"
     },
-    electors: 970000,
+    electors: 1146474,
     economy: {
       gdpGrowth: [
         {
@@ -27016,24 +27269,26 @@ const COUNTRIES = [
       }
     },
     lastElection: {
-      year: 2022,
-      type: "Generales (6 dic, boicot opositor)",
-      turnout: 51.0,
+      year: 2026,
+      type: "Generales anticipadas (16 dic)",
+      note: "Resultado provisorio (prensa regional; sin acta oficial consultada).",
       results: [
         {
-          party: "DLP (Skerrit)",
-          pct: 99.0,
-          seats: 19
+          party: "Dominica Labour Party (Skerrit)",
+          seats: 16
         },
         {
-          party: "Independientes",
-          pct: 1.0,
-          seats: 2
+          party: "United Workers' Party",
+          seats: 4
+        },
+        {
+          party: "Independiente",
+          seats: 1
         }
       ]
     },
     nextElection: {
-      year: 2027,
+      year: 2031,
       type: "Generales"
     },
     electors: 75000,
@@ -31506,7 +31761,7 @@ function initProfile(metrics) {
   }
   attachCountryCombo(input, c => applyFocus(c.iso, c), { className: 'cbx-compact', minWidth: 340, anchor: '.search-box' });
 })();
-setTimeout(renderWorldGov, 0); // PREVIOUS_IDEOLOGY se declara más abajo en este script
+setTimeout(renderWorldGov, 0); setTimeout(renderY26, 0); // PREVIOUS_IDEOLOGY se declara más abajo en este script
 
 /* ===========================================================
    LOAD GEOJSON
@@ -32106,15 +32361,19 @@ const KNOWN_ELECTION_DATES = {
   'BIH': { day: 1,  month: 9,  year: 2030 },   // Bosnia — próximas generales oct 2030 (votó el 4 oct 2026)
   'LVA': { day: 1,  month: 9,  year: 2030 },   // Letonia — próximas parlamentarias oct 2030 (votó el 3 oct 2026)
 
-  'GMB': { day: 5, month: 11, year: 2026 },   // actualizado sep 2026
+  'SRB': { day: 27, month: 11, year: 2026 },  // Serbia — presidencial anticipada (convocada el 26/11/2026)
   // ============ 2027 ============
   'NGA': { day: 16, month: 0,  year: 2027 },   // Nigeria — presidencial 16 ene 2027
+  'KGZ': { day: 27, month: 0,  year: 2027 },   // Kirguistán — presidencial (CEC vía Kabar, dic 2026; provisorio)
+  'CMR': { day: 7,  month: 1,  year: 2027 },   // Camerún — legislativas y municipales (decreto 2026/345; provisorio)
+  'SSD': { day: 11, month: 1,  year: 2027 },   // Sudán del Sur — generales (NEC, 14/11/2026; provisorio)
+  'MNG': { day: 25, month: 1,  year: 2027 },   // Mongolia — presidencial extraordinaria (convocada el 4/12/2026)
+  'SLV': { day: 28, month: 1,  year: 2027 },   // El Salvador — presidencial, legislativas y municipales (TSE, 30/9/2026)
   'ARG': { day: 24, month: 9,  year: 2027 },   // Argentina — presidencial 24 oct 2027
   'POL': { day: 15, month: 9,  year: 2027 },   // Polonia — parlamentarias oct 2027
-  'ESP': { day: 29, month: 10, year: 2026 },   // España — generales anticipadas 29 nov 2026 (convocadas el 5 oct)
   'ITA': { day: 30, month: 5,  year: 2027 },   // Italia — generales 2027
 
-  'FJI': { day: 6, month: 1, year: 2027 },   // plazo constitucional máximo; sin convocatoria (FEO, 24/11/2026)
+  'FJI': { day: 6, month: 1, year: 2027 },   // plazo constitucional máximo; Rabuka propuso el 3/2 (writ pendiente, FEO 19/12/2026)
   'FRA': { day: 18, month: 3, year: 2027 },   // actualizado sep 2026
   'MEX': { day: 6, month: 5, year: 2027 },   // actualizado sep 2026
   'FIN': { day: 18, month: 3, year: 2027 },   // actualizado sep 2026
@@ -36330,11 +36589,11 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       { label: 'Bloque de la investidura de 2023', seats: inv },
       { label: 'PP + PSOE', seats: sum(['PP', 'PSOE']) },
     ];
-    const final = R.pctCounted >= 100;
+    const final = R.pctCounted >= 100 || !!(live.espana && live.espana.dates && esPhase(live.espana).id === 'final');
     return `<section class="esp-sec es-live" id="es-sec-resultados">
-      <div class="esp-sec-head"><span class="kicker">${final ? 'Resultado' : 'En vivo'} · Escrutinio ${final ? 'provisional completo' : 'provisional'}</span>
-        <h3>${final ? 'Así queda el Congreso con el escrutinio provisional' : 'El Congreso, escaño por escaño'}</h3>
-        <p>${final ? 'Reparto de los 350 escaños con el 100% escrutado. Falta sumar el voto de los españoles en el exterior (CERA), que se cuenta en el escrutinio general desde el miércoles y puede mover algún escaño.' : `Se actualiza solo a medida que avanza el conteo. Con el ${fmtPct(R.pctCounted, 1)} escrutado los escaños todavía pueden moverse, sobre todo en las provincias más chicas.`} Es el escrutinio provisional del Ministerio del Interior: el definitivo lo hacen las juntas electorales a partir del miércoles.</p></div>
+      <div class="esp-sec-head"><span class="kicker">${final ? 'Resultado' : 'En vivo'} · ${R.cera ? 'con el voto exterior (provisorio)' : 'Escrutinio provisional'}</span>
+        <h3>${final ? (R.cera ? 'Así queda el Congreso' : 'Así queda el Congreso con el escrutinio provisional') : 'El Congreso, escaño por escaño'}</h3>
+        <p>${final ? 'Reparto de los 350 escaños con el ' + fmtPct(Math.min(R.pctCounted, 100), 2) + ' escrutado' + (R.cera ? '. ' + R.cera.text : '. Falta sumar el voto de los españoles en el exterior (CERA), que se cuenta en el escrutinio general y puede mover algún escaño.') : `Se actualiza solo a medida que avanza el conteo. Con el ${fmtPct(R.pctCounted, 1)} escrutado los escaños todavía pueden moverse, sobre todo en las provincias más chicas.`} ${final ? (R.cera ? '' : 'Los votos son los del escrutinio provisional del Ministerio del Interior; el resultado oficial lo proclaman las juntas electorales.') : 'Es el escrutinio provisional del Ministerio del Interior: el definitivo lo hacen las juntas electorales a partir del miércoles.'}</p></div>
       <div class="es-live-progress">
         <div><span>Escrutado</span><b>${fmtPct(R.pctCounted, 2)}</b><div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(R.pctCounted, 100)}%;background:#AA151B"></div></div></div>
         ${R.turnout != null ? `<div><span>Participación</span><b>${fmtPct(R.turnout, 2)}</b><small>sin el voto del exterior (CERA)</small></div>` : ''}
@@ -36475,9 +36734,9 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     const ps = esResParties(es).slice(0, 5);
     const pv = ps.filter(p => p.id === 'PP' || p.id === 'Vox').reduce((a, p) => a + p.seats, 0);
     const COL = { PP: '#1D84CE', PSOE: '#E30613', Vox: '#63BE21', Sumar: '#E51C55', Podemos: '#6B2E68' };
-    const final = R.pctCounted >= 100;
+    const final = R.pctCounted >= 100 || !!(live.espana && live.espana.dates && esPhase(live.espana).id === 'final');
     return `
-      <div class="next-card-kicker"><span class="live-dot" style="background:#F1BF00"></span>${final ? 'Elecciones generales · resultado provisional' : 'En vivo · ' + esc(esResStatus())}</div>
+      <div class="next-card-kicker"><span class="live-dot" style="background:#F1BF00"></span>${final ? 'Generales del 29-N · ' + (R.cera ? 'con el voto exterior (provisorio)' : 'escrutinio provisional ' + fmtPct(Math.min(R.pctCounted, 100), 2)) : 'En vivo · ' + esc(esResStatus())}</div>
       <div class="next-card-title">${flagOf('ESP')} España: ${final ? 'así queda el Congreso' : 'el escrutinio, en vivo'}</div>
       <div class="nc-res">${ps.map(p => `<div class="nc-row"><span>${esc(p.party)} <small>${p.pct != null ? fmtPct(p.pct, 1) : ''}</small></span><b>${p.seats} <small>escaños</small></b><div class="nc-track"><div style="width:${Math.min(p.seats / need * 100, 100)}%;background:${COL[p.id] || leanColor(p.lean)}"></div></div></div>`).join('')}</div>
       <div class="next-card-sub">PP + Vox: <b>${pv}</b> escaños (${pv >= need ? 'alcanzan' : 'no llegan a'} los ${need})${R.turnout != null ? ` · participación ${fmtPct(R.turnout, 1)}` : ''}</div>
@@ -36988,7 +37247,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     if (window.AtlasJuegos) return window.AtlasJuegos.render(el, game);
     if (document.getElementById('juegos-js')) { pendingGame = game; return; }
     const sc = document.createElement('script');
-    sc.id = 'juegos-js'; sc.src = 'js/juegos.js?v=34';
+    sc.id = 'juegos-js'; sc.src = 'js/juegos.js?v=35';
     sc.onload = () => { const g = game || pendingGame; pendingGame = null; window.AtlasJuegos && window.AtlasJuegos.render(el, g); };
     sc.onerror = () => { el.innerHTML = '<div class="jg-loading">No se pudieron cargar los juegos.</div>'; };
     document.head.appendChild(sc);

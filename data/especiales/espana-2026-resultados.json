@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T01:33:00+01:00",
+ "updatedAt": "2026-12-19T12:00:00+01:00",
  "totals": {
   "voters": 28588605,
   "valid": 28285381,
@@ -24,7 +24,7 @@
    "id": "PSOE",
    "votes": 8167284,
    "pct": 28.87,
-   "seats": 116
+   "seats": 117
   },
   {
    "id": "Vox",
@@ -72,7 +72,7 @@
    "id": "BNG",
    "votes": 287072,
    "pct": 1.01,
-   "seats": 3
+   "seats": 2
   },
   {
    "id": "PNV",
@@ -120,13 +120,13 @@
     },
     {
      "id": "PSOE",
-     "seats": 2,
+     "seats": 3,
      "votes": 201452,
      "pct": 27.48
     },
     {
      "id": "BNG",
-     "seats": 2,
+     "seats": 1,
      "votes": 135310,
      "pct": 18.46
     },
@@ -2172,5 +2172,21 @@
     }
    ]
   }
- ]
+ ],
+ "cera": {
+  "date": "2026-12-04",
+  "status": "provisorio",
+  "text": "Con el escrutinio general, que suma el voto de los españoles en el exterior (CERA), el último escaño de A Coruña pasó del BNG al PSOE. Provisorio hasta que la Junta Electoral Central publique el resultado oficial en el BOE. Los votos y porcentajes siguen siendo los del escrutinio provisional.",
+  "changes": [
+   {
+    "prov": "15",
+    "from": "BNG",
+    "to": "PSOE"
+   }
+  ],
+  "sources": [
+   "https://www.cope.es/emisoras/galicia/a-coruna-provincia/noticias/voto-cera-le-da-psoe-escano-coruna-arrebata-bng-20261204_3488910.html",
+   "https://theobjective.com/espana/politica/2026-12-04/psoe-arrebata-bng-escano-coruna/"
+  ]
+ }
 }
