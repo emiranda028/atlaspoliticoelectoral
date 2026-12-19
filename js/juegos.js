@@ -404,7 +404,7 @@
     function pickRole() {
       root.innerHTML = `<section class="jg-game is-rosca">${backBtn()}
         <div class="jg-intro"><span class="jg-kicker">Simulación</span><h2>${esc(D.title)}</h2>
-          <p>El Gobierno quiere sacar las PASO de 2027 (el dictamen del Senado las suspende solo para esa elección) y la pelea se define en el Congreso. <b>¿De qué lado de la rosca jugás?</b></p>
+          <p>El juego recrea la pelea por sacar las PASO de 2027. En la vida real, el Congreso sancionó su suspensión en diciembre de 2026. <b>¿De qué lado de la rosca jugás?</b></p>
           <div class="rs-roles">
             <button type="button" class="rs-role" data-role="gov">${ROLE_ART.gov}<div><b>Gobierno</b><span>Llevás adelante la Jefatura de Gabinete. Conseguí los votos para que no haya PASO.</span></div></button>
             <button type="button" class="rs-role" data-role="opp">${ROLE_ART.opp}<div><b>Oposición</b><span>Coordinás la oposición en el Congreso. Frená la ley mientras la Casa Rosada negocia.</span></div></button>
