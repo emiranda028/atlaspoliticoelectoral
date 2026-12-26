@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:00:00-03:00",
+ "updatedAt": "2026-12-26T12:00:00-03:00",
  "refreshSeconds": 300,
  "specials": [
   {
@@ -35,7 +35,7 @@
    "view": "argentina",
    "status": "active",
    "iso": "ARG",
-   "tag": "Especial · Neuquén vota el 14/2",
+   "tag": "Especial · sin PASO en 2027",
    "title": "Argentina 2027",
    "date": "2027-10-24",
    "blurb": "Presidente, 130 diputados, 24 senadores y las gobernaciones provincia por provincia. Neuquén abre el calendario el 14 de febrero. Fechas, candidatos, encuestas y datos sociales en un mapa bicontinental con Malvinas y la Antártida."
@@ -73,6 +73,12 @@
   }
  ],
  "notes": [
+  {
+   "date": "2026-12-26",
+   "tag": "Argentina",
+   "view": "argentina",
+   "text": "Argentina 2027: sin PASO nacionales (ley sancionada, falta la publicación en el Boletín Oficial). En el especial, provincia por provincia: candidatos a gobernador, qué se vota, elecciones municipales y las últimas encuestas. La Corte dejó a Insfrán fuera de la elección en Formosa."
+  },
   {
    "date": "2026-12-19",
    "tag": "Nuevo",

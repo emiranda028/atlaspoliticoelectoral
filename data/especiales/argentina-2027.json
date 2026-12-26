@@ -1,8 +1,8 @@
 {
  "id": "argentina-2027",
  "title": "Elecciones 2027",
- "updatedAt": "2026-12-19T12:00:00-03:00",
- "lede": "El 24 de octubre de 2027 la Argentina elige presidente y vice, renueva 130 de las 257 bancas de Diputados y 24 de las 72 del Senado (ocho provincias). Javier Milei va por la reelección después de ganar las legislativas de 2025 con el 40,7% y quedar como primera minoría en Diputados; enfrente, Axel Kicillof se perfila como la principal figura del peronismo. A un año de la votación, las encuestas muestran un escenario parejo, la desaprobación del Gobierno ronda el 60% y no habrá PASO: el Congreso sancionó en diciembre su suspensión para 2027 (falta la promulgación). Neuquén abre el calendario provincial el 14 de febrero, Chubut vota el 21 de marzo y Misiones, el 4 de abril.",
+ "updatedAt": "2026-12-26T12:00:00-03:00",
+ "lede": "El 24 de octubre de 2027 la Argentina elige presidente y vice, renueva 130 de las 257 bancas de Diputados y 24 de las 72 del Senado (ocho provincias). Javier Milei va por la reelección después de ganar las legislativas de 2025 con el 40,7% y quedar como primera minoría en Diputados; enfrente, Axel Kicillof se perfila como la principal figura del peronismo. A un año de la votación, las encuestas muestran un escenario parejo, la desaprobación del Gobierno ronda el 60% y no habrá PASO: el Congreso sancionó en diciembre su suspensión para 2027 (falta la publicación en el Boletín Oficial). Neuquén abre el calendario provincial el 14 de febrero, Chubut vota el 21 de marzo, Misiones el 4 de abril, Tucumán el 9 de mayo, Salta el 16 de mayo y Santa Fe el 13 de junio.",
  "dates": {
   "paso": "2027-08-08",
   "general": "2027-10-24",
@@ -10,8 +10,8 @@
   "inauguration": "2027-12-10"
  },
  "nacional": {
-  "pasoStatus": "El Congreso aprobó suspender las PASO solo para 2027 (no las elimina). El Senado dio media sanción el 26 de noviembre de 2026 por 43 a 29 (Senado de la Nación) y Diputados la sancionó en sesión extraordinaria el 16 de diciembre: 139 a 113 en general y 133 a 118 el capítulo de las PASO (dato provisorio: sale de la prensa, falta el acta oficial). Hasta que la ley se promulgue y salga en el Boletín Oficial, la fecha del 8 de agosto de 2027 sigue en el calendario como referencia.",
-  "reform": "Desde 2025 se vota con Boleta Única de Papel (BUP) en las categorías nacionales: se usó por primera vez en las legislativas del 26 de octubre de 2025 (Ley 27.781). La reforma electoral sancionada en diciembre de 2026 (provisorio: sin número de ley ni publicación en el Boletín Oficial al 18/12) suspende las PASO solo para 2027 y modifica la Ley Orgánica de los Partidos Políticos y el Código Electoral Nacional. Según el miembro informante en el Senado, incluye afiliación digital, Ficha Limpia, cambios en la BUP, la mitad de publicidad electoral gratuita y debate presidencial obligatorio solo en el balotaje; los candidatos se eligen según la carta orgánica de cada partido o alianza. Las sesiones extraordinarias fueron convocadas del 1 al 31 de diciembre (Decreto 1433/2026). En la Acordada Extraordinaria 155/2026 (septiembre de 2026), la Cámara Nacional Electoral advirtió que se acortan los plazos para cambiar las reglas a tiempo para 2027.",
+  "pasoStatus": "El Congreso sancionó la ley que suspende las PASO solo para 2027 (no las elimina). El Senado le dio media sanción el 26 de noviembre de 2026 por 43 a 29 (Senado de la Nación) y Diputados la sancionó en sesión extraordinaria el 16 de diciembre: 139 a 113 en general y 133 a 118 el capítulo de las PASO (provisorio: falta el acta oficial). Al 26 de diciembre todavía no tiene número ni salió en el Boletín Oficial: el Poder Ejecutivo tiene 10 días hábiles para promulgarla (si no la veta, queda promulgada sola) y rige desde el día siguiente a su publicación. Los candidatos se eligen según la carta orgánica de cada partido o alianza.",
+  "reform": "Desde 2025 se vota con Boleta Única de Papel (BUP) en las categorías nacionales: se usó por primera vez en las legislativas del 26 de octubre de 2025 (Ley 27.781). La reforma sancionada en diciembre de 2026 (provisorio hasta su publicación en el Boletín Oficial) suspende las PASO solo para 2027 y modifica la Ley Orgánica de los Partidos Políticos y el Código Electoral Nacional. Según el Senado y la prensa: Ficha Limpia, con un registro en la Cámara Nacional Electoral; un casillero para votar la lista completa en la BUP; la publicidad electoral gratuita baja del 5% al 2,5%; el debate presidencial es obligatorio solo en el balotaje; afiliación digital; y se suspende la elección directa de los parlamentarios del Mercosur (Parlasur), que pasan a ser designados por las legislaturas y el Congreso. La Cámara Nacional Electoral todavía no publicó el cronograma 2027 sin PASO.",
   "offices": [
    {
     "value": "1",
@@ -496,7 +496,7 @@
    },
    {
     "date": "2026-12-16",
-    "label": "Diputados sanciona la reforma: las PASO no se hacen en 2027 (139 a 113; provisorio)"
+    "label": "Diputados sanciona la ley: las PASO no se hacen en 2027 (139 a 113; provisorio). Falta la promulgación y la publicación en el Boletín Oficial"
    },
    {
     "date": "2027-02-14",
@@ -507,16 +507,24 @@
     "label": "Chubut elige gobernador y los 27 diputados provinciales, con Boleta Única de Papel y sin PASO (Decreto 1872/26); los municipios pueden sumar intendentes y concejales"
    },
    {
-    "date": "2027-04/05",
-    "label": "Decreto de convocatoria a elecciones (fecha estimada)"
+    "date": "2027-07-16",
+    "label": "Convocatoria a elecciones (fecha estimada por la prensa; la Cámara Nacional Electoral no publicó el cronograma)"
    },
    {
-    "date": "2027-06",
-    "label": "Cierre de alianzas y de listas (fecha estimada; sin PASO cambia el cronograma)"
+    "date": "2027-08-05",
+    "label": "Cierre de alianzas (estimado, sin PASO)"
    },
    {
     "date": "2027-08-08",
-    "label": "PASO: suspendidas para 2027 por la reforma sancionada en diciembre de 2026 (falta la promulgación)"
+    "label": "PASO: no se hacen en 2027 (ley sancionada en diciembre de 2026)"
+   },
+   {
+    "date": "2027-08-15",
+    "label": "Cierre de listas de candidatos (estimado, sin PASO)"
+   },
+   {
+    "date": "2027-08-25",
+    "label": "Empieza la campaña (estimado)"
    },
    {
     "date": "2027-10-24",
@@ -568,7 +576,7 @@
    }
   ],
   "keyFacts": [
-   "El Congreso sancionó en diciembre de 2026 la suspensión de las PASO solo para 2027 (provisorio hasta la publicación en el Boletín Oficial).",
+   "El Congreso sancionó en diciembre de 2026 la suspensión de las PASO solo para 2027: los partidos eligen sus candidatos con sus propias reglas (falta la publicación en el Boletín Oficial).",
    "Diego Santilli es jefe de Gabinete desde el 30 de junio de 2026, tras la renuncia de Manuel Adorni; el Ministerio del Interior pasó a la Jefatura de Gabinete (Decreto 571/2026). Luis Caputo sigue en Economía y Alejandra Monteoliva en Seguridad.",
    "Es la primera presidencial con Boleta Única de Papel, que se estrenó en las legislativas de 2025.",
    "LLA es primera minoría en Diputados, con 95 bancas contra 93 del peronismo, pero no tiene mayoría propia en ninguna cámara: en el Senado tiene 21 de 72.",
@@ -606,6 +614,160 @@
   ],
   "pollSnapshot": {
    "polls": [
+    {
+     "pollster": "Explanans",
+     "field": "3 al 10/12/2026",
+     "published": "2026-12-13",
+     "n": 7936,
+     "method": "online",
+     "headline": "Milei lidera la primera vuelta (38,3 a 26,5) y el balotaje queda empatado: Kicillof 44,4, Milei 43,5. La aprobación de la gestión llega a 42,2%.",
+     "approval": {
+      "approve": 42.2,
+      "disapprove": 57.8
+     },
+     "mileiImage": null,
+     "vote": {
+      "values": {
+       "Javier Milei": 38.3,
+       "Axel Kicillof": 26.5,
+       "Myriam Bregman": 8.9,
+       "Sergio Massa": 5.9
+      }
+     },
+     "runoff": {
+      "values": {
+       "Axel Kicillof": 44.4,
+       "Javier Milei": 43.5
+      }
+     },
+     "parties": null,
+     "leaders": [],
+     "concerns": [],
+     "url": "https://www.eldestapeweb.com/politica/elecciones-2027-axel-kicillof-supera-javier-milei-escenario-balotaje-ultima-encuesta-20261213200945"
+    },
+    {
+     "pollster": "Proyección",
+     "field": "1 al 9/12/2026",
+     "published": "2026-12-16",
+     "n": 1210,
+     "method": "online (CAWI)",
+     "moe": 2.82,
+     "headline": "Milei saca cuatro puntos en primera vuelta (35,5 a 31,5) y el balotaje con Kicillof es un empate: 41,5 a 41,3.",
+     "approval": null,
+     "mileiImage": {
+      "positive": 37.8,
+      "negative": 57.5
+     },
+     "vote": {
+      "values": {
+       "Javier Milei": 35.5,
+       "Axel Kicillof": 31.5,
+       "Myriam Bregman": 7.4,
+       "Maximiliano Pullaro": 4.9
+      }
+     },
+     "runoff": {
+      "values": {
+       "Axel Kicillof": 41.5,
+       "Javier Milei": 41.3
+      }
+     },
+     "parties": null,
+     "leaders": [],
+     "concerns": [],
+     "url": "https://www.letrap.com.ar/politica/encuesta-javier-milei-aventaja-axel-kicillof-cuatro-puntos-pero-el-balotaje-da-empate-n5429044"
+    },
+    {
+     "pollster": "UdeSA (ESPOP)",
+     "field": "diciembre 2026 (hasta el 10/12)",
+     "published": "2026-12-13",
+     "n": 1010,
+     "method": "online",
+     "headline": "La aprobación del Gobierno queda en 35% y la desaprobación en 61%. Por espacio, peronismo y LLA empatan (26 y 25) con 23% de indecisos.",
+     "approval": {
+      "approve": 35,
+      "disapprove": 61
+     },
+     "mileiImage": null,
+     "vote": null,
+     "runoff": null,
+     "parties": {
+      "Peronismo": 26,
+      "LLA": 25
+     },
+     "leaders": [],
+     "concerns": [],
+     "url": "https://images.udesa.edu.ar/sites/default/files/2026-12/58.%20UdeSA%20ESPOP%20Diciembre%202026.pdf"
+    },
+    {
+     "pollster": "Zuban Córdoba",
+     "field": "1 al 5/12/2026",
+     "published": "2026-12-09",
+     "n": 2000,
+     "method": "online",
+     "moe": 2.19,
+     "headline": "La aprobación de la gestión es 35,1% y la desaprobación 63,8%. Por espacio, el peronismo (36,4) supera a LLA (30,8).",
+     "approval": {
+      "approve": 35.1,
+      "disapprove": 63.8
+     },
+     "mileiImage": null,
+     "vote": null,
+     "runoff": null,
+     "parties": {
+      "Peronismo": 36.4,
+      "LLA": 30.8,
+      "FIT": 5.1,
+      "PRO": 5.0
+     },
+     "leaders": [],
+     "concerns": [],
+     "url": "https://www.filo.news/noticia/2026/12/14/aprobacion-de-gestion-y-posibles-escenarios-electorales-como-cierra-milei-su-tercer-ano-de-gestion-segun-una-encuesta"
+    },
+    {
+     "pollster": "AtlasIntel",
+     "field": "23 al 27/11/2026",
+     "published": "2026-12-02",
+     "n": 4063,
+     "method": "online",
+     "moe": 1,
+     "headline": "La aprobación de Milei sube a 40,4% (en octubre era 36,2%) y la desaprobación baja a 57,2%.",
+     "approval": {
+      "approve": 40.4,
+      "disapprove": 57.2
+     },
+     "mileiImage": null,
+     "vote": null,
+     "runoff": null,
+     "parties": null,
+     "leaders": [],
+     "concerns": [],
+     "url": "https://es-us.finanzas.yahoo.com/noticias/aprobaci%C3%B3n-javier-milei-supera-40-155742132.html"
+    },
+    {
+     "pollster": "Zentrix",
+     "field": "hasta el 1/12/2026",
+     "published": "2026-12-22",
+     "n": 1544,
+     "method": "online",
+     "headline": "En el balotaje, Kicillof supera a Milei por 45,9 a 38,7. La aprobación de la gestión es 36,3% y la desaprobación 53,2%.",
+     "approval": {
+      "approve": 36.3,
+      "disapprove": 53.2
+     },
+     "mileiImage": null,
+     "vote": null,
+     "runoff": {
+      "values": {
+       "Axel Kicillof": 45.9,
+       "Javier Milei": 38.7
+      }
+     },
+     "parties": null,
+     "leaders": [],
+     "concerns": [],
+     "url": "https://www.perfil.com/noticias/amp/politica/encuesta-entre-javier-milei-y-axel-kicillof-quien-lidera-el-voto-seguro-de-cara-a-las-elecciones-presidenciales-de-2027-aEd9X1G3G0hJ.phtml"
+    },
     {
      "pollster": "Analogías",
      "field": "nov 2026 (hasta el 18/11)",
@@ -1486,6 +1648,75 @@
    ],
    "provincial": [
     {
+     "district": "Q",
+     "pollster": "Pulso Patagónico",
+     "published": "2026-11-30",
+     "question": "Intención de voto para gobernador 2027 (18–24 nov, n=684, telefónica, ±3,7)",
+     "values": {
+      "Rolando Figueroa": 39,
+      "Indecisos / ninguno": 29
+     },
+     "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/30/362898-figueroa-lidera-la-intencion-de-voto-en-neuquen-y-aventaja-por-22-puntos-al-segundo"
+    },
+    {
+     "district": "T",
+     "pollster": "Hugo Haime & Asociados",
+     "published": "2026-11",
+     "question": "Intención de voto por fórmula para gobernador 2027 (23–31 oct, n=850, domiciliaria, ±3,4)",
+     "values": {
+      "Jaldo-Acevedo (PJ)": 48.7,
+      "Catalán-Molinuevo (LLA)": 26.2,
+      "Campero-Romano Norri (UCR-Cambia Tucumán)": 7.8,
+      "Manzur-Yedlin (Unión y Cambio)": 7.7,
+      "Correa-Arreguez (FIT)": 4.1
+     },
+     "url": "https://contextotucuman.com/nota/427493/jaldo-aventaja-por-24-puntos-a-catalan-para-gobernador-segun-una-encuesta-de-hugo-haime-el-ranking-de-imagen.html"
+    },
+    {
+     "district": "E",
+     "pollster": "Pulso Research",
+     "published": "2026-11",
+     "question": "Intención de voto para gobernador 2027 (2–5 nov, n=800, online, ±3,5)",
+     "values": {
+      "Rogelio Frigerio": 34.2,
+      "Juan José Bahillo": 9.8,
+      "Daniel Rossi": 7.0,
+      "Joaquín Benegas Lynch (LLA)": 7.0,
+      "Otras": 14.3,
+      "Blanco": 4.9,
+      "Indecisos": 14.4
+     },
+     "url": "https://www.letrap.com.ar/politica/encuesta-rogelio-frigerio-supera-al-pj-rios-mas-25-puntos-aun-aliarse-lla-n5428845"
+    },
+    {
+     "district": "X",
+     "pollster": "Maya Comunicación",
+     "published": "2026-12-04",
+     "question": "Intención de voto para gobernador 2027 (16–25 nov, n=1.000; método no informado)",
+     "values": {
+      "Martín Llaryora": 22.3,
+      "Natalia de la Sota": 11.4,
+      "Gabriel Bornoroni": 10.6,
+      "Rodrigo de Loredo": 10.4,
+      "Luis Juez": 8.0,
+      "No sabe": 21.7
+     },
+     "url": "https://www.letrap.com.ar/politica/encuesta-milei-lidera-cordoba-pero-bornoroni-retiene-solo-uno-cada-cuatro-votos-libertarios-n5428752"
+    },
+    {
+     "district": "B",
+     "pollster": "DC Consultores",
+     "published": "2026-12-05",
+     "question": "Intención de voto para gobernador bonaerense 2027 (26–30 nov, n=1.715; método no informado)",
+     "values": {
+      "Diego Santilli": 32.9,
+      "Gabriel Katopodis": 21.2,
+      "Sergio Massa": 18.7,
+      "Jorge Ferraresi": 15.8
+     },
+     "url": "https://www.iprofesional.com/politica/471159-encuesta-electoral-en-provincia-pone-a-santilli-en-carrera-y-preocupa-al-peronismo"
+    },
+    {
      "district": "C",
      "pollster": "DC Consultores",
      "published": "2026-10-29",
@@ -1634,7 +1865,7 @@
      "url": "https://www.letrap.com.ar/politica/encuesta-cordoba-cuales-son-los-numeros-los-que-gabriel-bornoroni-apoya-su-campana-n5426467"
     }
    ],
-   "summary": "Con las encuestas de noviembre, el promedio ponderado deja a Milei arriba en primera vuelta (34% contra 29% de Kicillof) pero abajo en el balotaje (39% contra 41%), un empate técnico que en las últimas semanas se inclinó hacia el gobernador: Tendencias, Analogías y Equipo Mide le dan entre 3 y 10 puntos de ventaja en el mano a mano. La aprobación de la gestión promedia 35% y la desaprobación 59%. Preocupan sobre todo los salarios, la incertidumbre económica, el desempleo y la corrupción; la inflación quedó relegada.",
+   "summary": "Con las encuestas de noviembre y diciembre, el promedio ponderado deja a Milei arriba en primera vuelta (36% contra 28% de Kicillof) y abajo en el balotaje (40% contra 43%): Proyección y Explanans muestran un empate técnico en el mano a mano, mientras Zentrix le da a Kicillof 7 puntos de ventaja. La aprobación de la gestión promedia 36% y la desaprobación 59%, con mediciones que van del 30% (Analogías) al 42% (Explanans).",
    "notes": [
     "'Voto seguro' o 'techo/potencial' (Zentrix, QSocial, Zuban PBA) mide disposición hacia cada dirigente por separado, no una elección entre opciones: no suma 100 ni es comparable con la intención de primera vuelta, por eso no entra en los promedios.",
     "CB Global Data separa a Kicillof del 'candidato de CFK' en primera vuelta, por eso su escenario tampoco entra en el promedio de primera vuelta.",
@@ -1650,9 +1881,58 @@
     "Meraki (45,7% para Milei) y la aprobación de Delfos de julio (22%) quedan muy lejos del resto; entran en el promedio con su peso normal.",
     "Analogías se considera cercana al kirchnerismo; su aprobación sale de una escala de 1 a 5."
    ],
-   "updatedAt": "2026-11-21"
+   "updatedAt": "2026-12-26"
   },
   "pollSeries": [
+   {
+    "pollster": "Zentrix",
+    "fieldEnd": "2026-12-01",
+    "published": "2026-12-22",
+    "n": 1544,
+    "method": "online",
+    "ro": {
+     "Axel Kicillof": 45.9,
+     "Javier Milei": 38.7
+    },
+    "ap": 36.3,
+    "dis": 53.2,
+    "note": "Primera vuelta medida como «voto seguro»: no entra en el promedio.",
+    "url": "https://www.perfil.com/noticias/amp/politica/encuesta-entre-javier-milei-y-axel-kicillof-quien-lidera-el-voto-seguro-de-cara-a-las-elecciones-presidenciales-de-2027-aEd9X1G3G0hJ.phtml"
+   },
+   {
+    "pollster": "UdeSA (ESPOP)",
+    "fieldEnd": "2026-12-10",
+    "published": "2026-12-13",
+    "n": 1010,
+    "method": "online",
+    "ap": 35,
+    "dis": 61,
+    "note": "Primera vuelta medida solo por espacios.",
+    "url": "https://images.udesa.edu.ar/sites/default/files/2026-12/58.%20UdeSA%20ESPOP%20Diciembre%202026.pdf"
+   },
+   {
+    "pollster": "Explanans",
+    "fieldEnd": "2026-12-10",
+    "published": "2026-12-13",
+    "n": 7936,
+    "method": "online",
+    "fr": {
+     "Javier Milei": 38.3,
+     "Axel Kicillof": 26.5,
+     "Myriam Bregman": 8.9,
+     "Sergio Massa": 5.9,
+     "Patricia Bullrich": 4.9,
+     "Juan Schiaretti": 1.6
+    },
+    "ro": {
+     "Axel Kicillof": 44.4,
+     "Javier Milei": 43.5
+    },
+    "ap": 42.2,
+    "dis": 57.8,
+    "note": "Aprobación: valoración positiva o negativa de la gestión.",
+    "url": "https://www.eldestapeweb.com/politica/elecciones-2027-axel-kicillof-supera-javier-milei-escenario-balotaje-ultima-encuesta-20261213200945"
+   },
    {
     "pollster": "Proyección",
     "fieldEnd": "2026-12-09",
@@ -2450,24 +2730,19 @@
    "reelection": "puede (primer mandato; una reelección consecutiva)",
    "incumbentRunning": "sí",
    "date2027": null,
-   "dateStatus": "tentativa",
-   "dateNote": "Sin fecha oficial. Jorge Macri evalúa unificar con la nacional (prevista para el 24/10/2027); en 2025 la Ciudad desdobló sus legislativas.",
-   "system": "PASO por ley porteña (suspendidas en 2025 para las legislativas; régimen 2027 sin definir)",
+   "dateStatus": "sin definir",
+   "dateNote": "Sin convocatoria. Jorge Macri evalúa elecciones concurrentes con la nacional del 24/10/2027 (boleta única papel nacional y boleta electrónica porteña). Si no hay acuerdo con LLA, evalúa adelantar. Las definiciones se esperan para marzo-abril de 2027. El Código Electoral porteño exige convocar las generales con al menos 185 días de anticipación; las primarias van entre 65 y 90 días antes de las generales. Las PASO porteñas siguen vigentes: Macri las sostiene, LLA (Pilar Ramírez) presentó un proyecto para suspenderlas y cambiar el Código requiere dos tercios (40 de 60). Provisorio (Buenos Aires Times 20/12/2026, Letra P 19/11/2026, Parlamentario 13/10/2026).",
+   "system": "PASO porteñas vigentes (Código Electoral de la Ciudad); jefe de Gobierno con balotaje; boleta única electrónica",
    "candidates": [
     {
      "name": "Jorge Macri",
      "party": "PRO",
-     "note": "Confirmó que buscará la reelección"
+     "note": "Confirmó que será candidato a la reelección: 'Voy a ser candidato a jefe de Gobierno el año que viene'. Negocia una alianza con LLA (Buenos Aires Times 20/12/2026, BAE Negocios, iProfesional)."
     },
     {
      "name": "Horacio Rodríguez Larreta",
-     "party": "ex-PRO / espacio propio",
-     "note": "Anunció que será candidato a jefe de Gobierno"
-    },
-    {
-     "name": "Leandro Santoro",
-     "party": "peronismo (Es Ahora Buenos Aires)",
-     "note": "Referente electoral del PJ porteño; candidatura no definida"
+     "party": "espacio propio (ex PRO)",
+     "note": "Posible: anunció su intención de competir (El Litoral) y su alianza sigue sin definir (Letra P 19/11/2026). Provisorio."
     }
    ],
    "gov2023": {
@@ -2480,6 +2755,26 @@
    },
    "summary": "El PRO defiende su bastión histórico frente a una LLA que ganó la Ciudad en 2025 con casi el 47,5%. La gran incógnita es si PRO y LLA van juntos (Macri habla de discutir alianzas en marzo de 2027) y si Larreta divide el voto de centroderecha.",
    "sources": [
+    {
+     "label": "Buenos Aires Times (20/12/2026): Jorge Macri eyes Milei deal and sets re-election bid in motion",
+     "url": "https://batimes.com.ar/news/argentina/city-mayor-jorge-macri-eyes-milei-deal-and-sets-re-election-bid-in-motion.phtml"
+    },
+    {
+     "label": "Letra P (19/11/2026): las PASO siguen firmes en la Ciudad",
+     "url": "https://letrap.com.ar/c5428358"
+    },
+    {
+     "label": "Parlamentario (13/10/2026): Jorge Macri evalúa no desdoblar",
+     "url": "https://www.parlamentario.com/2026/10/13/elecciones-2027-jorge-macri-evalua-no-desdoblarlas-con-las-nacionales/"
+    },
+    {
+     "label": "BAE Negocios (26/12/2026): cuatro provincias ya eliminaron las PASO",
+     "url": "https://www.baenegocios.com/politica/cuatro-provincias-ya-eliminaron-las-paso-para-2027-y-crece-la-disputa-por-el-calendario-electoral/"
+    },
+    {
+     "label": "BAE Negocios: Jorge Macri confirmó que competirá por la reelección",
+     "url": "https://www.baenegocios.com/politica/jorge-macri-confirmo-que-competira-por-la-reeleccion-en-2027/"
+    },
     {
      "label": "iProfesional: Jorge Macri confirmó que irá por la reelección",
      "url": "https://www.iprofesional.com/politica/458098-jorge-macri-confirmo-que-ira-por-la-reeleccion-deseo-tener-cuatro-anos-mas-de-gestion"
@@ -2499,14 +2794,6 @@
     {
      "label": "Wikipedia: Elecciones de la Ciudad Autónoma de Buenos Aires de 2023",
      "url": "https://es.wikipedia.org/wiki/Elecciones_de_la_Ciudad_Autónoma_de_Buenos_Aires_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
-    },
-    {
-     "label": "La Noticia Web (8/10/2026): hasta 20 distritos podrían votar antes de octubre",
-     "url": "https://www.lanoticiaweb.com.ar/elecciones-2027-casi-todo-el-mapa-provincial-se-despega-de-milei-y-hasta-20-distritos-podrian-votar-antes-de-octubre/"
     }
    ],
    "governor": {
@@ -2516,7 +2803,17 @@
     "wiki": "Jorge_Macri",
     "lean": "center-right"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "El acuerdo PRO-LLA está en negociación (Buenos Aires Times 20/12/2026): en una de las variantes, Macri encabeza y LLA lleva a Pilar Ramírez en la lista de legisladores. El peronismo no tiene candidato definido. Puede reelegir (primer mandato) y quiere hacerlo.",
+   "offices": [
+    "Jefe/a y vicejefe/a de Gobierno",
+    "30 de las 60 bancas de la Legislatura (provisorio: renovación por mitades)",
+    "Juntas comunales de las 15 comunas (provisorio)"
+   ],
+   "municipal": {
+    "text": "La Ciudad no tiene municipios: elige juntas comunales (15 comunas) el mismo día que jefe de Gobierno (provisorio).",
+    "capital": null
+   }
   },
   "B": {
    "capital": "La Plata",
@@ -2560,28 +2857,28 @@
    "incumbentRunning": "no",
    "date2027": null,
    "dateStatus": "sin definir",
-   "dateNote": "Kicillof no convocó. Las PASO bonaerenses están atadas por ley al régimen nacional; con la suspensión nacional sancionada en diciembre de 2026, la decisión sobre desdoblar o unificar sigue abierta. En 2025 la provincia desdobló sus legislativas.",
-   "system": "PASO (ley provincial vinculada al régimen nacional)",
+   "dateNote": "Sin convocatoria. La ley provincial 14.086 (PASO) sigue vigente aunque se suspendieron las nacionales: obliga a convocar las primarias entre 120 y 150 días antes de la general, y suspenderlas requiere una ley específica (en 2025 fue la 15.522). La Gobernación proyecta PASO bonaerenses para agosto de 2027. No hay proyecto oficial de suspensión: LLA presentó uno y hay otro de derogación (E 302/2025-2026) en comisión del Senado. La gobernación respondió que 'no está definido'. La definición sobre desdoblar o unificar con el 24/10 sigue abierta. Provisorio (Río Negro 19/12/2026, Perfil 17/12/2026, BAE Negocios 26/12/2026).",
+   "system": "PASO provinciales vigentes (ley 14.086), sin suspensión aprobada para 2027",
    "candidates": [
     {
      "name": "Diego Santilli",
-     "party": "PRO / alianza LLA",
-     "note": "Jefe de Gabinete de la Nación desde el 30/6/2026 (reemplazó a Manuel Adorni; antes fue ministro del Interior desde noviembre de 2025). No descarta ser candidato a gobernador y buena parte del PRO y LLA lo ve como el favorito, pero dice que no es momento de definiciones."
-    },
-    {
-     "name": "Jorge Ferraresi",
-     "party": "PJ",
-     "note": "Propuesto por Andrés Larroque"
+     "party": "PRO / alianza con LLA",
+     "note": "Posible: jefe de Gabinete de la Nación. Lo miden como el principal candidato del espacio LLA-PRO (DC Consultores vía iProfesional 5/12/2026; Vozna vía Letra P 29/9/2026; Zuban Córdoba vía Perfil). No hay lanzamiento. Provisorio."
     },
     {
      "name": "Gabriel Katopodis",
-     "party": "PJ",
-     "note": "Mencionado como posible sucesor"
+     "party": "PJ / Fuerza Patria",
+     "note": "Posible: lo mencionan Río Negro (19/12/2026) y La Política Online, y lo miden DC Consultores y Vozna. Provisorio."
     },
     {
-     "name": "Carlos Bianco",
-     "party": "PJ",
-     "note": "Ministro de Gobierno, mencionado como posible sucesor"
+     "name": "Jorge Ferraresi",
+     "party": "PJ / MDF",
+     "note": "Posible: propuesto por Andrés Larroque (Letra P); lo mencionan Río Negro (19/12/2026) y DC Consultores. Provisorio."
+    },
+    {
+     "name": "Sergio Massa",
+     "party": "Frente Renovador / Fuerza Patria",
+     "note": "Posible: lo miden Vozna (Letra P) y DC Consultores (iProfesional). No se postuló públicamente. Provisorio."
     }
    ],
    "gov2023": {
@@ -2594,6 +2891,30 @@
    },
    "summary": "Sin Kicillof en la boleta, el peronismo debe ordenar la sucesión en su principal bastión mientras el gobernador se proyecta a la presidencia. LLA le ganó por apenas 0,3 punto en octubre de 2025 y apunta a quedarse con la provincia, la elección más grande del país.",
    "sources": [
+    {
+     "label": "Río Negro (19/12/2026): Kicillof mantiene las PASO bonaerenses",
+     "url": "https://rionegro.com.ar/politica/a-pesar-de-la-suspension-nacional-axel-kicillof-mantiene-las-paso-en-las-elecciones-de-buenos-aires-4842542"
+    },
+    {
+     "label": "Perfil (17/12/2026): sin PASO nacionales, tensión en el peronismo bonaerense",
+     "url": "https://perfil.com/politica/sin-paso-nacionales-2027-tensiona-interna-peronismo-bonaerense-aJW9r8K3BEEK"
+    },
+    {
+     "label": "iProfesional (5/12/2026): encuesta DC Consultores",
+     "url": "https://www.iprofesional.com/politica/471159-encuesta-electoral-en-provincia-pone-a-santilli-en-carrera-y-preocupa-al-peronismo"
+    },
+    {
+     "label": "Letra P (29/9/2026): encuesta Vozna",
+     "url": "https://www.letrap.com.ar/encuesta-sergio-massa-el-candidato-gobernador-bonaerense-mas-apoyo-el-peronismo-n5426969"
+    },
+    {
+     "label": "BAE Negocios (26/12/2026)",
+     "url": "https://www.baenegocios.com/politica/cuatro-provincias-ya-eliminaron-las-paso-para-2027-y-crece-la-disputa-por-el-calendario-electoral/"
+    },
+    {
+     "label": "La Política Online: Katopodis y Alak en la lista corta de Kicillof",
+     "url": "https://www.lapoliticaonline.com/provincia/katopodis-y-alak-en-la-lista-corta-de-kicillof-para-la-gobernacion/"
+    },
     {
      "label": "Actualización oct 2026",
      "url": "https://www.noticiasnqn.com.ar/noticias/2026/06/30/341899-santilli-no-descarto-ser-candidato-a-gobernador-bonaerense-en-2027"
@@ -2609,18 +2930,6 @@
     {
      "label": "Canal26 (18/10/2026): la reforma política se demora",
      "url": "https://www.canal26.com/politica/2026/10/18/la-reforma-politica-se-demora-el-gobierno-no-consigue-los-votos-y-cambia-su-estrategia-para-2027/"
-    },
-    {
-     "label": "El Eco / Noticias Argentinas (1/8/2026): qué provincias desdoblan",
-     "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-que-provincias-desdoblan-sus-comicios-y-cual-es-el-estado-del-calendario"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Buenos Aires de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Buenos_Aires_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -2650,7 +2959,24 @@
      "indigence": 6.2,
      "unemployment": 9.7
     }
-   ]
+   ],
+   "candidatesNote": "Kicillof no puede reelegir (dos mandatos). En el peronismo circulan al menos 16 nombres; se evalúa resolver por PASO o con un acuerdo de unidad antes del otoño de 2027 (Río Negro 19/12/2026).",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "46 de las 92 bancas de Diputados (provisorio: renovación por mitades)",
+    "23 de los 46 senadores provinciales (provisorio)",
+    "Intendentes, concejales y consejeros escolares de los 135 municipios (provisorio)"
+   ],
+   "municipal": {
+    "text": "Los 135 municipios eligen intendente, concejales y consejeros escolares el mismo día que la elección provincial (no pueden desdoblar por separado; provisorio). Los intendentes reclaman cambiar el límite a las reelecciones consecutivas (Perfil).",
+    "capital": {
+     "name": "La Plata",
+     "mayor": "Julio Alak",
+     "party": "PJ / Fuerza Patria",
+     "reelection": "Puede (primer mandato desde 2023; provisorio). Se lo menciona como posible candidato a gobernador, sin definición.",
+     "candidates": []
+    }
+   }
   },
   "K": {
    "capital": "San Fernando del Valle de Catamarca",
@@ -2693,19 +3019,14 @@
    "reelection": "puede según LPO (habilitado constitucionalmente), pero el PJ local acordó limitar a dos mandatos",
    "incumbentRunning": "no",
    "date2027": "2027-10-24",
-   "dateStatus": "junto con la nacional",
-   "dateNote": "Jalil anunció que la provincia votará el mismo día que las nacionales (24/10/2027), por costos. Es la principal excepción al desdoblamiento.",
-   "system": "PASO (simultáneas con las nacionales en 2023)",
+   "dateStatus": "tentativa",
+   "dateNote": "Sin decreto de convocatoria. Jalil anunció en septiembre que la provincia votará gobernador junto con la nacional del 24/10/2027 (El Ancasti 12/9/2026, Parlamentario 11/9/2026, Conclusión). Gustavo Saadi presiona para adelantar a marzo, el otro turno que habilita la ley; según Letra P (7/12/2026), ese decreto 'no está firmado'. PASO provinciales: Jalil convocó a extraordinarias en diciembre e incluyó su suspensión. Al 26/12 no se aprobó (BAE Negocios 26/12/2026). El PJ tiene 22 de 41 diputados, pero el bloque responde mayormente a Saadi y Corpacci, y su jefe (Juan Carlos Ledesma) anunció que votará en contra (Letra P, El Ancasti 2/12/2026). Provisorio.",
+   "system": "PASO provinciales vigentes (suspensión en trámite en extraordinarias, sin aprobar)",
    "candidates": [
     {
      "name": "Gustavo Saadi",
      "party": "PJ",
-     "note": "Intendente de la Capital; señalado como sucesor de Jalil"
-    },
-    {
-     "name": "Fernando Jalil",
-     "party": "Encuentro Catamarca",
-     "note": "Hermano del gobernador; lanzado por su espacio (fuentes discrepan sobre si va a la gobernación o a la intendencia)"
+     "note": "Precandidato lanzado a suceder a Jalil, con respaldo del gobernador ('ya saben quién es mi candidato'). Lo informan Letra P, La Política Online y El Ancasti (19/11/2026). El PJ busca una compañera de fórmula. Provisorio."
     }
    ],
    "gov2023": {
@@ -2716,8 +3037,36 @@
     "winner": "Fuerza Patria",
     "pct": 45.74
    },
-   "summary": "Jalil, aliado legislativo clave de Milei, no buscaría un tercer mandato y apostaría al Senado; la sucesión apunta a Saadi. Al votar junto con la presidencial, la provincia queda expuesta al arrastre nacional.",
+   "summary": "Jalil, aliado legislativo clave de Milei, no buscaría un tercer mandato y apostaría al Senado; la sucesión apunta a Saadi, intendente de la capital. El oficialismo anunció que votará junto con la presidencial, aunque Saadi empuja adelantar a marzo.",
    "sources": [
+    {
+     "label": "Letra P (1/12/2026): Jalil convocó a extraordinarias y quiere suspender las PASO",
+     "url": "https://www.letrap.com.ar/politica/raul-jalil-convoco-sesiones-extraordinarias-catamarca-y-quiere-suspender-las-paso-n5428641"
+    },
+    {
+     "label": "Letra P (7/12/2026): Jalil y Saadi en un mar de desconfianza por las PASO",
+     "url": "https://www.letrap.com.ar/politica/catamarca-raul-jalil-y-saadi-nadan-un-mar-desconfianza-la-suspension-las-paso-provinciales-n5428788"
+    },
+    {
+     "label": "El Esquiú (18/12/2026): Jalil, 'hay que ver qué vamos a hacer con el proyecto provincial'",
+     "url": "https://www.elesquiu.com/politica/2026/12/18/jalil-analizara-con-legisladores-la-suspension-de-las-paso-en-catamarc-607664.html"
+    },
+    {
+     "label": "El Ancasti (12/9/2026): Jalil confirmó que Catamarca votará junto a Nación",
+     "url": "https://www.elancasti.com.ar/edicion-impresa/raul-jalil-confirmo-que-catamarca-votara-junto-nacion-octubre-n621403"
+    },
+    {
+     "label": "Parlamentario (11/9/2026): Catamarca no desdobla",
+     "url": "https://www.parlamentario.com/2026/09/11/catamarca-no-desdobla-las-elecciones-del-2027-y-le-hace-un-guino-al-gobierno/"
+    },
+    {
+     "label": "El Ancasti (19/11/2026): Jalil, 'los que están hablando de candidatura están adelantados'",
+     "url": "https://www.elancasti.com.ar/edicion-impresa/jalil-los-que-estan-hablando-candidatura-estan-adelantados-n622439"
+    },
+    {
+     "label": "BAE Negocios (26/12/2026)",
+     "url": "https://www.baenegocios.com/politica/cuatro-provincias-ya-eliminaron-las-paso-para-2027-y-crece-la-disputa-por-el-calendario-electoral/"
+    },
     {
      "label": "Conclusión: Jalil anunció que las elecciones serán el mismo día que las nacionales",
      "url": "https://www.conclusion.com.ar/politica/no-desdoblara-jalil-anuncio-que-las-elecciones-en-catamarca-seran-el-mismo-dia-que-las-nacionales/09/2026/"
@@ -2729,18 +3078,6 @@
     {
      "label": "El Ancasti: Fernando Jalil se lanza con partido propio",
      "url": "https://elancasti.com.ar/politica-y-economia/fernando-jalil-se-lanza-un-partido-propio-n621247"
-    },
-    {
-     "label": "Ámbito (5/8/2026): Jujuy, Salta y Chaco desdoblan; Catamarca vota con la nacional",
-     "url": "https://www.ambito.com/ambito-nacional/desdoblamiento-electoral-jujuy-salta-y-chaco-se-distancian-octubre-mientras-que-catamarca-se-pega-las-presidenciales-n6307512"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Catamarca de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Catamarca_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -2750,7 +3087,23 @@
     "wiki": "Raúl_Jalil",
     "lean": "center-left"
    },
-   "senate2027": true
+   "senate2027": true,
+   "candidatesNote": "Jalil no buscaría un tercer mandato y tiene la oferta de ser candidato a senador nacional en 2027, sin decisión (Letra P 7/12/2026; La Política Online). LLA no tiene candidato definido.",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "Renovación parcial de la Cámara de Diputados (41 bancas) y del Senado provincial (provisorio, sin cifra verificada)",
+    "Intendentes y concejales"
+   ],
+   "municipal": {
+    "text": "Los municipios votan el mismo día que la provincia (provisorio).",
+    "capital": {
+     "name": "San Fernando del Valle de Catamarca",
+     "mayor": "Gustavo Saadi",
+     "party": "PJ",
+     "reelection": "No va por la reelección: es precandidato a gobernador. La Constitución permite reelección indefinida, pero el PJ local acordó un límite de dos mandatos (Letra P 10/7/2026).",
+     "candidates": []
+    }
+   }
   },
   "H": {
    "capital": "Resistencia",
@@ -2794,28 +3147,28 @@
    "incumbentRunning": "sí",
    "date2027": null,
    "dateStatus": "desdoblada sin fecha",
-   "dateNote": "La Constitución chaqueña (art. 90 inc. 7) obliga a votar separado de la presidencial. Zdero: 'No tenemos fecha'; El Cronista indica que se prevé septiembre. El PJ propone una enmienda para unificar.",
-   "system": "sin primarias en 2027 (la Legislatura suspendió las PASO provinciales por un año el 2/9/2026)",
+   "dateNote": "La Constitución (art. 90 inc. 7) obliga a votar separado de la presidencial. Zdero: 'No tenemos fecha'. El PJ impulsa una enmienda para unificar y Zdero se opone. El Consejo provincial del PJ fijó internas abiertas partidarias para el 4/7/2027 (falta ratificación del Congreso partidario), lo que apunta a una general posterior a julio. Provisorio (Perfil; Perfil 27/10/2026).",
+   "system": "Sin PASO en 2027: la Cámara de Diputados las suspendió por un año el 2/9/2026, con 17 votos. Los partidos definen candidatos por internas propias.",
    "candidates": [
     {
      "name": "Leandro Zdero",
      "party": "UCR / alianza con LLA",
-     "note": "Se lo da como candidato a la reelección; no hay anuncio formal"
+     "note": "Posible: admitió que trabaja en la posibilidad de un nuevo mandato; no hay anuncio formal (Perfil). Ratificó la alianza con Milei. Provisorio."
     },
     {
-     "name": "Magda Ayala",
+     "name": "Javier Martínez",
      "party": "PJ",
-     "note": "Intendenta de Barranqueras en uso de licencia, diputada nacional"
+     "note": "Precandidato lanzado: intendente de Margarita Belén con licencia desde agosto para competir por la gobernación (Letra P 19/10/2026; Perfil 27/10/2026). Provisorio."
     },
     {
-     "name": "Diego Bernachea",
+     "name": "Juan Manuel García",
      "party": "PJ",
-     "note": "Ex ministro, cercano a Capitanich"
+     "note": "Posible: intendente de Machagai; lo mencionan Perfil (27/10/2026) y Letra P. Provisorio."
     },
     {
-     "name": "Antonio 'Penci' Morante",
+     "name": "Santiago Pérez Pons",
      "party": "PJ",
-     "note": "Ex ministro de Salud"
+     "note": "Posible: diputado provincial y exministro de Economía; lo mencionan Perfil (27/10/2026) y Letra P. Provisorio."
     }
    ],
    "gov2023": {
@@ -2829,12 +3182,28 @@
    "summary": "Zdero buscaría revalidar el primer gobierno no peronista en décadas, con el PJ sin Capitanich (anunció que no irá por un cuarto mandato) y en plena interna sucesoria. La suspensión de las PASO, votada sin el peronismo, obliga a la oposición a definir candidaturas por otra vía.",
    "sources": [
     {
-     "label": "Misiones Online: Chaco suspendió las PASO para 2027",
+     "label": "Perfil: Zdero confirmó que Chaco votará separado, sin fecha",
+     "url": "https://www.perfil.com/noticias/nea/zdero-confirmo-que-chaco-votara-separado-de-la-nacion-en-2027-pero-aun-no-definio-la-fecha.phtml"
+    },
+    {
+     "label": "Perfil (27/10/2026): el PJ convocó a internas abiertas para 2027",
+     "url": "https://perfil.com/nea/capitanich-activa-su-sucesion-en-chaco-el-pj-convoco-a-internas-abiertas-para-elegir-candidatos-en-2027-a7lXY7a2MR6I"
+    },
+    {
+     "label": "Letra P (19/10/2026): el peronismo del Chaco ya tiene dos anotados",
+     "url": "https://www.letrap.com.ar/politica/el-peronismo-chaco-empieza-ordenar-su-armado-y-ya-tiene-dos-anotados-pelear-la-gobernacion-n5427491"
+    },
+    {
+     "label": "Perfil: Zdero respaldó suspender las PASO y ratificó su alianza con Milei",
+     "url": "https://perfil.com/nea/zdero-respaldo-suspender-las-paso-y-ratifico-su-alianza-con-milei-de-cara-a-2027-aLTm47d0KLbG"
+    },
+    {
+     "label": "Misiones Online (2/9/2026): Chaco suspendió las PASO",
      "url": "https://misionesonline.net/2026/09/02/chaco-suspendio-las-paso/"
     },
     {
-     "label": "Perfil: Zdero confirmó que Chaco votará separado",
-     "url": "https://www.perfil.com/noticias/nea/zdero-confirmo-que-chaco-votara-separado-de-la-nacion-en-2027-pero-aun-no-definio-la-fecha.phtml"
+     "label": "Perfil: Chaco suspendió las PASO para 2027",
+     "url": "https://www.perfil.com/noticias/nea/chaco-suspendio-las-paso-para-2027-con-el-apoyo-clave-de-una-diputada-massista.phtml"
     },
     {
      "label": "Letra P: Capitanich se corre de la pelea 2027",
@@ -2851,10 +3220,6 @@
     {
      "label": "Wikipedia: Elecciones provinciales del Chaco de 2023",
      "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_del_Chaco_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -2864,7 +3229,23 @@
     "wiki": "Leandro_Zdero",
     "lean": "center-right"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "Capitanich anunció que no será candidato a gobernador. El PJ definiría su fórmula en la interna abierta del 4/7/2027. Zdero puede reelegir (primer mandato).",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "16 de las 32 bancas de la Cámara de Diputados (provisorio: renovación por mitades)",
+    "Intendentes y concejales"
+   ],
+   "municipal": {
+    "text": "Las elecciones municipales también van separadas de la presidencial por mandato constitucional (art. 90 inc. 7). La interna del PJ del 4/7/2027 incluye intendentes y concejales.",
+    "capital": {
+     "name": "Resistencia",
+     "mayor": "Roy Nikisch",
+     "party": "UCR",
+     "reelection": "Mandato 2023-2027 (primero); no hay anuncio sobre la reelección.",
+     "candidates": []
+    }
+   }
   },
   "U": {
    "capital": "Rawson",
@@ -2908,23 +3289,18 @@
    "incumbentRunning": "sí",
    "date2027": "2027-03-21",
    "dateStatus": "confirmada",
-   "dateNote": "Torres firmó el 19 de noviembre de 2026 el Decreto 1872/26 (Boletín Oficial N° 14.977 del 20 de noviembre) y convocó para el domingo 21 de marzo de 2027 a elegir gobernador y vice, los 27 diputados provinciales (16 para la lista ganadora y 11 por D'Hondt), consejeros populares del Consejo de la Magistratura, autoridades de comunas rurales y el juez de paz de Aldea Epulef. No convoca a intendentes ni concejales: invitó a los municipios a adherir hasta el 19 de diciembre de 2026. Según la prensa, se sumaron Rawson, Trelew, Esquel y El Hoyo, Puerto Madryn anunció que adhiere y Comodoro Rivadavia evalúa una fecha propia (provisorio: el portal electoral no publica la lista).",
-   "system": "Primera elección con el Código Electoral provincial (2024): sin PASO, Boleta Única de Papel, Ficha Limpia y debate obligatorio entre candidatos a gobernador; gobernador por mayoría simple, sin balotaje.",
+   "dateNote": "Decreto 1872/26 (Boletín Oficial N° 14.977, 20/11/2026). Cronograma de la Junta Electoral según Letra P: internas partidarias del 9 al 13/1, registro de listas hasta el 15/1/2027, aprobación de la boleta única del 27 al 31/1 y campaña desde el 9/2. Venció el plazo de adhesión municipal (19/12/2026): Comodoro Rivadavia no adhirió (lo confirmó el secretario Electoral Permanente, Alejandro Tullio, citado por Cholila Online). Provisorio.",
+   "system": "Código Electoral provincial (2024): sin PASO, Boleta Única de Papel, Ficha Limpia, debate obligatorio y paridad; gobernador por mayoría simple, sin balotaje.",
    "candidates": [
     {
      "name": "Ignacio Torres",
-     "party": "Despierta Chubut",
-     "note": "Se da por hecho que irá por la reelección"
+     "party": "Despierta Chubut (UCR, PRO, Partido Acción Chubutense, Primero Chubut y vecinales)",
+     "note": "Candidato a la reelección. Su compañero de fórmula se anunciaría tras la interna del 10/1 (Letra P, Ámbito 23/12/2026, LM Neuquén). Provisorio hasta que la Junta oficialice las listas, el 15/1."
     },
     {
      "name": "Juan Pablo Luque",
-     "party": "PJ",
-     "note": "Diputado nacional; segundo en encuesta Aresco"
-    },
-    {
-     "name": "Damián Biss",
-     "party": "UCR ('Radicalismo Auténtico')",
-     "note": "Intendente de Rawson, impulsado por un sector radical"
+     "party": "Unidos por Chubut (PJ, Frente Renovador y otros)",
+     "note": "Fórmula oficializada por el frente: Luque gobernador y Dante Bowen (intendente de Dolavon) vice (Ámbito 23/12/2026, Letra P, Cholila Online). Provisorio hasta que la Junta oficialice las listas."
     }
    ],
    "gov2023": {
@@ -2942,32 +3318,40 @@
      "url": "https://boletin.chubut.gov.ar/archivos/boletines/Noviembre%2020,%202026.pdf"
     },
     {
+     "label": "Ámbito (23/12/2026): el peronismo oficializó su fórmula",
+     "url": "https://www.ambito.com/el-peronismo-oficializo-su-formula-las-elecciones-chubut-n6359070"
+    },
+    {
+     "label": "Letra P: una por una, las alianzas del 21 de marzo",
+     "url": "https://www.letrap.com.ar/chubut-una-una-las-alianzas-que-competiran-las-elecciones-del-21-marzo-n5429199"
+    },
+    {
+     "label": "LM Neuquén: se anotaron cinco alianzas en Chubut",
+     "url": "https://www.lmneuquen.com/se-anotaron-cinco-alianzas-competir-las-elecciones-chubut-que-paso-la-libertad-avanza-n1265923"
+    },
+    {
+     "label": "Cholila Online (12/2026): Comodoro no adhirió al 21 de marzo",
+     "url": "https://cholilaonline.ar/2026/12/elecciones-chubut-comodoro-no-adhirio-21-marzo-vencio-plazo.html"
+    },
+    {
+     "label": "Cholila Online (12/2026): mapa electoral, cinco comunas con fecha propia",
+     "url": "https://cholilaonline.ar/2026/12/mapa-electoral-chubut-cinco-comunas-21-de-marzo-fecha-propia.html"
+    },
+    {
+     "label": "Diario Jornada: Puerto Madryn votará el 21 de marzo",
+     "url": "https://www.diariojornada.com.ar/427828/politica/puerto_madryn_votara_autoridades_municipales_el_21_de_marzo"
+    },
+    {
+     "label": "Cholila Online (12/2026): Biss confirmó que Rawson vota el 21 de marzo",
+     "url": "https://cholilaonline.ar/2026/12/sacudon-politico-en-rawson-biss-confirmo-cuando-vota-la-capital.html"
+    },
+    {
      "label": "Portal Electoral de Chubut: Decreto 1872/26",
      "url": "https://electoralchubut.gob.ar/wp-content/uploads/2026/11/DTO-1872.pdf"
     },
     {
      "label": "Letra P (7/10/2026): Torres analiza votar en agosto",
      "url": "https://www.letrap.com.ar/politica/ignacio-torres-provincilaiza-su-estrategia-y-analiza-votar-agosto-si-la-casa-rosada-voltea-las-paso-n5427180"
-    },
-    {
-     "label": "Río Negro: parte del radicalismo se aleja de Torres",
-     "url": "https://www.rionegro.com.ar/politica/chubut-parte-del-radicalismo-se-aleja-de-torres-y-tiene-un-candidato-propio-para-el-27-4661268/"
-    },
-    {
-     "label": "LPO: encuesta Torres vs. peronismo",
-     "url": "https://www.lapoliticaonline.com/politica/encuesta-sin-acuerdo-con-lla-nacho-torres-le-saca-siete-puntos-al-peronismo/"
-    },
-    {
-     "label": "El Eco / Noticias Argentinas (1/8/2026): qué provincias desdoblan",
-     "url": "https://www.eleco.com.ar/nacionales/elecciones-2027-que-provincias-desdoblan-sus-comicios-y-cual-es-el-estado-del-calendario"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales del Chubut de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_del_Chubut_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -2985,7 +3369,26 @@
      "indigence": 3.7,
      "unemployment": 9.2
     }
-   ]
+   ],
+   "candidatesNote": "Se inscribieron cinco alianzas: Despierta Chubut, Unidos por Chubut, Frente por la Justicia Social, Frente por Chubut y FIT-Unidad. LLA no integra ninguna: la Casa Rosada evalúa no presentar candidato a gobernador y César Treffinger convocó a un congreso partidario para el 10/1 y buscaría competir igual (Ámbito 23/12/2026, LM Neuquén). Las candidaturas cierran el 15/1/2027.",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "27 diputados provinciales (16 para la lista ganadora y 11 por D'Hondt)",
+    "Consejeros populares del Consejo de la Magistratura",
+    "Autoridades de comunas rurales",
+    "Juez de paz de Aldea Epulef",
+    "Intendentes y concejales de los municipios que adhirieron"
+   ],
+   "municipal": {
+    "text": "El decreto no convoca a intendentes: los municipios podían adherir hasta el 19/12/2026. Adhirieron, entre otros, Rawson, Trelew, Puerto Madryn y Esquel. No adhirieron Comodoro Rivadavia, Dolavon, Gualjaina, Epuyén y Puerto Pirámides (cinco según una nota y seis según otra, del mismo medio). Comodoro no tiene fecha. Provisorio: el portal electoral no publica la lista oficial.",
+    "capital": {
+     "name": "Rawson",
+     "mayor": "Damián Biss",
+     "party": "UCR",
+     "reelection": "Sin definición pública sobre su candidatura. Rawson adhirió y vota el 21/3/2027.",
+     "candidates": []
+    }
+   }
   },
   "X": {
    "capital": "Córdoba",
@@ -3029,28 +3432,28 @@
    "incumbentRunning": "sí",
    "date2027": null,
    "dateStatus": "sin definir",
-   "dateNote": "Sin fecha oficial; se especula con un adelantamiento (el gobernador puede convocar desde fines de marzo; Letra P menciona abril; el peronismo espera mayo-junio). Definición esperada entre diciembre y enero.",
-   "system": "sin primarias",
+   "dateNote": "Sin convocatoria. El gobernador fija la fecha. Hoy debe convocar con 90 días de anticipación (art. 44 de la ley 9571). La reforma electoral de Llaryora, con estado parlamentario desde el 16/12/2026 y sin aprobar, bajaría ese plazo a 60 días y quitaría la regla que obliga a los municipios a votar dentro de los 30 días anteriores o posteriores a la provincial. La prensa menciona fechas entre marzo y junio: Perfil (16/11/2026) ve ganar espacio a junio. Llaryora dijo que no piensa convocar 'tan temprano'. Provisorio (Letra P 16/12/2026, Perfil).",
+   "system": "Sin primarias; legislatura unicameral; reforma electoral en trámite (diciembre de 2026)",
    "candidates": [
     {
      "name": "Martín Llaryora",
      "party": "Hacemos Unidos por Córdoba",
-     "note": "Busca la reelección; lidera encuestas"
+     "note": "Busca la reelección: activó juntas promotoras de campaña (La Política Online; Perfil). Sin lanzamiento formal. Provisorio."
     },
     {
      "name": "Gabriel Bornoroni",
      "party": "La Libertad Avanza",
-     "note": "Rival mejor posicionado en sondeos; candidatura no confirmada"
-    },
-    {
-     "name": "Luis Juez",
-     "party": "Frente Cívico",
-     "note": "Posible candidato"
+     "note": "Precandidato lanzado: Karina Milei lo presentó como candidato a gobernador el 12/12/2026 en el estadio Atenas (Conclusión, El Ancasti, Diario Panorama, Perfil). Provisorio."
     },
     {
      "name": "Rodrigo de Loredo",
      "party": "UCR",
-     "note": "Posible candidato"
+     "note": "Precandidato: Letra P (16/12/2026) lo nombra candidato radical a gobernador y Perfil informa que disputa el liderazgo opositor. Su alianza con LLA no está definida. Provisorio."
+    },
+    {
+     "name": "Luis Juez",
+     "party": "Frente Cívico",
+     "note": "Posible: aliado de Bornoroni; dice que es 'secundario quién encabeza la lista' (Letra P 16/12/2026, Perfil). Provisorio."
     }
    ],
    "gov2023": {
@@ -3064,6 +3467,34 @@
    "summary": "El cordobesismo, que gobierna desde 1999, enfrenta a una LLA que lo superó por 14 puntos en 2025. Todo depende de si la oposición (LLA, Juez, De Loredo) se unifica y de cuánto adelante Llaryora la elección.",
    "sources": [
     {
+     "label": "Letra P (16/12/2026): punto por punto, la reforma electoral de Llaryora",
+     "url": "https://www.letrap.com.ar/politica/punto-punto-que-cambia-la-reforma-electoral-martin-llaryora-que-da-mas-juego-los-intendentes-n5429060"
+    },
+    {
+     "label": "Perfil (16/11/2026): por qué junio gana espacio como posible fecha",
+     "url": "https://perfil.com/cordoba/llaryora-y-el-reloj-electoral-por-que-mas-cerca-de-junio-gana-espacio-como-posible-fecha-aBINR5x2i6Bn"
+    },
+    {
+     "label": "Conclusión (12/2026): Karina Milei confirmó a Bornoroni",
+     "url": "https://www.conclusion.com.ar/politica/karina-milei-confirmo-a-gabriel-bornoroni-como-candidato-a-gobernador-libertario-en-cordoba/12/2026/"
+    },
+    {
+     "label": "El Ancasti (12/12/2026): Bornoroni será candidato a gobernador",
+     "url": "https://www.elancasti.com.ar/politica-y-economia/bornoroni-sera-candidato-gobernador-cordoba-n627907"
+    },
+    {
+     "label": "Perfil: el juego de tronos de De Loredo y Juez tras la bendición a Bornoroni",
+     "url": "https://www.perfil.com/cordoba/cordoba-2027-el-juego-de-tronos-de-de-loredo-y-juez-tras-la-bendicion-de-karina-milei-a-bornoroni-aRa558r6xFdl"
+    },
+    {
+     "label": "La Política Online: Llaryora activa las juntas promotoras",
+     "url": "https://www.lapoliticaonline.com/cordoba/llaryora-activa-las-juntas-promotoras-y-pone-en-marcha-la-campana-por-la-reeleccion-en-cordoba/"
+    },
+    {
+     "label": "Letra P (4/12/2026): encuesta Maya Comunicación",
+     "url": "https://www.letrap.com.ar/politica/encuesta-milei-lidera-cordoba-pero-bornoroni-retiene-solo-uno-cada-cuatro-votos-libertarios-n5428752"
+    },
+    {
      "label": "Letra P: encuesta Córdoba, Llaryora gana y Bornoroni emerge",
      "url": "https://www.letrap.com.ar/politica/encuesta-cordoba-llaryora-gana-todos-los-escenarios-y-bornoroni-emerge-como-el-rival-mas-competitivo-n5424796"
     },
@@ -3074,18 +3505,6 @@
     {
      "label": "Perfil: Bornoroni anunció candidatos de LLA en los 427 municipios",
      "url": "https://www.perfil.com/noticias/cordoba/bornoroni-anuncio-candidatos-de-lla-en-los-427-municipios-de-cordoba-y-redoblo-las-criticas-a-llaryora.phtml"
-    },
-    {
-     "label": "Perfil (2/8/2026): el mapa electoral del 2027",
-     "url": "https://www.perfil.com/noticias/politica/el-mapa-electoral-del-2027-que-obliga-al-gobierno-a-recalcular-su-estrategia.phtml"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Córdoba de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Córdoba_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -3103,7 +3522,24 @@
      "indigence": 3.2,
      "unemployment": 6.4
     }
-   ]
+   ],
+   "candidatesNote": "La oposición discute si va unida y cómo elige candidato. Llaryora puede reelegir (primer mandato).",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "70 bancas de la Legislatura unicameral (provisorio)",
+    "Tribunal de Cuentas provincial (provisorio)",
+    "Intendentes, jefes comunales y concejales de 425 municipios y comunas, en la fecha que fije cada uno"
+   ],
+   "municipal": {
+    "text": "Votan 425 municipios y comunas. Hoy la fecha municipal debe caer dentro de los 30 días anteriores o posteriores a la provincial; la reforma en trámite daría libertad total (al menos 60 días antes del fin del mandato). Varios intendentes oficialistas quieren votar el mismo día que el gobernador, y De Loredo dice que sus intendentes desdoblarían si LLA lo deja fuera de la alianza (Letra P 16/12/2026). Provisorio.",
+    "capital": {
+     "name": "Córdoba",
+     "mayor": "Daniel Passerini",
+     "party": "Hacemos Unidos por Córdoba (PJ)",
+     "reelection": "Puede (primer mandato desde 2023; provisorio). No anunció la fecha municipal.",
+     "candidates": []
+    }
+   }
   },
   "W": {
    "capital": "Corrientes",
@@ -3147,8 +3583,8 @@
    "incumbentRunning": "no",
    "date2027": null,
    "dateStatus": "desdoblada sin fecha",
-   "dateNote": "No hay elección de gobernador (se votó el 31/8/2025). En 2027 hay legislativas provinciales; el gobernador anunció que se desdoblarán, sin fecha.",
-   "system": "sin primarias (candidaturas por acuerdos internos)",
+   "dateNote": "No hay elección de gobernador: Juan Pablo Valdés asumió en diciembre de 2025 por el período 2025-2029. En 2027 corresponde la renovación parcial de la Legislatura. El oficialismo anunció que desdoblará, sin fecha ni decreto. Provisorio (Perfil; El Cronista 7/10/2026). Antecedente del mismo turno: 11/6/2023.",
+   "system": "Sin primarias; candidaturas por acuerdos internos",
    "candidates": [],
    "gov2023": {
     "winner": null,
@@ -3161,16 +3597,28 @@
    "summary": "Corrientes eligió gobernador en 2025: Juan Pablo Valdés ganó en primera vuelta con 51,91%. En 2027 sólo se renueva parte de la Legislatura, una prueba para el oficialismo radical, que en las nacionales de 2025 le ganó a LLA por apenas 1,2 punto.",
    "sources": [
     {
+     "label": "Perfil (AMP): el gobernador de Corrientes confirmó que la provincia desdoblará",
+     "url": "https://www.perfil.com/noticias/amp/nea/el-gobernador-de-corrientes-confirmo-que-la-provincia-desdoblara-las-elecciones-y-apoyo-la-eliminacion-de-las-paso.phtml"
+    },
+    {
+     "label": "El Cronista (7/10/2026): qué provincias esperan para definir",
+     "url": "https://www.cronista.com/economia-politica/elecciones-2027-tras-el-desdoblamiento-en-santa-fe-que-provincias-esperan-para-definir/"
+    },
+    {
+     "label": "C5N (junio 2023): elecciones en Corrientes, diputados, senadores y concejales",
+     "url": "https://www.c5n.com/politica/elecciones-corrientes-diputados-senadores-concejales-resultados-11-junio-2023"
+    },
+    {
+     "label": "La Nación (2023): Corrientes, cuándo son y qué se vota",
+     "url": "https://lanacion.com.ar/politica/elecciones-2023-en-corrientes-cuando-son-y-que-se-vota-nid05062023"
+    },
+    {
      "label": "Wikipedia: Elecciones provinciales de Corrientes de 2025",
      "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Corrientes_de_2025"
     },
     {
      "label": "Perfil: el gobernador de Corrientes confirmó que la provincia desdoblará",
      "url": "https://www.perfil.com/noticias/nea/el-gobernador-de-corrientes-confirmo-que-la-provincia-desdoblara-las-elecciones-y-apoyo-la-eliminacion-de-las-paso.phtml"
-    },
-    {
-     "label": "El Cronista (7/10/2026): Elecciones 2027, qué provincias esperan para definir",
-     "url": "https://www.cronista.com/economia-politica/elecciones-2027-tras-el-desdoblamiento-en-santa-fe-que-provincias-esperan-para-definir/"
     },
     {
      "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
@@ -3184,7 +3632,23 @@
     "wiki": "Juan_Pablo_Valdés",
     "lean": "center"
    },
-   "senate2027": true
+   "senate2027": true,
+   "candidatesNote": "Sin elección de gobernador en 2027.",
+   "offices": [
+    "15 de las 30 bancas de la Cámara de Diputados (provisorio)",
+    "5 bancas del Senado provincial (provisorio)",
+    "Renovación parcial de los concejos deliberantes (provisorio)"
+   ],
+   "municipal": {
+    "text": "No se eligen intendentes: se votaron en 2025. En el turno equivalente de 2023 hubo renovación parcial de concejos en 64 municipios (C5N / La Nación, junio 2023); para 2027 no hay cifra oficial. Provisorio.",
+    "capital": {
+     "name": "Corrientes",
+     "mayor": "",
+     "party": "",
+     "reelection": "No se elige intendente en 2027 (mandato 2025-2029; provisorio).",
+     "candidates": []
+    }
+   }
   },
   "E": {
    "capital": "Paraná",
@@ -3228,18 +3692,23 @@
    "incumbentRunning": "incierto",
    "date2027": null,
    "dateStatus": "sin definir",
-   "dateNote": "La Legislatura reformó el Código Electoral (Senado 10/12, Diputados 17/12/2026; provisorio hasta su publicación): suspende las PASO provinciales de 2027 y permite adelantar las generales al 6 de junio o votar junto con la nacional. Frigerio tiene hasta el 27 de enero de 2027 para decidir.",
-   "system": "sin PASO en 2027 (reforma de diciembre de 2026)",
+   "dateNote": "La Legislatura sancionó la reforma del Código Electoral de Frigerio (media sanción del Senado el 10-11/12 y sanción en Diputados en la semana del 17/12/2026). Suspende las PASO provinciales de 2027, cambia los topes de gasto y permite al Ejecutivo adelantar las generales al 6/6/2027 o votar junto con la nacional. La convocatoria es por decreto 130 días antes: para el 6/6, alrededor del 27/1/2027 (cálculo, no dato oficial). Si es el 6/6, las alianzas cierran el 8/3 y las listas el 18/3 (Letra P 30/11/2026). Sin número de ley ni promulgación verificados. Provisorio (Ámbito, Cholila Online 19/12/2026, BAE Negocios 26/12/2026).",
+   "system": "Sin PASO en 2027 (reforma de diciembre de 2026); Boleta Única de Papel desde 2027 (Código Electoral 2024)",
    "candidates": [
     {
      "name": "Rogelio Frigerio",
-     "party": "PRO / Juntos por Entre Ríos",
-     "note": "Su entorno da por hecha la candidatura, sin anuncio"
+     "party": "Juntos por Entre Ríos (PRO), posible alianza con LLA",
+     "note": "Posible candidato a la reelección: no la confirmó (Cholila Online 19/12/2026; Letra P). Provisorio."
     },
     {
-     "name": "Guillermo Michel",
+     "name": "Juan José Bahillo",
      "party": "PJ",
-     "note": "Dirigente peronista con buena imagen en sondeos; no lanzado"
+     "note": "Precandidato: lo respaldan Bahl, Michel, Bordet, la presidenta del PJ Silvia Moreno e intendentes (Letra P 30/11/2026). Lo mide Pulso Research. Provisorio."
+    },
+    {
+     "name": "Gustavo Bastián",
+     "party": "PJ (sector MDF / Kicillof)",
+     "note": "Precandidato: intendente de San José; pide internas (Letra P 30/11/2026). Provisorio."
     }
    ],
    "gov2023": {
@@ -3252,6 +3721,30 @@
    },
    "summary": "Tras el triunfo de la alianza con LLA en 2025, Frigerio llega como favorito a la reelección. Las incógnitas son si repite el acuerdo con los libertarios, si desdobla y quién encabeza un peronismo sin candidato definido.",
    "sources": [
+    {
+     "label": "Ámbito (12/2026): Entre Ríos se encamina a suspender las PASO y podría desdoblar",
+     "url": "https://www.ambito.com/entre-rios-se-encamina-suspender-las-paso-y-podria-desdoblar-las-elecciones-n6354870"
+    },
+    {
+     "label": "Cholila Online (19/12/2026): Frigerio eliminó las PASO, 6 de junio",
+     "url": "https://cholilaonline.ar/2026/12/frigerio-elimino-paso-entre-rios-6-junio-2027-boleta-unica.html"
+    },
+    {
+     "label": "BAE Negocios (26/12/2026)",
+     "url": "https://www.baenegocios.com/politica/cuatro-provincias-ya-eliminaron-las-paso-para-2027-y-crece-la-disputa-por-el-calendario-electoral/"
+    },
+    {
+     "label": "Letra P (30/11/2026): Bahillo y Bastián ante el dilema de la interna",
+     "url": "https://www.letrap.com.ar/politica/entre-rios-paso-bahillo-y-bastian-se-asoman-al-dilema-una-interna-el-espejo-massa-vs-kicillof-n5428626"
+    },
+    {
+     "label": "Letra P (9/12/2026): encuesta Pulso Research",
+     "url": "https://www.letrap.com.ar/politica/encuesta-rogelio-frigerio-supera-al-pj-rios-mas-25-puntos-aun-aliarse-lla-n5428845"
+    },
+    {
+     "label": "Tiempo Argentino: el PJ irá a internas si se suspenden las PASO",
+     "url": "https://tiempoar.com.ar/ta_article/el-pj-de-entre-rios-definio-que-ira-a-internas-si-se-suspenden-las-paso-provinciales"
+    },
     {
      "label": "Letra P: el debate por la eliminación de las PASO en Entre Ríos",
      "url": "https://www.letrap.com.ar/politica/el-debate-la-eliminacion-las-paso-rios-marca-los-tiempos-del-segundo-semestre-cara-2027-n5425330"
@@ -3267,10 +3760,6 @@
     {
      "label": "Wikipedia: Elecciones provinciales de Entre Ríos de 2023",
      "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Entre_Ríos_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -3288,7 +3777,40 @@
      "indigence": 12.7,
      "unemployment": 6.1
     }
-   ]
+   ],
+   "candidatesNote": "El PJ irá a internas si se suspenden las PASO (Tiempo Argentino). La fecha no está definida: se habló de fines de enero o de febrero. Frigerio puede reelegir (primer mandato).",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "34 diputados provinciales (provisorio)",
+    "17 senadores provinciales, uno por departamento (provisorio)",
+    "Intendentes y concejales de los municipios; autoridades comunales"
+   ],
+   "municipal": {
+    "text": "Intendentes y concejales votan con la provincial (provisorio). Letra P cuenta 84 localidades gobernadas por Juntos, el PJ o vecinalistas, pero no confirma que todas voten en 2027.",
+    "capital": {
+     "name": "Paraná",
+     "mayor": "Rosario Romero",
+     "party": "PJ",
+     "reelection": "Primer mandato (2023); no definió si va por la reelección. Su nombre se menciona para la gobernación (Letra P 19/9/2026). Apoya la precandidatura de Bahillo (Letra P 30/11/2026).",
+     "candidates": []
+    }
+   },
+   "poll": {
+    "pollster": "Pulso Research",
+    "field": "2 al 5/11/2026",
+    "n": 800,
+    "method": "Online, no probabilística, estratificada con cuotas por género, edad y región; margen de referencia ±3,5",
+    "values": {
+     "Rogelio Frigerio": 34.2,
+     "Juan José Bahillo": 9.8,
+     "Daniel Rossi": 7.0,
+     "Joaquín Benegas Lynch (LLA)": 7.0,
+     "Otras": 14.3,
+     "Blanco": 4.9,
+     "Indecisos": 14.4
+    },
+    "url": "https://www.letrap.com.ar/politica/encuesta-rogelio-frigerio-supera-al-pj-rios-mas-25-puntos-aun-aliarse-lla-n5428845"
+   }
   },
   "P": {
    "capital": "Formosa",
@@ -3328,17 +3850,17 @@
    "economy": "Ganadería bovina, agricultura (algodón, banana), sector público.",
    "name": "Formosa",
    "governorElection2027": true,
-   "reelection": "puede según la reforma de 2025 (una reelección consecutiva; cláusula transitoria cuenta el mandato actual como el primero), impugnada por la oposición ante la Corte Suprema",
-   "incumbentRunning": "incierto",
+   "reelection": "no puede: la Corte Suprema declaró inconstitucional la cláusula transitoria (22/12/2026; provisorio)",
+   "incumbentRunning": "no",
    "date2027": null,
    "dateStatus": "sin definir",
-   "dateNote": "Sin anuncio oficial; los medios la ubican entre las provincias que podrían desdoblar. En 2023 y 2025 Formosa votó separada de la nación (25/6/2023 y 29/6/2025).",
-   "system": "ley de lemas",
+   "dateNote": "Sin convocatoria ni anuncio. En 2023 y 2025 la provincia votó separada de la nación (junio). Insfrán: 'las cuestiones electorales las discutiremos el año que viene'.",
+   "system": "Sin cambios anunciados para 2027.",
    "candidates": [
     {
-     "name": "Gildo Insfrán",
+     "name": "Yanina Insfrán",
      "party": "PJ",
-     "note": "La cláusula transitoria de la reforma de 2025 lo habilitaría para 2027-2031, pero en agosto de 2026 la Corte Suprema asumió competencia originaria en una demanda del Frente Amplio Formoseño contra esa cláusula y le dio 60 días a la provincia para responder. Todavía no hay fallo de fondo."
+     "note": "Posible: hija del gobernador y diputada provincial desde 2019; la mencionan Letra P, Perfil y Contexto Tucumán tras el fallo. Provisorio."
     }
    ],
    "gov2023": {
@@ -3349,8 +3871,36 @@
     "winner": "Frente de la Victoria (PJ)",
     "pct": 58.34
    },
-   "summary": "Tras el fallo de la Corte contra la reelección indefinida, la nueva Constitución limita a una reelección, pero una cláusula transitoria permitiría a Insfrán (en el poder desde 1995) ir por otro mandato. La impugnación judicial de esa cláusula es el eje de la elección.",
+   "summary": "La Corte Suprema declaró inconstitucional la cláusula transitoria de la Constitución formoseña de 2025: Gildo Insfrán, en el poder desde 1995, no podrá ser candidato en 2027 (fallo del 22/12/2026; provisorio). Por primera vez en tres décadas, el peronismo formoseño debe definir un sucesor.",
    "sources": [
+    {
+     "label": "Los Andes (22/12/2026): la Corte le prohibió a Insfrán un noveno mandato",
+     "url": "https://www.losandes.com.ar/politica/la-corte-suprema-le-prohibio-gildo-insfran-buscar-un-noveno-mandato-como-gobernador-formosa-n6018814"
+    },
+    {
+     "label": "Ámbito (22/12/2026): la Corte falló contra Insfrán",
+     "url": "https://www.ambito.com/ambito-nacional/la-corte-suprema-fallo-contra-gildo-insfran-y-no-podra-buscar-un-nuevo-mandato-n6358682"
+    },
+    {
+     "label": "Palabras del Derecho (22/12/2026): la Corte declaró inconstitucional la cláusula",
+     "url": "https://www.palabrasdelderecho.com.ar/articulo/7187/La-Corte-Suprema-declaro-inconstitucional-la-clausula-que-permitia-a-Insfran-volver-a-presentarse-como-candidato-a-gobernador"
+    },
+    {
+     "label": "Parlamentario (22/12/2026)",
+     "url": "https://www.parlamentario.com/2026/12/22/la-corte-suprema-le-cerro-el-camino-a-otra-reeleccion-de-insfran-en-formosa-y-el-oficialismo-celebro-el-fallo/"
+    },
+    {
+     "label": "iProfesional: por qué la Corte le impidió otra reelección",
+     "url": "https://www.iprofesional.com/politica/473066-gildo-insfran-por-que-la-corte-suprema-le-impidio-buscar-otra-reeleccion-en-formosa"
+    },
+    {
+     "label": "Letra P (12/2026): dos intendentes, un ministro y la hija de Insfrán se prueban el traje",
+     "url": "https://www.letrap.com.ar/politica/formosa-dos-intendentes-un-ministro-y-la-hija-gildo-insfran-se-prueban-el-traje-gobernador-n5429253"
+    },
+    {
+     "label": "Perfil: tras el fallo, Insfrán podría impulsar a su hija",
+     "url": "https://perfil.com/politica/tras-fallo-corte-suprema-gildo-insfran-podria-impulsar-hija-para-gobernar-formosa-arqHw8H71Isx"
+    },
     {
      "label": "Actualización oct 2026",
      "url": "https://www.palabrasdelderecho.com.ar/articulo/6925/La-Corte-Suprema-asumio-su-competencia-originaria-en-una-nueva-demanda-contra-la-reeleccion-de-Insfran"
@@ -3362,22 +3912,6 @@
     {
      "label": "Buenos Aires Times: reform means Insfrán can run for re-election",
      "url": "https://www.batimes.com.ar/news/argentina/reform-means-formosa-governor-insfran-can-run-for-re-election.phtml"
-    },
-    {
-     "label": "Letra P (10/10/2026): la Corte admitió el planteo pero no se expidió sobre el fondo",
-     "url": "https://www.letrap.com.ar/politica/gustavo-saenz-planifica-las-elecciones-salta-mayo-y-cranea-la-avanzada-final-su-re-reeleccion-n5427260"
-    },
-    {
-     "label": "La Noticia Web (8/10/2026): hasta 20 distritos podrían votar antes de octubre",
-     "url": "https://www.lanoticiaweb.com.ar/elecciones-2027-casi-todo-el-mapa-provincial-se-despega-de-milei-y-hasta-20-distritos-podrian-votar-antes-de-octubre/"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Formosa de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Formosa_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -3387,7 +3921,23 @@
     "wiki": "Gildo_Insfrán",
     "lean": "center-left"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "El 22/12/2026 la Corte Suprema declaró, por unanimidad, inconstitucional la cláusula transitoria cuarta de la Constitución de Formosa (reforma 2025), que contaba el mandato actual como primero. Insfrán no puede ser candidato en 2027 y el vicegobernador Eber Solís tampoco (causa CSJ 2218/2025, 'Confederación Frente Amplio Formoseño c/ Formosa, Provincia de s/ acción declarativa'). Fuentes: Los Andes, Ámbito, iProfesional, Parlamentario, Palabras del Derecho, todas del 22/12/2026. Provisorio hasta la publicación del fallo. El mandato de Insfrán vence el 10/12/2027. Insfrán criticó el fallo ('peligroso precedente para el federalismo').",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "Diputados provinciales (renovación parcial; cifra sin verificar)",
+    "Intendentes y concejales"
+   ],
+   "municipal": {
+    "text": "Sin datos verificados sobre adhesiones municipales.",
+    "capital": {
+     "name": "Formosa",
+     "mayor": "Jorge Jofré",
+     "party": "PJ",
+     "reelection": "Sin definición pública.",
+     "candidates": []
+    }
+   }
   },
   "Y": {
    "capital": "San Salvador de Jujuy",
@@ -3431,13 +3981,23 @@
    "incumbentRunning": "sí",
    "date2027": null,
    "dateStatus": "desdoblada sin fecha",
-   "dateNote": "El gobierno confirmó la intención de votar separado; se analiza mayo o junio. Sin decreto.",
-   "system": "sin primarias",
+   "dateNote": "El gobierno confirmó que votará separado de la nación, sin decreto. Trascendió que Sadir podría adelantar a marzo o abril (La Nación 22/12/2026); antes se hablaba de mayo o junio. Provisorio.",
+   "system": "Sin primarias provinciales; candidaturas por internas partidarias (la UCR convocó internas para el 21/3/2027, con cierre de listas el 28/12/2026)",
    "candidates": [
     {
      "name": "Carlos Sadir",
      "party": "UCR / Frente Jujuy Crece",
-     "note": "Diseña su campaña de reelección; descartó alianza con LLA"
+     "note": "Confirmó que será candidato a la reelección (video del 22/12/2026), en ruptura con Gerardo Morales; pidió la renuncia de todo su gabinete (Todo Jujuy, La Nación, Perfil, Los Andes, 22/12/2026)."
+    },
+    {
+     "name": "Ezequiel Atauche",
+     "party": "La Libertad Avanza",
+     "note": "Posible: senador nacional; lo mencionan La Nación (22/12/2026) y Letra P. Provisorio."
+    },
+    {
+     "name": "Manuel Quintar",
+     "party": "La Libertad Avanza",
+     "note": "Posible: diputado nacional; lo mencionan La Nación (22/12/2026) y Letra P. Provisorio."
     }
    ],
    "gov2023": {
@@ -3448,8 +4008,32 @@
     "winner": "La Libertad Avanza",
     "pct": 37.29
    },
-   "summary": "El radicalismo de Morales y Sadir defiende la provincia tras quedar segundo, muy lejos de LLA, en 2025. Sadir irá por la reelección sin los libertarios, con tensiones internas en la UCR por las candidaturas.",
+   "summary": "El radicalismo defiende la provincia tras quedar segundo, muy lejos de LLA, en 2025. Sadir confirmó el 22 de diciembre que va por la reelección, en ruptura con Gerardo Morales y sin acuerdo con los libertarios.",
    "sources": [
+    {
+     "label": "Todo Jujuy (22/12/2026): Sadir confirmó que será candidato",
+     "url": "https://www.todojujuy.com/jujuy/carlos-sadir-confirmo-que-sera-candidato-gobernador-jujuy-las-elecciones-2027-n300479"
+    },
+    {
+     "label": "La Nación (22/12/2026): Sadir anunció que va por la reelección",
+     "url": "https://lanacion.com.ar/politica/carlos-sadir-anuncio-que-va-por-la-reeleccion-en-jujuy-y-agravo-la-pelea-con-gerardo-morales-nid22122026"
+    },
+    {
+     "label": "Perfil: Sadir pidió la renuncia de todo su gabinete y buscará la reelección",
+     "url": "https://www.perfil.com/nea/jujuy-sadir-pidio-la-renuncia-de-todo-su-gabinete-y-confirmo-que-buscara-la-reeleccion-aQzJ55Z3EfHV"
+    },
+    {
+     "label": "Los Andes (22/12/2026): Sadir rompió con Morales",
+     "url": "https://www.losandes.com.ar/politica/crisis-jujuy-carlos-sadir-rompio-gerardo-morales-pidio-la-renuncia-su-gabinete-y-va-la-reeleccion-n6018808"
+    },
+    {
+     "label": "Letra P: Atauche se anota como candidato a gobernador",
+     "url": "https://www.letrap.com.ar/politica/atauche-se-anota-como-candidato-gobernador-jujuy-y-lla-esperan-que-karina-milei-ordene-la-interna-n5426533"
+    },
+    {
+     "label": "Letra P: Atauche y Quintar por la candidatura libertaria en la capital",
+     "url": "https://www.letrap.com.ar/politica/jujuy-atauche-y-quintar-activan-sus-alfiles-quedarse-la-candidatura-libertaria-la-capital-n5426739"
+    },
     {
      "label": "Letra P: Sadir descarta una alianza con LLA y diseña su reelección",
      "url": "https://www.letrap.com.ar/politica/carlos-sadir-descarta-una-alianza-lla-jujuy-y-empieza-disenar-la-campana-su-reeleccion-n5427339"
@@ -3465,14 +4049,6 @@
     {
      "label": "Ámbito (5/8/2026): Jujuy, Salta y Chaco desdoblan; Catamarca vota con la nacional",
      "url": "https://www.ambito.com/ambito-nacional/desdoblamiento-electoral-jujuy-salta-y-chaco-se-distancian-octubre-mientras-que-catamarca-se-pega-las-presidenciales-n6307512"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Jujuy de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Jujuy_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -3482,7 +4058,23 @@
     "wiki": "Carlos_Sadir",
     "lean": "center"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "Sadir puede reelegir (una reelección inmediata) y va por ella. Descartó una alianza con LLA (Letra P). El peronismo no tiene candidato definido.",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "24 de los 48 diputados provinciales (provisorio: renovación por mitades)",
+    "Intendentes, concejales y comisionados municipales"
+   ],
+   "municipal": {
+    "text": "Los municipios votan con la provincial (provisorio).",
+    "capital": {
+     "name": "San Salvador de Jujuy",
+     "mayor": "Raúl 'Chuli' Jorge",
+     "party": "UCR / Jujuy Crece",
+     "reelection": "No definió (mantiene 'abiertas sus alternativas'). Es aliado de Sadir.",
+     "candidates": []
+    }
+   }
   },
   "L": {
    "capital": "Santa Rosa",
@@ -3526,25 +4118,9 @@
    "incumbentRunning": "no",
    "date2027": null,
    "dateStatus": "sin definir",
-   "dateNote": "Sin confirmación; en 2019 y 2023 votó separada (mayo), pero Letra P señala que no está garantizado que repita mayo. Ziliotto espera la definición del PJ nacional.",
-   "system": "PASO / internas provinciales",
-   "candidates": [
-    {
-     "name": "Daniel Pablo Bensusán",
-     "party": "PJ",
-     "note": "Senador; blanqueó su aspiración a suceder a Ziliotto"
-    },
-    {
-     "name": "Fernanda Alonso",
-     "party": "PJ",
-     "note": "Intendenta de General Pico"
-    },
-    {
-     "name": "Luciano di Nápoli",
-     "party": "PJ",
-     "note": "Intendente de Santa Rosa"
-    }
-   ],
+   "dateNote": "Sin convocatoria. La elección irá separada de la nacional; la convocatoria debe hacerse al menos 150 días antes. La Pampa sigue con boleta partidaria tradicional. Provisorio (Letra P 18/12/2026).",
+   "system": "Internas abiertas provinciales (régimen propio, vigente); boleta partidaria",
+   "candidates": [],
    "gov2023": {
     "winner": "Sergio Ziliotto (Frente Justicialista Pampeano)",
     "pct": 47.66
@@ -3556,16 +4132,20 @@
    "summary": "Sin reelección para Ziliotto, el peronismo pampeano debe resolver una sucesión con tensiones con el sector de Verna. En 2025 retuvo la provincia por apenas un punto sobre LLA.",
    "sources": [
     {
+     "label": "Letra P (18/12/2026): las tres razones de Ziliotto para patear las elecciones al segundo semestre",
+     "url": "https://www.letrap.com.ar/politica/la-pampa-las-tres-razones-ziliotto-patear-las-elecciones-al-segundo-semestre-n5429039"
+    },
+    {
+     "label": "El Cronista (7/10/2026): qué provincias esperan para definir",
+     "url": "https://www.cronista.com/economia-politica/elecciones-2027-tras-el-desdoblamiento-en-santa-fe-que-provincias-esperan-para-definir/"
+    },
+    {
      "label": "Letra P: Bensusán asoma como delfín de Ziliotto",
      "url": "https://www.letrap.com.ar/politica/la-pampa-bensusan-asoma-como-delfin-ziliotto-medio-la-interna-peronista-verna-n5420987"
     },
     {
      "label": "Letra P: 'Mayo en veremos', Ziliotto repiensa el calendario",
      "url": "https://www.letrap.com.ar/politica/mayo-veremos-sergio-ziliotto-hace-calculos-y-repiensa-apuro-el-calendario-electoral-la-pampa-n5425427"
-    },
-    {
-     "label": "El Cronista (7/10/2026): Elecciones 2027, qué provincias esperan para definir",
-     "url": "https://www.cronista.com/economia-politica/elecciones-2027-tras-el-desdoblamiento-en-santa-fe-que-provincias-esperan-para-definir/"
     },
     {
      "label": "Wikipedia: Elecciones provinciales de La Pampa de 2023",
@@ -3583,7 +4163,23 @@
     "wiki": "Sergio_Ziliotto",
     "lean": "center-left"
    },
-   "senate2027": true
+   "senate2027": true,
+   "candidatesNote": "Ziliotto no puede reelegir. Todavía no hay candidaturas confirmadas por fuentes oficiales o por al menos dos medios.",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "30 diputados provinciales (Cámara unicameral, renovación total; provisorio)",
+    "Intendentes, concejales y comisiones de fomento de las 80 localidades (provisorio)"
+   ],
+   "municipal": {
+    "text": "Las localidades votan con la provincial (provisorio).",
+    "capital": {
+     "name": "Santa Rosa",
+     "mayor": "Luciano di Nápoli",
+     "party": "PJ",
+     "reelection": "Sin definición pública.",
+     "candidates": []
+    }
+   }
   },
   "F": {
    "capital": "La Rioja",
@@ -3626,29 +4222,14 @@
    "reelection": "no puede",
    "incumbentRunning": "no",
    "date2027": "2027-10-24",
-   "dateStatus": "junto con la nacional",
-   "dateNote": "El entorno de Quintela da por hecho que no desdoblará y que el gobernador se elegirá con las presidenciales; aún no oficializado.",
-   "system": "sin primarias (internas del PJ el 25/10/2026)",
+   "dateStatus": "tentativa",
+   "dateNote": "Sin decreto. El oficialismo da por hecho que no desdoblará y que el gobernador se elegirá con la nacional del 24/10/2027 (Letra P, varias notas; Ámbito 5/8/2026). Provisorio.",
+   "system": "Sin PASO provinciales. Las internas del PJ del 25/10/2026 fueron para autoridades partidarias, no para candidaturas. Se discute una ley de lemas o internas abiertas para definir la sucesión, sin proyecto con trámite verificado.",
    "candidates": [
     {
      "name": "Martín Menem",
      "party": "La Libertad Avanza",
-     "note": "Presidente de Diputados; aspira a repetir su candidatura de 2023"
-    },
-    {
-     "name": "Armando Molina",
-     "party": "PJ",
-     "note": "Intendente de la Capital"
-    },
-    {
-     "name": "Teresita Madera",
-     "party": "PJ",
-     "note": "Vicegobernadora"
-    },
-    {
-     "name": "Florencia López",
-     "party": "PJ",
-     "note": "Senadora nacional"
+     "note": "Posible: presidente de Diputados; evitó confirmar y dice que LLA tendrá candidato (El Intransigente, julio 2026; El Cronista; Letra P lo ubica al frente de la oposición). Provisorio."
     }
    ],
    "gov2023": {
@@ -3659,23 +4240,31 @@
     "winner": "Federales Defendamos La Rioja (PJ)",
     "pct": 43.62
    },
-   "summary": "El peronismo de Quintela, que se anotó como presidenciable, retuvo la provincia en 2025 por sólo 782 votos sobre LLA. Sin el gobernador en la boleta, Martín Menem aparece como la gran amenaza a la hegemonía del PJ riojano.",
+   "summary": "El peronismo de Quintela, que se anotó como presidenciable, retuvo la provincia en 2025 por sólo 782 votos sobre LLA. Sin el gobernador en la boleta, Martín Menem (LLA) aparece como el principal rival del PJ riojano.",
    "sources": [
     {
      "label": "Letra P: las tres razones de Quintela para no desdoblar",
      "url": "https://www.letrap.com.ar/politica/las-tres-razones-ricardo-quintela-no-desdoblar-y-que-la-rioja-vote-gobernador-octubre-n5424613"
     },
     {
+     "label": "Ámbito (5/8/2026): Catamarca se pega a las presidenciales (La Rioja en el mismo grupo)",
+     "url": "https://www.ambito.com/ambito-nacional/desdoblamiento-electoral-jujuy-salta-y-chaco-se-distancian-octubre-mientras-que-catamarca-se-pega-las-presidenciales-n6307512"
+    },
+    {
      "label": "Letra P: el PJ de La Rioja va a internas",
      "url": "https://www.letrap.com.ar/politica/el-pj-la-rioja-va-internas-y-quintela-maniobra-que-no-se-vuelvan-unas-paso-que-definan-su-sucesion-n5426882"
     },
     {
-     "label": "La Nación: por 782 votos el peronismo ganó en La Rioja",
-     "url": "https://www.lanacion.com.ar/politica/por-solo-782-votos-el-peronismo-gano-en-la-rioja-tras-el-escrutinio-definitivo-nid30102025/"
+     "label": "Letra P (13/10/2026): la sucesión de Quintela y la ley de lemas",
+     "url": "https://www.letrap.com.ar/politica/la-pelea-la-sucesion-ricardo-quintela-le-abre-una-puerta-la-ley-lemas-la-rioja-n5427307"
     },
     {
-     "label": "Ámbito (5/8/2026): Jujuy, Salta y Chaco desdoblan; Catamarca vota con la nacional",
-     "url": "https://www.ambito.com/ambito-nacional/desdoblamiento-electoral-jujuy-salta-y-chaco-se-distancian-octubre-mientras-que-catamarca-se-pega-las-presidenciales-n6307512"
+     "label": "El Intransigente (07/2026): la respuesta de Martín Menem",
+     "url": "https://elintransigente.com/2026/07/gobernador-de-la-rioja-la-tajante-respuesta-de-martin-menem/"
+    },
+    {
+     "label": "La Nación: por 782 votos el peronismo ganó en La Rioja",
+     "url": "https://www.lanacion.com.ar/politica/por-solo-782-votos-el-peronismo-gano-en-la-rioja-tras-el-escrutinio-definitivo-nid30102025/"
     },
     {
      "label": "Wikipedia: Elecciones provinciales de La Rioja (Argentina) de 2023",
@@ -3693,7 +4282,23 @@
     "wiki": "Ricardo_Quintela",
     "lean": "center-left"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "Quintela no puede reelegir. El PJ todavía no definió candidato ni mecanismo para elegirlo.",
+   "offices": [
+    "Gobernador/a y vicegobernador/a",
+    "Diputados provinciales (renovación parcial; cifra sin verificar)",
+    "Intendentes y concejales de los 18 departamentos (provisorio)"
+   ],
+   "municipal": {
+    "text": "Los municipios votarían con la provincial (provisorio).",
+    "capital": {
+     "name": "La Rioja",
+     "mayor": "Armando Molina",
+     "party": "PJ",
+     "reelection": "Sin definición pública.",
+     "candidates": []
+    }
+   }
   },
   "M": {
    "capital": "Mendoza",
@@ -3737,28 +4342,33 @@
    "incumbentRunning": "no",
    "date2027": null,
    "dateStatus": "desdoblada sin fecha",
-   "dateNote": "La legislación provincial prevé elección separada (el gobernador podría modificarlo por decreto). Se menciona PASO en junio o julio y generales en septiembre; sin día fijado.",
-   "system": "PASO (el gobierno confirmó que se mantienen)",
+   "dateNote": "Provisorio. La Legislatura sancionó el 23/12/2026 (Diputados, 42 a 2; el Senado ya había dado media sanción) la suspensión de las PASO provinciales solo para 2027. La ley prevé que, si Cornejo desdobla, las provinciales sean el domingo 5 de septiembre de 2027 y las municipales desdobladas el 1 de agosto de 2027; también puede unificar con la nacional del 24/10. Cornejo no decidió; los intendentes tienen hasta el 3/5/2027 para anunciar si desdoblan. Sin decreto de convocatoria.",
+   "system": "Sin PASO en 2027 (suspendidas por ley de diciembre de 2026); Boleta Única Papel provincial con cambios de diseño (casillero 'lista completa' destacado); cada fuerza define candidaturas por mecanismos internos.",
    "candidates": [
     {
      "name": "Luis Petri",
      "party": "La Libertad Avanza",
-     "note": "Diputado nacional, ex ministro de Defensa; posible rival del delfín de Cornejo en PASO"
-    },
-    {
-     "name": "Natalio Mema",
-     "party": "Cambia Mendoza (PD/UCR)",
-     "note": "Ministro de Gobierno, el preferido de Cornejo según Diario Uno"
+     "note": "Posible: busca la candidatura; Cornejo exige que el candidato de la alianza sea radical (Letra P 23/12/2026, LPO). Provisorio"
     },
     {
      "name": "Tadeo García Zalazar",
-     "party": "UCR",
-     "note": "Ministro de Educación"
+     "party": "UCR / Cambia Mendoza",
+     "note": "Posible: ministro de Educación con aspiraciones (Letra P 23/12/2026, Sitio Andino). Provisorio"
+    },
+    {
+     "name": "Natalio Mema",
+     "party": "Cambia Mendoza (PD)",
+     "note": "Posible: ministro de Gobierno con aspiraciones (Letra P 23/12/2026, Sitio Andino). Provisorio"
     },
     {
      "name": "Ulpiano Suárez",
-     "party": "UCR",
-     "note": "Intendente de la Capital"
+     "party": "UCR / Cambia Mendoza",
+     "note": "Precandidato lanzado: dijo que competirá por la gobernación (MDZ, Letra P 23/12/2026). Provisorio"
+    },
+    {
+     "name": "Matías Stevanato",
+     "party": "PJ",
+     "note": "Posible: intendente de Maipú, se mostró dispuesto a encabezar (Letra P 23/12/2026). Provisorio"
     }
    ],
    "gov2023": {
@@ -3769,8 +4379,32 @@
     "winner": "La Libertad Avanza (alianza con Cambia Mendoza)",
     "pct": 53.72
    },
-   "summary": "Cornejo no puede reelegir y quiere un sucesor propio dentro de la alianza con LLA, que sacó 53,7% en 2025. La puja con Luis Petri por la candidatura libertaria podría dirimirse en las PASO provinciales.",
+   "summary": "Cornejo no puede reelegir y quiere un sucesor propio dentro de la alianza con LLA, que sacó 53,7% en 2025. Sin PASO provinciales en 2027 (suspendidas en diciembre), la candidatura de la alianza, que también busca Luis Petri, se define por negociación.",
    "sources": [
+    {
+     "label": "Sitio Andino (23/12/2026): Mendoza también suspendió sus PASO 2027",
+     "url": "https://www.sitioandino.com.ar/politica/mendoza-tambien-suspendio-sus-paso-2027-como-queda-el-calendario-electoral-y-cuantas-veces-se-votara-n5736145"
+    },
+    {
+     "label": "Letra P (23/12/2026): Mendoza, sin PASO",
+     "url": "https://www.letrap.com.ar/politica/mendoza-paso-la-nueva-ingenieria-electoral-cornejo-que-reconfigura-la-pelea-la-gobernacion-n5429249"
+    },
+    {
+     "label": "Ámbito: Mendoza, tercera provincia en suspender las PASO",
+     "url": "https://www.ambito.com/ambito-nacional/mendoza-se-convierte-la-tercera-provincia-suspender-las-paso-y-podria-votar-septiembre-n6358765"
+    },
+    {
+     "label": "Infobae (25/12/2026): Mendoza y Santa Cruz no tendrán PASO",
+     "url": "https://www.infobae.com/politica/2026/12/26/otras-dos-provincias-anunciaron-que-no-tendran-paso-locales-en-2027/"
+    },
+    {
+     "label": "MDZ: Ulpiano Suárez confirmó su candidatura",
+     "url": "https://www.mdzol.com/politica/ulpiano-suarez-confirmo-su-candidatura-y-marco-sus-limites-milei-n1609322"
+    },
+    {
+     "label": "Los Andes (19/7/2026): intendentes sin reelección",
+     "url": "https://www.losandes.com.ar/politica/intendentes-reeleccion-quienes-son-los-candidatos-que-aspiran-heredar-municipios-2027-n5998902"
+    },
     {
      "label": "La Nación: sin reelección, Cornejo quiere continuidad pero habrá PASO con Petri",
      "url": "https://www.lanacion.com.ar/politica/sin-reeleccion-cornejo-quiere-continuidad-pero-habra-paso-entre-un-candidato-propio-y-petri-nid01052026/"
@@ -3786,18 +4420,6 @@
     {
      "label": "El Cronista (7/10/2026): Elecciones 2027, qué provincias esperan para definir",
      "url": "https://www.cronista.com/economia-politica/elecciones-2027-tras-el-desdoblamiento-en-santa-fe-que-provincias-esperan-para-definir/"
-    },
-    {
-     "label": "La Noticia Web (8/10/2026): hasta 20 distritos podrían votar antes de octubre",
-     "url": "https://www.lanoticiaweb.com.ar/elecciones-2027-casi-todo-el-mapa-provincial-se-despega-de-milei-y-hasta-20-distritos-podrian-votar-antes-de-octubre/"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Mendoza de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Mendoza_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -3807,7 +4429,24 @@
     "wiki": "Alfredo_Cornejo",
     "lean": "center-right"
    },
-   "senate2027": true
+   "senate2027": true,
+   "candidatesNote": "Cornejo no puede reelegir. Sin PASO, la candidatura oficialista se define por negociación de la UCR y con LLA. Además de los listados, Letra P menciona a Raúl Rufeil (UCR, San Martín) y a Florencia Destéfanis (PJ, Santa Rosa).",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "24 diputados provinciales (mitad de la Cámara)",
+    "19 senadores provinciales (mitad del Senado)",
+    "Intendentes de los 18 departamentos y la mitad de cada Concejo Deliberante (municipales: 1/8/2027 si desdoblan, o junto con la provincial)"
+   ],
+   "municipal": {
+    "text": "Provisorio. Los 18 departamentos eligen intendente y renuevan la mitad de sus concejos. Cada intendente puede desdoblar al 1/8/2027 (plazo para anunciarlo: 3/5/2027) o votar con la provincial. Se especula que los intendentes peronistas desdoblarían.",
+    "capital": {
+     "name": "Mendoza (Ciudad)",
+     "mayor": "Ulpiano Suárez",
+     "party": "UCR / Cambia Mendoza",
+     "reelection": "no puede: cumple su segundo mandato consecutivo",
+     "candidates": []
+    }
+   }
   },
   "N": {
    "capital": "Posadas",
@@ -3851,23 +4490,23 @@
    "incumbentRunning": "sí",
    "date2027": "2027-04-04",
    "dateStatus": "tentativa",
-   "dateNote": "Passalacqua firmó el 18/12/2026 el decreto que convoca a elecciones provinciales para el domingo 4 de abril de 2027: gobernador y vice y la mitad de la Cámara de Representantes (20 de 40 bancas). Provisorio: el decreto todavía no está publicado en el Boletín Oficial.",
-   "system": "sin PASO; sistema de lemas y sublemas (usado en 2023)",
+   "dateNote": "Passalacqua firmó el 18/12/2026 el decreto que convoca a elecciones provinciales para el domingo 4 de abril de 2027, separadas de la nacional (Primera Edición, Misiones Cuatro, Letra P). El Tribunal Electoral habló de 927 cargos. Provisorio: el decreto todavía no tiene número publicado ni salió en el Boletín Oficial de Misiones.",
+   "system": "Sin PASO (Misiones nunca las tuvo). Sistema de lemas y sublemas (usado en 2023; no hay noticia de cambio). Cronograma de alianzas y listas pendiente.",
    "candidates": [
     {
      "name": "Hugo Passalacqua",
      "party": "Movimiento por lo que Viene",
-     "note": "Busca la reelección tras romper con Rovira; suma 67 de 78 intendentes"
+     "note": "Candidato anunciado: confirmó el 27/11/2026 que va por la reelección (Letra P, Primera Edición). Provisorio"
+    },
+    {
+     "name": "Adrián Núñez",
+     "party": "La Libertad Avanza",
+     "note": "Precandidato lanzado: presidente de LLA Misiones, anunció su candidatura el 13/11/2026 (Infobae, MisionesOnline, Letra P). Diego Hartfield también aspira; la conducción nacional decide. Provisorio"
     },
     {
      "name": "Leonardo 'Lalo' Stelatto",
-     "party": "Frente Renovador (sector Rovira)",
-     "note": "Intendente de Posadas; LPO lo señala como candidato de Rovira"
-    },
-    {
-     "name": "Ramón Amarilla",
-     "party": "espacio propio",
-     "note": "Ex policía, mencionado como competitivo por LPO"
+     "party": "Unión Independiente (UNI)",
+     "note": "Posible: lo mencionan Letra P y LPO como carta del rovirismo; él no lo confirmó. Provisorio"
     }
    ],
    "gov2023": {
@@ -3881,6 +4520,34 @@
    "summary": "La ruptura entre Passalacqua y Carlos Rovira parte por primera vez a la Renovación, hegemónica desde 2003. LLA, que ganó en 2025, ve una oportunidad inédita frente a un oficialismo dividido.",
    "sources": [
     {
+     "label": "Primera Edición (18/12/2026): Passalacqua convocó a elecciones para el 4 de abril",
+     "url": "https://www.primeraedicion.com.ar/nota/101170474/elecciones-misiones-2027-passalacqua-convocatoria-4-abril/"
+    },
+    {
+     "label": "Misiones Cuatro: Passalacqua firmó el decreto",
+     "url": "https://misionescuatro.com/provinciales/misiones-ira-a-las-urnas-el-4-de-abril-de-2027-passalacqua-firmo-el-decreto-de-convocatoria/"
+    },
+    {
+     "label": "Letra P: Misiones elegirá gobernador el 4 de abril",
+     "url": "https://www.letrap.com.ar/politica/hugo-passalacqua-anuncio-que-misiones-elegira-gobernador-el-4-abril-n5429131"
+    },
+    {
+     "label": "Letra P: Passalacqua confirmó que será candidato",
+     "url": "https://www.letrap.com.ar/politica/hugo-passlacqua-confirmo-que-sera-candidato-gobernador-del-movimiento-lo-que-viene-misiones-n5428565"
+    },
+    {
+     "label": "Infobae (14/11/2026): LLA ya tiene candidato en Misiones",
+     "url": "https://www.infobae.com/politica/2026/11/14/la-libertad-avanza-ya-tiene-candidato-definido-en-misiones-para-frenar-la-reeleccion-de-hugo-passalacqua/"
+    },
+    {
+     "label": "MisionesOnline (13/11/2026): Núñez anunció su candidatura",
+     "url": "https://misionesonline.net/2026/11/13/adrian-nunez-anuncio-su-candidatura-a-gobernador-de-misiones-quiero-ser-gobernador-para-cambiar-la-historia-de-la-provincia/"
+    },
+    {
+     "label": "LPO: Rovira lanza al intendente de Posadas",
+     "url": "https://www.lapoliticaonline.com/politica/rovira-lanza-al-intendente-de-posadas-para-complicarle-la-reeleccion-a-passalacqua/"
+    },
+    {
      "label": "Letra P: Passalacqua renunció a Encuentro Misionero",
      "url": "https://www.letrap.com.ar/politica/hugo-passalacqua-renuncio-encuentro-misionero-y-formalizo-su-ruptura-carlos-rovira-n5425516"
     },
@@ -3889,24 +4556,8 @@
      "url": "https://www.letrap.com.ar/politica/el-quiebre-politico-misiones-pone-jaque-la-eliminacion-las-paso-n5425780"
     },
     {
-     "label": "LPO: Rovira lanza al intendente de Posadas",
-     "url": "https://www.lapoliticaonline.com/politica/rovira-lanza-al-intendente-de-posadas-para-complicarle-la-reeleccion-a-passalacqua/"
-    },
-    {
      "label": "Letra P: Rovira no será candidato en 2027",
      "url": "https://www.letrap.com.ar/politica/carlos-rovira-no-sera-candidato-2027-y-redefine-el-tablero-oficialista-misiones-n5424006"
-    },
-    {
-     "label": "El Cronista (7/10/2026): Elecciones 2027, qué provincias esperan para definir",
-     "url": "https://www.cronista.com/economia-politica/elecciones-2027-tras-el-desdoblamiento-en-santa-fe-que-provincias-esperan-para-definir/"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Misiones de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Misiones_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -3916,7 +4567,24 @@
     "wiki": "Hugo_Passalacqua",
     "lean": "center"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "Passalacqua puede reelegir (primer mandato consecutivo). Carlos Rovira dijo que no será candidato. En el oficialismo, Sartori habló del apoyo de 77 intendentes.",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "20 de los 40 diputados de la Cámara de Representantes",
+    "Intendentes y concejales de los municipios que adhieran a la convocatoria provincial",
+    "Total informado por el Tribunal Electoral: 927 cargos entre titulares y suplentes"
+   ],
+   "municipal": {
+    "text": "Provisorio. Los municipios pueden adherir a la fecha provincial para elegir intendentes y concejales. No se publicó aún cuántos adhirieron.",
+    "capital": {
+     "name": "Posadas",
+     "mayor": "Leonardo 'Lalo' Stelatto",
+     "party": "Unión Independiente (UNI), ex Frente Renovador",
+     "reelection": "no buscará la reelección (Letra P; LPO lo lee como salida hacia la gobernación). Provisorio",
+     "candidates": []
+    }
+   }
   },
   "Q": {
    "capital": "Neuquén",
@@ -3960,38 +4628,38 @@
    "incumbentRunning": "sí",
    "date2027": "2027-02-14",
    "dateStatus": "confirmada",
-   "dateNote": "Figueroa firmó el 9/11/2026 el Decreto 1860/2026, en acuerdo de ministros, y convocó a elecciones provinciales desdobladas de la nacional para el domingo 14 de febrero de 2027: Neuquén será la primera provincia en votar. Gaido adhirió con un decreto propio para que la capital vote el mismo día.",
-   "system": "Sin PASO ni internas; gobernador por mayoría simple, sin balotaje; Boleta Única Electrónica. Listas hasta el 11/12/2026, campaña desde el 16/12/2026.",
+   "dateNote": "Decreto 1860/2026 (9/11/2026), elección desdoblada. Cierre de listas: 12/12/2026, con 36 agrupaciones (18 en categorías provinciales y 26 en la capital). Al 24/12 la Justicia Electoral (juez Jorge Sepúlveda) no oficializó cinco listas: diputados de Más por Neuquén (por Ficha Limpia, por Juan Carlos Levi; apeló y la Junta Electoral debía resolver hasta el 26/12), diputados de Desarrollo Ciudadano (colectora de Sobisch), la candidatura a intendente de Villa El Chocón del Partido Vecinalista Renovador (Ficha Limpia), consejeros escolares de Primero Neuquén y la candidatura a intendente de Senillosa de Unión/Instrumento para la Unidad Popular. El Partido Socialista quedó fuera por presentar fuera de plazo y apeló. Las fórmulas a gobernador no aparecen entre las observadas: Diario Neuquino aclara que la resolución sobre Más por Neuquén 'no alcanza a la fórmula Sobisch-Vilouta'. No se encontró un listado oficial publicado de fórmulas oficializadas. Los partidos sin reconocimiento pueden tener oficialización ad referendum, válida si lo obtienen antes del 15/1/2027.",
+   "system": "Sin PASO ni internas; gobernador por mayoría simple, sin balotaje; Boleta Única Electrónica; colectoras permitidas (Comunidad suma 10 sellos de apoyo y Más por Neuquén 3); Ficha Limpia (Ley 3498).",
    "candidates": [
     {
      "name": "Rolando Figueroa – Julieta Corroza",
-     "party": "Comunidad (10 partidos y 11 colectoras)",
-     "note": "Va por la reelección"
+     "party": "Comunidad (más 10 sellos de apoyo)",
+     "note": "Fórmula inscripta, va por la reelección; no aparece entre las observadas. Provisorio hasta ver la oficialización publicada"
     },
     {
-     "name": "Jorge Sobisch – Adolfo Vilouta",
-     "party": "Más por Neuquén",
-     "note": ""
+     "name": "Jorge Sobisch – Adolfo Fabián Vilouta",
+     "party": "Más por Neuquén (más 3 sellos de apoyo)",
+     "note": "Fórmula inscripta; la observación por Ficha Limpia afecta su lista de diputados, no la fórmula. Provisorio"
     },
     {
      "name": "Pablo Todero – Silvia Sapag",
-     "party": "Neuquén Solidario",
-     "note": ""
+     "party": "Neuquén Solidario / Nosotros Queremos Neuquén",
+     "note": "Fórmula inscripta. Provisorio"
     },
     {
      "name": "Francisco Sánchez – Leandro Sfeir",
      "party": "Cumplir",
-     "note": ""
+     "note": "Fórmula inscripta. Provisorio"
     },
     {
      "name": "Paula Sánchez – Leticia Mazzuca",
      "party": "Libres del Sur",
-     "note": ""
+     "note": "Fórmula inscripta. Provisorio"
     },
     {
      "name": "Andrés Blanco – Mary Machado",
-     "party": "FIT-U",
-     "note": ""
+     "party": "Frente de Izquierda-Unidad",
+     "note": "Fórmula inscripta. Provisorio"
     }
    ],
    "gov2023": {
@@ -4002,8 +4670,40 @@
     "winner": "La Libertad Avanza",
     "pct": 33.38
    },
-   "summary": "Neuquén adelantó y desdobló su elección al 14 de febrero de 2027 y será la primera provincia en votar. Figueroa, que en 2023 cortó 60 años de gobiernos del MPN, llega como favorito con La Neuquinidad (CB Global Data lo ubicó en octubre como el gobernador con mejor imagen del país, 55,8%). LLA promete candidato propio pero su principal figura estaría inhabilitada, el PJ está dividido y el MPN podría no competir.",
+   "summary": "Neuquén adelantó y desdobló su elección al 14 de febrero de 2027 y será la primera provincia en votar. Figueroa, que en 2023 cortó 60 años de gobiernos del MPN, va por la reelección con Comunidad. Se inscribieron seis fórmulas a gobernador; por primera vez desde 1962 el MPN no presenta candidato, y tampoco lo hacen el PJ ni La Libertad Avanza, que solo compite por bancas e intendencias.",
    "sources": [
+    {
+     "label": "Diario Neuquino (12/12/2026): cerró la inscripción, seis fórmulas y ocho candidatos en la capital",
+     "url": "https://diarioneuquino.com.ar/neuquen-cerro-la-inscripcion-de-candidatos-seis-formulas-para-la-gobernacion-y-ocho-postulantes-para-la-capital/"
+    },
+    {
+     "label": "Río Negro (13/12/2026): las seis fórmulas a gobernador",
+     "url": "https://www.rionegro.com.ar/politica/elecciones-2027-en-neuquen-quienes-componen-las-seis-formulas-a-gobernador-confirmadas-para-el-14-de-febrero-4835255/"
+    },
+    {
+     "label": "LMNeuquén: seis fórmulas, sin MPN, PJ ni LLA",
+     "url": "https://www.lmneuquen.com/neuquen/elecciones-2027-seis-formulas-pelearan-la-gobernacion-neuquen-las-ausencias-del-mpn-el-pj-y-la-libertad-avanza-n1264697"
+    },
+    {
+     "label": "Río Negro (24/12/2026): apelación y listas no oficializadas",
+     "url": "https://www.rionegro.com.ar/politica/elecciones-en-neuquen-una-apelacion-y-gestiones-contrarreloj-por-las-listas-que-no-se-oficializaron-4848158/"
+    },
+    {
+     "label": "Diario Neuquino (24/12/2026): dos partidos apelaron ante la Junta Electoral",
+     "url": "https://diarioneuquino.com.ar/elecciones-2027-en-neuquen-dos-partidos-apelaron-ante-la-junta-electoral-y-otras-fuerzas-deberan-regularizar-sus-candidaturas/"
+    },
+    {
+     "label": "Baires Post (24/12/2026): cinco listas no oficializadas",
+     "url": "https://bairespost.com/elecciones-2027-en-neuquen-la-justicia-electoral-no-oficializo-cinco-listas-y-un-partido-quedo-fuera-de-la-contienda/"
+    },
+    {
+     "label": "LMNeuquén: Ficha Limpia impidió oficializar la lista de Quintriqueo",
+     "url": "https://www.lmneuquen.com/neuquen/por-una-probation-levi-la-ley-ficha-limpia-impidio-oficializar-la-lista-carlos-quintriqueo-diputados-n1265878"
+    },
+    {
+     "label": "NoticiasNQN (30/11/2026): encuesta Pulso Patagónico",
+     "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/30/362898-figueroa-lidera-la-intencion-de-voto-en-neuquen-y-aventaja-por-22-puntos-al-segundo"
+    },
     {
      "label": "Letra P (9/11/2026): Figueroa puso el gancho y Neuquén elige gobernador el 14 de febrero",
      "url": "https://www.letrap.com.ar/enamorado-la-democracia-rolando-figueroa-puso-el-gancho-y-neuquen-elige-gobernador-el-14-febrero-n5428039/amp"
@@ -4011,38 +4711,6 @@
     {
      "label": "Río Negro (9/11/2026): Neuquén adelanta sus elecciones al 14 de febrero de 2027: qué se vota",
      "url": "https://www.rionegro.com.ar/politica/neuquen-adelantas-sus-elecciones-al-14-de-febrero-de-2027-que-se-vota-y-cual-es-el-panorama-4791356/"
-    },
-    {
-     "label": "Rosario3 (9/11/2026): Neuquén será la primera provincia en ir a las urnas en 2027",
-     "url": "https://www.rosario3.com/politica/neuquen-sera-la-primera-provincia-en-ir-a-las-urnas-en-2027-elegira-gobernador-en-febrero-20261109-0036.html"
-    },
-    {
-     "label": "La Política Online (9/11/2026): El gobernador de Neuquén no esperó a los libertarios y anticipó la elección a febrero",
-     "url": "https://www.lapoliticaonline.com/politica/el-gobernador-de-neuquen-no-espero-a-a-los-libertarios-y-anticipo-la-eleccion-a-febrero/"
-    },
-    {
-     "label": "Ámbito (9/11/2026): Neuquén confirmó desdoblamiento y elegirá gobernador en febrero",
-     "url": "https://www.ambito.com/neuquen-confirmo-desdoblamiento-y-se-anticipa-el-2027-elegira-gobernador-febrero-n6343162"
-    },
-    {
-     "label": "LMNeuquén (22/10/2026): Figueroa, el gobernador con mejor imagen del país (CB Global Data)",
-     "url": "https://www.lmneuquen.com/neuquen/rolando-figueroa-es-el-gobernador-mejor-imagen-todo-el-pais-n1258187"
-    },
-    {
-     "label": "Río Negro: Gaido apoyará la reelección de Figueroa",
-     "url": "https://www.rionegro.com.ar/politica/mariano-gaido-no-quiere-ser-candidato-apoyara-la-reeleccion-de-rolando-figueroa-en-2027-3188272/"
-    },
-    {
-     "label": "El Cronista (7/10/2026): Elecciones 2027, qué provincias esperan para definir",
-     "url": "https://www.cronista.com/economia-politica/elecciones-2027-tras-el-desdoblamiento-en-santa-fe-que-provincias-esperan-para-definir/"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales del Neuquén de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_del_Neuquén_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -4058,13 +4726,75 @@
     "date": "2026-11-09"
    },
    "offices": [
-    "Gobernador y vicegobernador (la vicegobernación está vacante desde la destitución de Gloria Ruiz)",
-    "35 diputados provinciales (Legislatura unicameral)",
-    "Intendente y 20 concejales de Neuquén capital, más una consulta por una enmienda a la Carta Orgánica",
-    "Intendentes y concejales de 13 municipios de 2.ª categoría, comisiones municipales de 10 de 3.ª y presidentes de 22 comisiones de fomento",
-    "Consejeros escolares en 14 distritos"
+    "Gobernador y vicegobernador",
+    "35 diputados provinciales (renovación total de la Legislatura)",
+    "Intendente y 20 concejales de Neuquén capital",
+    "Intendentes, concejales y comisiones de otros municipios (Cutral Co, Zapala y San Martín de los Andes tramitan sus listas ante juntas electorales propias)",
+    "Consejeros escolares"
    ],
-   "candidatesNote": "Seis fórmulas presentadas al cierre del 11-12/12/2026 (prensa; provisorio hasta la oficialización de la Justicia Electoral). LLA, el PJ y el MPN no llevan candidato propio a gobernador."
+   "candidatesNote": "Seis fórmulas. Ni el MPN (por primera vez desde 1962), ni el PJ, ni La Libertad Avanza presentaron fórmula: LLA va con boleta corta (Schlereth a la capital, Alejandra Durdos primera a diputados). Luciana Ortiz Luna encabeza la lista oficialista de diputados.",
+   "municipal": {
+    "text": "Neuquén capital vota el mismo día por adhesión del intendente Gaido. Ocho candidaturas a intendente inscriptas en la capital. Cutral Co, Zapala y San Martín de los Andes manejan sus listas con juntas electorales municipales.",
+    "capital": {
+     "name": "Neuquén",
+     "mayor": "Mariano Gaido",
+     "party": "aliado de Comunidad (Figueroa); encabeza la lista de concejales de Primero Neuquén",
+     "reelection": "no es candidato a intendente (cumple su segundo mandato)",
+     "candidates": [
+      {
+       "name": "María 'La Tana' Pasqualini",
+       "party": "Primero Neuquén (13 sellos de apoyo, incluida Comunidad)",
+       "note": "Inscripta (Diario Neuquino, NoticiasNQN). Provisorio hasta ver la oficialización"
+      },
+      {
+       "name": "Juan Esteban Peláez",
+       "party": "UCR / Más por Neuquén",
+       "note": "Inscripto (Diario Neuquino, NoticiasNQN). Provisorio"
+      },
+      {
+       "name": "David Schlereth",
+       "party": "La Libertad Avanza",
+       "note": "Inscripto (Río Negro, Diario Neuquino). Provisorio"
+      },
+      {
+       "name": "Leandro López",
+       "party": "Arriba Neuquén (con el PRO)",
+       "note": "Inscripto (Diario Neuquino, NoticiasNQN). Provisorio"
+      },
+      {
+       "name": "Nicolás Vaamonde",
+       "party": "Cumplir",
+       "note": "Inscripto (Diario Neuquino, NoticiasNQN). Provisorio"
+      },
+      {
+       "name": "Julián 'Mechón' Ocampo",
+       "party": "Frente de Izquierda",
+       "note": "Inscripto (Diario Neuquino). Provisorio"
+      },
+      {
+       "name": "Maximiliano Irrazábal",
+       "party": "MAS",
+       "note": "Inscripto (Diario Neuquino). Provisorio"
+      },
+      {
+       "name": "Sergio Lardies",
+       "party": "Partido Solidario",
+       "note": "Inscripto (Diario Neuquino). Provisorio"
+      }
+     ]
+    }
+   },
+   "poll": {
+    "pollster": "Pulso Patagónico",
+    "field": "18 al 24/11/2026",
+    "n": 684,
+    "method": "CATI (telefónica asistida por computadora), muestra probabilística polietápica estratificada por localidad y sexo, ponderada por edad, género y localidad; margen ±3,7% con 95% de confianza; no respuesta 62%",
+    "values": {
+     "Rolando Figueroa": 39,
+     "Indecisos / ninguno": 29
+    },
+    "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/30/362898-figueroa-lidera-la-intencion-de-voto-en-neuquen-y-aventaja-por-22-puntos-al-segundo"
+   }
   },
   "R": {
    "capital": "Viedma",
@@ -4108,23 +4838,23 @@
    "incumbentRunning": "sí",
    "date2027": null,
    "dateStatus": "desdoblada sin fecha",
-   "dateNote": "Confirmó que desdoblará, sin día definido.",
-   "system": "sin primarias",
+   "dateNote": "Weretilneck confirmó (7/12/2026) que las provinciales se separan de la nacional y apunta a mayo o junio de 2027; descartó marzo y abril. Sin decreto. El sitio del Gobierno de Río Negro publicó que la provincia desdoblará. Catriel propuso municipales el 21/3/2027 (con posible segunda vuelta el 18/4).",
+   "system": "Sin primarias (derogadas en 2018).",
    "candidates": [
     {
      "name": "Alberto Weretilneck",
-     "party": "JSRN",
-     "note": "A priori buscará la reelección con un nuevo frente provincial"
+     "party": "Juntos Somos Río Negro",
+     "note": "Posible: puede reelegir; dijo que la candidatura se define más adelante y que no se 'autoproclama' (El Cordillerano, LM Cipolletti). Provisorio"
     },
     {
      "name": "María Emilia Soria",
      "party": "PJ",
-     "note": "Intendenta de General Roca, candidata declarada"
+     "note": "Precandidata lanzada: intendenta de General Roca (Letra P, Agencia Nova). Provisorio"
     },
     {
      "name": "Aníbal Tortoriello",
-     "party": "La Libertad Avanza",
-     "note": "Diputado nacional, candidato declarado; LLA descarta acuerdo con el gobernador"
+     "party": "La Libertad Avanza / PRO",
+     "note": "Precandidato lanzado: diputado nacional (LPO, La Política Río Negro). Provisorio"
     }
    ],
    "gov2023": {
@@ -4138,12 +4868,36 @@
    "summary": "Weretilneck busca otro mandato con un frente provincial, tras quedar tercero en 2025 detrás de LLA y del peronismo. La elección se perfila de tres tercios: JSRN, Soria por el PJ y Tortoriello por LLA.",
    "sources": [
     {
-     "label": "Letra P: Weretilneck crea un nuevo frente provincial",
-     "url": "https://www.letrap.com.ar/politica/rio-negro-el-peronismo-afuera-weretilneck-cranea-un-nuevo-frente-provincial-2027-n5424113"
+     "label": "Gobierno de Río Negro: Weretilneck confirmó que Río Negro desdoblará",
+     "url": "https://rionegro.gov.ar/articulo/62482/weretilneck-destaco-el-impacto-energetico-y-confirmo-que-rio-negro-desdoblara-las-elecciones"
+    },
+    {
+     "label": "LM Cipolletti (7/12/2026): desdoblará y apunta a mayo-junio",
+     "url": "https://www.lmcipolletti.com/provincia/rio-negro-desdoblara-las-elecciones-2027-y-apunta-votar-mayo-y-junio-n1264048"
+    },
+    {
+     "label": "El Cordillerano (7/12/2026): Weretilneck confirmó elecciones desdobladas",
+     "url": "https://www.elcordillerano.com.ar/noticias/2026/12/07/277133-con-la-mira-puesta-en-2027-weretilneck-confirmo-elecciones-desdobladas-y-dejo-definiciones-politicas"
+    },
+    {
+     "label": "Diario Neuquino: Río Negro votaría entre mayo y junio",
+     "url": "https://diarioneuquino.com.ar/rio-negro-votaria-entre-mayo-y-junio-de-2027-weretilneck-confirmo-que-las-elecciones-se-separaran-de-las-nacionales/"
+    },
+    {
+     "label": "Letra P: Soria se lanza a la gobernación",
+     "url": "https://www.letrap.com.ar/politica/rio-negro-maria-emilia-soria-toma-carrera-roca-lanzarse-la-gobernacion-n5423710"
+    },
+    {
+     "label": "Agencia Nova: pelea entre Soria y Tortoriello",
+     "url": "https://agencianova.com/nota.asp?id=169756&id_tiponota=10&n=2026_7_11"
     },
     {
      "label": "LPO: los libertarios van por la gobernación de Río Negro",
      "url": "https://www.lapoliticaonline.com/politica/los-libertarios-van-por-la-gobernacion-de-rio-negro-y-rechazan-un-acuerdo-con-weretilneck-4044/"
+    },
+    {
+     "label": "Letra P: Weretilneck crea un nuevo frente provincial",
+     "url": "https://www.letrap.com.ar/politica/rio-negro-el-peronismo-afuera-weretilneck-cranea-un-nuevo-frente-provincial-2027-n5424113"
     },
     {
      "label": "El Cronista (7/10/2026): Elecciones 2027, qué provincias esperan para definir",
@@ -4152,10 +4906,6 @@
     {
      "label": "Wikipedia: Elecciones provinciales de Río Negro de 2023",
      "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Río_Negro_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -4165,7 +4915,22 @@
     "wiki": "Alberto_Weretilneck",
     "lean": "center"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "Weretilneck puede ir por otro mandato y no lo anunció formalmente.",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "46 legisladores provinciales (Legislatura unicameral; estructura, sin verificar hoy)"
+   ],
+   "municipal": {
+    "text": "Cada municipio fija su calendario según su Carta Orgánica; la provincia no convocará junto con los municipios (LM Cipolletti). Catriel sería el primero en votar (21/3/2027, propuesta de la intendenta al Concejo).",
+    "capital": {
+     "name": "Viedma",
+     "mayor": "Marcos Castro",
+     "party": "Juntos Somos Río Negro",
+     "reelection": "Puede; sin anuncio confirmado por dos fuentes.",
+     "candidates": []
+    }
+   }
   },
   "A": {
    "capital": "Salta",
@@ -4209,28 +4974,23 @@
    "incumbentRunning": "incierto",
    "date2027": "2027-05-16",
    "dateStatus": "confirmada",
-   "dateNote": "Decreto 762/26 (Boletín Oficial de Salta, 16/11/2026): convoca para el domingo 16 de mayo de 2027 a elegir gobernador y vice, 11 senadores, 30 diputados, 60 intendentes y 222 concejales, sin PASO y con Boleta Única Electrónica.",
-   "system": "sin primarias",
+   "dateNote": "Decreto 762/26 (Boletín Oficial de Salta, 16/11/2026): elecciones el domingo 16 de mayo de 2027 para gobernador y vice, 11 senadores, 30 diputados, 60 intendentes y 222 concejales, sin PASO y con Boleta Única Electrónica. Según la prensa local, las candidaturas se presentan hasta el 17/3/2027.",
+   "system": "Sin primarias (derogadas en 2024); Boleta Única Electrónica.",
    "candidates": [
     {
      "name": "Gustavo Sáenz",
-     "party": "Identidad Salteña",
-     "note": "Dice que 'la Constitución me habilita' (el art. 140 reformado en 2021 cuenta su mandato actual como el primero), aunque la oposición lo discute y podría judicializarse. Decidiría en noviembre; su ministro de Gobierno, Ignacio Jarsún, asegura que 'no hay plan B'. Elecciones previstas para mayo de 2027."
-    },
-    {
-     "name": "Flavia Royón",
-     "party": "oficialismo salteño",
-     "note": "Mencionada como 'plan B' si Sáenz no puede competir"
+     "party": "Partido Identidad Salteña",
+     "note": "Posible: no oficializó la candidatura. Su ministro de Gobierno, Ignacio Jarsún, dice que puede y que 'no hay plan B' (Salta Zoom, Salta al Instante, Voces Críticas). La habilitación se discute por el art. 140 reformado en 2021; según Impacto Castex hay una acción declarativa de certeza ante la Corte provincial. Provisorio"
     },
     {
      "name": "Emilia Orozco",
      "party": "La Libertad Avanza",
-     "note": "Senadora; posible candidata libertaria"
+     "note": "Posible: senadora nacional; LLA proyecta candidatura propia (Letra P, El Tribuno). Provisorio"
     },
     {
      "name": "Juan Manuel Urtubey",
      "party": "PJ",
-     "note": "Ex gobernador, busca un regreso"
+     "note": "Posible: ex gobernador (Letra P, Impacto Castex). Provisorio"
     }
    ],
    "gov2023": {
@@ -4244,6 +5004,34 @@
    "summary": "La pelea gira en torno a si Sáenz puede ir por un tercer mandato, un planteo que probablemente termine en la Justicia. LLA, que ganó en 2025, se posiciona para disputar la gobernación en una elección temprana en mayo.",
    "sources": [
     {
+     "label": "Boletín Oficial de Salta (sitio)",
+     "url": "https://boletinoficialsalta.gob.ar/"
+    },
+    {
+     "label": "Tribunal Electoral de Salta",
+     "url": "https://www.electoralsalta.gov.ar/"
+    },
+    {
+     "label": "Qué Pasa Salta (22/12/2026): el fallo sobre Insfrán y la situación de Sáenz",
+     "url": "https://www.quepasasalta.com.ar/politica/2026/12/22/el-fallo-sobre-insfran-aclara-la-situacion-de-gustavo-saenz-y-posibilita-la-reeleccion-en-2027-397013.html"
+    },
+    {
+     "label": "Impacto Castex: Urtubey y Durand ante un posible fallo contra Sáenz",
+     "url": "https://impactocastex.com.ar/politica/23553/salta-urtubey-y-durand-aparecen-ante-un-posible-fallo-contra-saenz"
+    },
+    {
+     "label": "Salta Zoom: Jarsún ratificó a Sáenz como único candidato",
+     "url": "https://saltazoom.com.ar/jarsun-plan-b-reeleccion-gustavo-saenz/"
+    },
+    {
+     "label": "El Tribuno (12/12/2026): qué decidirá LLA en Salta",
+     "url": "https://www.eltribuno.com/salta/2026-12-12-19-57-0-elecciones-2027-karina-milei-define-la-estrategia-oficial-en-las-provincias-que-decidira-en-salta"
+    },
+    {
+     "label": "La Nación (22/12/2026): la Corte frenó a Insfrán",
+     "url": "https://lanacion.com.ar/politica/la-corte-freno-el-intento-de-gildo-insfran-de-ir-por-su-noveno-mandato-en-formosa-nid22122026"
+    },
+    {
      "label": "Actualización oct 2026",
      "url": "https://www.vocescriticas.com/noticias/2026/10/23/223095-ignacio-jarsun-fue-contundente-sobre-la-reeleccion-de-gustavo-saenz-no-tenemos-plan-b"
     },
@@ -4254,22 +5042,6 @@
     {
      "label": "Letra P: Sáenz, Urtubey y Orozco van al choque",
      "url": "https://www.letrap.com.ar/politica/salta-saenz-urtubey-y-orozco-van-al-choque-seis-bancas-un-ojo-la-pelea-grande-2027-n5419749"
-    },
-    {
-     "label": "Ámbito (5/8/2026): Jujuy, Salta y Chaco desdoblan; Catamarca vota con la nacional",
-     "url": "https://www.ambito.com/ambito-nacional/desdoblamiento-electoral-jujuy-salta-y-chaco-se-distancian-octubre-mientras-que-catamarca-se-pega-las-presidenciales-n6307512"
-    },
-    {
-     "label": "Perfil (2/8/2026): el mapa electoral del 2027",
-     "url": "https://www.perfil.com/noticias/politica/el-mapa-electoral-del-2027-que-obliga-al-gobierno-a-recalcular-su-estrategia.phtml"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Salta de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Salta_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -4279,7 +5051,25 @@
     "wiki": "Gustavo_Sáenz",
     "lean": "center"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "El fallo de la Corte Suprema sobre Insfrán (22/12/2026) aclara en su considerando 12 que no se pronuncia sobre otras provincias (Qué Pasa Salta 22/12/2026); en Salta no descartan un pronunciamiento local después de la feria de enero. Si Sáenz no puede competir, se mencionan Jarsún, Durand y Flavia Royón.",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "30 diputados provinciales",
+    "11 senadores provinciales",
+    "60 intendentes",
+    "222 concejales"
+   ],
+   "municipal": {
+    "text": "Los 60 municipios eligen intendente y concejales el mismo día (16/5/2027), según el decreto de convocatoria.",
+    "capital": {
+     "name": "Salta",
+     "mayor": "Emiliano Durand",
+     "party": "aliado de Sáenz (Identidad Salteña / oficialismo provincial)",
+     "reelection": "puede (primer mandato); dijo que si Sáenz se presenta, él iría por la intendencia (Impacto Castex). Provisorio",
+     "candidates": []
+    }
+   }
   },
   "J": {
    "capital": "San Juan",
@@ -4323,13 +5113,13 @@
    "incumbentRunning": "incierto",
    "date2027": null,
    "dateStatus": "sin definir",
-   "dateNote": "Orrego evalúa desdoblar; acordó con Santilli no apurar definiciones y estirar hasta el límite legal de inscripción de frentes.",
-   "system": "en 2023 rigió el SIPAD (asimilable a ley de lemas, sin PASO); reforma electoral pendiente",
+   "dateNote": "Provisorio. La Cámara de Diputados sancionó el 17/12/2026 (22 a 13) el nuevo Código Electoral de Orrego. Elimina el SIPAD (ley de lemas) y las primarias financiadas por el Estado, e incorpora la Boleta Única Papel para 2027. El texto permite votar con la nacional o por separado. Sin fecha ni decreto; el oficialismo baraja desdoblar a mayo o junio de 2027.",
+   "system": "Sin lemas ni PASO (Código Electoral de diciembre de 2026): una candidatura por fuerza y por cargo, que cada partido define internamente con fondos propios; Boleta Única Papel; para presentar candidato a gobernador hay que tener listas en al menos 15 de los 19 departamentos; crea un Tribunal Electoral permanente y multas por noticias falsas.",
    "candidates": [
     {
      "name": "Marcelo Orrego",
-     "party": "Por San Juan",
-     "note": "Dijo que en 2027 'vamos a ir a ganar en todos los departamentos'; sin anuncio formal"
+     "party": "Por San Juan / Producción y Trabajo",
+     "note": "Posible: puede reelegir; no hizo un anuncio formal (Diario La Ventana, Diario de Cuyo). Provisorio"
     }
    ],
    "gov2023": {
@@ -4340,8 +5130,32 @@
     "winner": "Fuerza San Juan (PJ)",
     "pct": 34.47
    },
-   "summary": "El peronismo le ganó al oficialismo de Orrego en las nacionales de 2025, una señal de alerta para 2027. La gran definición es si Orrego compite solo o en alianza con LLA, y con qué sistema electoral.",
+   "summary": "El peronismo le ganó al oficialismo de Orrego en las nacionales de 2025. Con el nuevo Código Electoral de diciembre de 2026 (sin lemas ni primarias y con Boleta Única Papel), la gran definición es si Orrego compite solo o en alianza con LLA.",
    "sources": [
+    {
+     "label": "Letra P (17/12/2026): Orrego eliminó la ley de lemas",
+     "url": "https://www.letrap.com.ar/politica/reforma-electoral-san-juan-marcelo-orrego-elimino-la-ley-lemas-e-implemento-la-boleta-unica-papel-n5429107"
+    },
+    {
+     "label": "MDZ (17/12/2026): Orrego eliminó la ley de lemas",
+     "url": "https://www.mdzol.com/politica/2026/12/17/marcelo-orrego-cumplio-una-promesa-de-campana-y-elimino-la-ley-de-lemas-en-san-juan-2003005.html"
+    },
+    {
+     "label": "El Cronista: San Juan eliminó la ley de lemas y tendrá Boleta Única de Papel",
+     "url": "https://www.cronista.com/economia-politica/san-juan-elimino-la-ley-de-lemas-y-tendra-boleta-unica-de-papel-en-las-elecciones-de-2027-penalizaran-las-fake-news/"
+    },
+    {
+     "label": "Infobae (24/11/2026): el proyecto de Orrego",
+     "url": "https://www.infobae.com/politica/2026/11/24/marcelo-orrego-presento-un-proyecto-para-eliminar-las-paso-y-la-ley-de-lemas-en-san-juan/"
+    },
+    {
+     "label": "El Monterizo: San Juan votaría antes de octubre",
+     "url": "https://elmonterizo.com/san-juan-votaria-antes-de-octubre-de-2027-las-fechas-que-maneja-orrego-y-el-acuerdo-pendiente-con-milei"
+    },
+    {
+     "label": "PeladoStream (8/12/2026): encuesta Tiempos",
+     "url": "https://peladostream.com.ar/una-encuesta-midio-a-orrego-frente-a-dos-hipotesis-de-candidato-peronista-y-este-fue-el-resultado/"
+    },
     {
      "label": "Tiempo de San Juan: la charla de Orrego con Santilli",
      "url": "https://www.tiempodesanjuan.com/politica/la-charla-de-orrego-con-santilli-y-un-pacto-para-freezar-definiciones-sobre-adelantar-o-no-elecciones-en-san-juan_1781806219"
@@ -4357,10 +5171,6 @@
     {
      "label": "Wikipedia: Elecciones provinciales de San Juan de 2023",
      "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_San_Juan_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -4370,7 +5180,23 @@
     "wiki": "Marcelo_Orrego",
     "lean": "center-right"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "La Libertad Avanza no tiene candidato definido y puede aliarse con Orrego. El peronismo no tiene candidato confirmado.",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "36 diputados provinciales: 19 departamentales y 17 proporcionales",
+    "Intendentes y concejales de los 19 departamentos"
+   ],
+   "municipal": {
+    "text": "Los 19 municipios eligen intendente y concejales el mismo día que la provincial.",
+    "capital": {
+     "name": "San Juan (Capital)",
+     "mayor": "Susana Laciar",
+     "party": "Producción y Trabajo / Por San Juan",
+     "reelection": "Puede (primer mandato).",
+     "candidates": []
+    }
+   }
   },
   "D": {
    "capital": "San Luis",
@@ -4413,19 +5239,19 @@
    "reelection": "puede (primer mandato consecutivo; ya gobernó 2011-2015)",
    "incumbentRunning": "incierto",
    "date2027": null,
-   "dateStatus": "desdoblada sin fecha",
-   "dateNote": "Sin fecha; se da por probable el desdoblamiento por la historia provincial.",
-   "system": "sin PASO; boleta única (reforma de Poggi); en 2023 rigió ley de lemas",
+   "dateStatus": "sin definir",
+   "dateNote": "Sin fecha ni decreto. El ministro de Gobierno, Gonzalo Amondarain, habló de una ventana entre el 10 de junio y el 10 de noviembre de 2027 (El Corredor Noticias, Prensa Mercosur). Letra P (diciembre de 2026) dice que Poggi no descarta unificar con la nacional y que entre el anuncio y la votación habría al menos seis meses. El desdoblamiento se considera probable por la historia provincial.",
+   "system": "Sin PASO (derogadas en 2023). La ley de necesidad de reforma constitucional (promulgada en septiembre de 2026) prevé elegir convencionales constituyentes junto con las provinciales de 2027.",
    "candidates": [
     {
      "name": "Claudio Poggi",
-     "party": "Avanzar San Luis",
-     "note": "Su proyecto de reforma constitucional limitaría la reelección desde 2031 si es reelecto"
+     "party": "Avanzar San Luis / Ahora San Luis",
+     "note": "Posible: puede reelegir; no anunció (El Destape 15/9/2026: 'todo indica que avanza hacia su postulación'; Letra P, diciembre de 2026). Provisorio"
     },
     {
-     "name": "Alberto Rodríguez Saá",
-     "party": "PJ",
-     "note": "Anunció que el peronismo 'participará' en 2027; candidatura no confirmada"
+     "name": "Bartolomé Abdala",
+     "party": "La Libertad Avanza",
+     "note": "Posible: senador nacional, expresó que quiere disputar la gobernación; la decisión es de Karina Milei (El Destape, Letra P). Provisorio"
     }
    ],
    "gov2023": {
@@ -4438,6 +5264,26 @@
    },
    "summary": "Poggi, que terminó con la hegemonía de los Rodríguez Saá, ganó con claridad las provinciales de 2025. Ahora impulsa una reforma constitucional y debe decidir si confluye con LLA, que superó el 50% en octubre.",
    "sources": [
+    {
+     "label": "Letra P (diciembre de 2026): la interna de los Rodríguez Saá allana la reelección de Poggi",
+     "url": "https://www.letrap.com.ar/politica/san-luis-la-interna-retorno-los-rodriguez-saa-allana-el-camino-la-reeleccion-poggi-n5428613"
+    },
+    {
+     "label": "El Destape (15/9/2026): Poggi buscaría su reelección",
+     "url": "https://www.eldestapeweb.com/politica/elecciones-2027-san-luis-rodriguez-saa-vuelven-tensar-interna-poggi-buscaria-reeleccion-2026915183848"
+    },
+    {
+     "label": "El Corredor Noticias (21/10/2026): Poggi cruzó a Rodríguez Saá",
+     "url": "https://www.elcorredornoticias.com/noticias/2026/10/21/31096-poggi-cruzo-a-rodriguez-saa-por-las-elecciones-de-2027-o-no-leyo-la-ley-o-no-la-conoce"
+    },
+    {
+     "label": "Prensa Mercosur (22/10/2026): Poggi calificó de bravuconada el reclamo",
+     "url": "https://prensamercosur.org/2026/10/22/poggi-califico-de-bravuconada-el-reclamo-electoral-de-rodriguez-saa/"
+    },
+    {
+     "label": "El Puntano (5/9/2026): ley de necesidad de la reforma",
+     "url": "https://elpuntano.com/2026/09/05/poggi-promulgo-la-ley-de-necesidad-que-habilita-una-reforma-parcial-de-la-constitucion-de-san-luis/"
+    },
     {
      "label": "Infobae: Poggi consiguió una victoria arrolladora en 2025",
      "url": "https://www.infobae.com/politica/2025/05/12/poggi-consiguio-una-victoria-arrolladora-en-las-elecciones-provinciales-acelera-con-su-reforma-constitucional-y-evalua-una-alianza-politica-con-milei-para-octubre/"
@@ -4466,7 +5312,24 @@
     "wiki": "Claudio_Poggi",
     "lean": "center-right"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "Peronismo dividido: Alberto Rodríguez Saá preside el PJ y no definió (Letra P lo ve fuera de la carrera); Adolfo Rodríguez Saá anunció que será candidato a convencional constituyente.",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "Renovación parcial de la Cámara de Diputados y del Senado provinciales (cantidad sin verificar hoy)",
+    "Convencionales constituyentes (reforma parcial de la Constitución: límite de dos mandatos y unificación de los turnos legislativos con el de gobernador)",
+    "Intendentes y concejales"
+   ],
+   "municipal": {
+    "text": "Intendentes y concejales votan con la provincial; no se encontró información sobre desdoblamientos municipales.",
+    "capital": {
+     "name": "San Luis",
+     "mayor": "Gastón Hissa",
+     "party": "oficialismo provincial (Ahora San Luis / Poggi)",
+     "reelection": "sin datos verificados",
+     "candidates": []
+    }
+   }
   },
   "Z": {
    "capital": "Río Gallegos",
@@ -4510,28 +5373,23 @@
    "incumbentRunning": "sí",
    "date2027": null,
    "dateStatus": "sin definir",
-   "dateNote": "Sin fecha ni ley electoral: la ley de lemas fue derogada en 2024 y el régimen transitorio venció el 31/12/2025; la nueva ley debería aprobarse a más tardar en abril de 2027.",
-   "system": "sin definir (ley de lemas derogada; 11 proyectos en debate, PASO en discusión)",
+   "dateNote": "Provisorio. La Legislatura sancionó el 26/11/2026 un Código Electoral (Ley 4044) que incluía PASO. Vidal lo promulgó parcialmente en diciembre y vetó 21 de los 108 artículos, entre ellos el de las primarias provinciales y la obligación de debates. Para insistir hacen falta dos tercios, que no están garantizados. El art. 36 permite coincidir con la nacional. Vidal propuso bajar de 120 a 60 días la anticipación de la convocatoria, lo que requiere ley. Sin fecha ni decreto.",
+   "system": "Sin lemas (prohibidos); Boleta Única Papel; sin PASO por el veto parcial a la Ley 4044, salvo que la Legislatura insista con dos tercios.",
    "candidates": [
     {
      "name": "Claudio Vidal",
-     "party": "SER / Por Santa Cruz",
-     "note": "Anunció que buscará la reelección"
-    },
-    {
-     "name": "Pablo Grasso",
-     "party": "PJ",
-     "note": "Intendente de Río Gallegos; posible fórmula con Javier Belloni (El Calafate)"
+     "party": "SER Santa Cruz / Por Santa Cruz",
+     "note": "Anunció que busca la reelección (Ámbito 6/8/2026, Letra P). Provisorio"
     },
     {
      "name": "Jairo Guzmán",
      "party": "La Libertad Avanza",
-     "note": "Diputado nacional; LLA lo alista como candidato"
+     "note": "Precandidato lanzado: diputado nacional, confirmó que será candidato y descartó acuerdos con Vidal y Grasso (ADNSUR / La Opinión Austral, 21/8/2026; Diario Nuevo Día). Provisorio"
     },
     {
      "name": "José María Carambia",
-     "party": "tercera vía antikirchnerista",
-     "note": "Senador nacional; anunció candidatura"
+     "party": "espacio propio",
+     "note": "Precandidato lanzado: senador nacional, anunció en abril de 2026 que disputará la gobernación (Diario Nuevo Día, Letra P). Provisorio"
     }
    ],
    "gov2023": {
@@ -4542,10 +5400,30 @@
     "winner": "Fuerza Santacruceña (PJ)",
     "pct": 32.13
    },
-   "summary": "Será la primera elección de gobernador sin ley de lemas en unos 30 años, y las reglas todavía no existen. Vidal va por la reelección frente a un peronismo que ganó por la mínima en 2025 y a una LLA con candidato propio.",
+   "summary": "Será la primera elección de gobernador sin ley de lemas en unos 30 años, con el nuevo Código Electoral (Ley 4044) y sin PASO tras el veto parcial de Vidal. Vidal va por la reelección frente a un peronismo que ganó por la mínima en 2025 y a una LLA con candidato propio.",
    "sources": [
     {
-     "label": "Ámbito (6/8/2026): Vidal anticipó que buscará la reelección",
+     "label": "Infobae (25/12/2026): Mendoza y Santa Cruz no tendrán PASO",
+     "url": "https://www.infobae.com/politica/2026/12/26/otras-dos-provincias-anunciaron-que-no-tendran-paso-locales-en-2027/"
+    },
+    {
+     "label": "Señal Calafate: Santa Cruz pendiente del veto a su Código Electoral",
+     "url": "https://xn--sealcalafate-bhb.com/contenido/26227/nacion-suspendio-las-paso-para-2027-y-santa-cruz-sigue-pendiente-del-veto-a-su-c"
+    },
+    {
+     "label": "La Posta Diario: Mendoza y Santa Cruz eliminan las PASO",
+     "url": "https://lapostadiario.com/mendoza-y-santa-cruz-eliminan-las-paso-y-se-amplia-el-mapa-de-provincias-sin-primarias-para-2027/"
+    },
+    {
+     "label": "ADNSUR (21/8/2026): Jairo Guzmán confirmó que será candidato",
+     "url": "https://www.adnsur.com.ar/politica/jairo-guzman-confirmo-que-sera-candidato-a-gobernador---no-hay-posibilidad-de-acuerdo-con-vidal-y-grasso-_a6a884f73fa90492fd60902d9"
+    },
+    {
+     "label": "Diario Nuevo Día: seis nombres y una elección sin reglas",
+     "url": "https://www.eldiarionuevodia.com.ar/locales/santa-cruz-2027-seis-nombres-y-una-eleccion-aun-sin-reglas-7469/"
+    },
+    {
+     "label": "Ámbito (6/8/2026): Vidal buscará la reelección",
      "url": "https://www.ambito.com/santa-cruz-claudio-vidal-piso-el-acelerador-y-anticipo-que-buscara-la-reeleccion-2027-n6307981"
     },
     {
@@ -4572,7 +5450,23 @@
     "wiki": "Claudio_Vidal",
     "lean": "center"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "En el PJ se mencionan Pablo Grasso (Río Gallegos) y Javier Belloni (El Calafate), sin definición. Diario Nuevo Día también registra la aspiración de Garrido.",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "24 diputados provinciales: 14 por municipio y 10 por pueblo",
+    "Intendentes, concejales y comisionados de fomento"
+   ],
+   "municipal": {
+    "text": "Intendentes y concejales votan en la misma elección provincial; sin información de desdoblamientos.",
+    "capital": {
+     "name": "Río Gallegos",
+     "mayor": "Pablo Grasso",
+     "party": "PJ",
+     "reelection": "sin datos verificados; se lo menciona para la gobernación",
+     "candidates": []
+    }
+   }
   },
   "S": {
    "capital": "Santa Fe",
@@ -4616,13 +5510,23 @@
    "incumbentRunning": "incierto",
    "date2027": "2027-06-13",
    "dateStatus": "confirmada",
-   "dateNote": "Decreto 2759/2026 (firmado el 1/12/2026): PASO el 18 de abril y generales el 13 de junio de 2027. Se eligen gobernador y vice, 50 diputados, 19 senadores, intendentes, concejales y comisiones comunales. Alianzas hasta el 7/2 y listas hasta el 12/2 (Tribunal Electoral de Santa Fe).",
-   "system": "PASO provinciales",
+   "dateNote": "Decreto 2759/2026 (1/12/2026): PASO el 18 de abril y generales el 13 de junio de 2027. Alianzas hasta el 7/2 y precandidaturas hasta el 12/2. Rige la reforma electoral (Ley 14.478): un precandidato a gobernador puede ir con hasta tres precandidatos a vice dentro de la misma fuerza.",
+   "system": "PASO provinciales (se mantienen); Boleta Única.",
    "candidates": [
     {
      "name": "Maximiliano Pullaro",
-     "party": "Unidos",
-     "note": "La Convención Constituyente habilitó su reelección por una cláusula transitoria (45 a 22) que cuenta el mandato actual como el primero. Podría ser el primer gobernador santafesino reelecto; no anunció la candidatura."
+     "party": "Unidos para Cambiar Santa Fe (UCR)",
+     "note": "Posible: habilitado por la reforma de 2025; la UCR lo da como candidato a la reelección y él no lo formalizó (El Destape 24/12/2026, La Capital, Aire de Santa Fe). Provisorio"
+    },
+    {
+     "name": "Germán Martínez",
+     "party": "PJ / La Corriente",
+     "note": "Posible: precandidato a la PASO del peronismo (El Destape 24/12/2026, La Capital). Provisorio"
+    },
+    {
+     "name": "Diego Giuliano",
+     "party": "PJ / Frente Renovador",
+     "note": "Precandidato lanzado: recorre la provincia, con apoyo de Ciudad Futura (El Destape 24/12/2026, La Capital). Provisorio"
     }
    ],
    "gov2023": {
@@ -4633,8 +5537,32 @@
     "winner": "La Libertad Avanza",
     "pct": 40.73
    },
-   "summary": "Es la primera vez que un gobernador santafesino puede ir por la reelección. Pullaro, figura de Provincias Unidas, enfrenta a una LLA que lo superó con holgura en 2025 y a un peronismo que necesitará PASO para ordenarse.",
+   "summary": "Es la primera vez que un gobernador santafesino puede ir por la reelección. Pullaro, figura de Provincias Unidas, enfrenta a una LLA que lo superó con holgura en 2025 y a un peronismo que se ordena en las PASO provinciales del 18 de abril.",
    "sources": [
+    {
+     "label": "Tribunal Electoral de Santa Fe",
+     "url": "https://www.santafe.gov.ar/tribunalelectoral/"
+    },
+    {
+     "label": "El Argentino Diario (1/12/2026): Santa Fe votará gobernador el 13 de junio",
+     "url": "https://elargentinodiario.com.ar/politica/01/12/2026/santa-fe-puso-fecha-votara-gobernador-el-13-de-junio-de-2027/"
+    },
+    {
+     "label": "Cadena 3: ya rige la reforma electoral",
+     "url": "https://www.cadena3.com/noticia/sociedad/ya-rige-la-reforma-electoral-en-santa-fe-que-cambia-para-las-elecciones-de-2027_594299"
+    },
+    {
+     "label": "El Destape (24/12/2026): el peronismo se encamina a una PASO",
+     "url": "http://www.eldestapeweb.com/politica/peronismo-encamina-paso-santa-fe-objetivo-desbancar-pullaro-20261224000523"
+    },
+    {
+     "label": "La Capital (16/4/2026): primeros trazos del mapa de candidatos",
+     "url": "https://www.lacapital.com.ar/politica/primeros-trazos-del-mapa-candidatos-santafesinos-cara-2027-n10254445.html"
+    },
+    {
+     "label": "Eduardo German (29/10/2026): encuesta DC Consultores",
+     "url": "https://eduardogerman.com/2026/10/29/encuesta-en-santa-fe-maximiliano-pullaro-lidera-hacia-2027-y-le-saca-mas-de-siete-puntos-a-la-libertad-avanza/"
+    },
     {
      "label": "Actualización oct 2026",
      "url": "https://www.letrap.com.ar/politica/la-convencion-santa-fe-habilito-la-reeleccion-y-maximiliano-pullaro-podra-buscar-un-segundo-mandato-n5418361"
@@ -4650,18 +5578,6 @@
     {
      "label": "Aire de Santa Fe: 'En Unidos no tenemos definido quién será el candidato'",
      "url": "https://www.airedesantafe.com.ar/santa-fe/maximiliano-pullaro-su-reeleccion-en-unidos-no-tenemos-definido-quien-sera-el-candidato-n659335"
-    },
-    {
-     "label": "El Cronista (7/10/2026): Elecciones 2027, qué provincias esperan para definir",
-     "url": "https://www.cronista.com/economia-politica/elecciones-2027-tras-el-desdoblamiento-en-santa-fe-que-provincias-esperan-para-definir/"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Santa Fe de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Santa_Fe_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -4685,7 +5601,24 @@
      "indigence": 10.3,
      "unemployment": 8.4
     }
-   ]
+   ],
+   "candidatesNote": "La Libertad Avanza no definió candidato ni estrategia: no puso fórmula en Neuquén ni en Chubut (El Destape). La Capital mencionaba en abril a Romina Diez como su figura. Omar Perotti (Hacemos) dio señales de querer volver. En Rosario, Juan Monteverde (Ciudad Futura) aparece como candidato de consenso del frente peronista.",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "50 diputados provinciales (y 10 suplentes)",
+    "19 senadores provinciales (y 19 suplentes)",
+    "Intendentes, concejales y comisiones comunales"
+   ],
+   "municipal": {
+    "text": "Intendentes, concejales y comisiones comunales votan con el cronograma provincial (PASO 18/4, generales 13/6).",
+    "capital": {
+     "name": "Santa Fe",
+     "mayor": "Juan Pablo Poletti",
+     "party": "UCR / Unidos para Cambiar Santa Fe",
+     "reelection": "Puede (primer mandato).",
+     "candidates": []
+    }
+   }
   },
   "G": {
    "capital": "Santiago del Estero",
@@ -4729,7 +5662,7 @@
    "incumbentRunning": "no",
    "date2027": null,
    "dateStatus": "no aplica",
-   "dateNote": "No hay elección de gobernador en 2027: Suárez fue electo el 26/10/2025 con 73,85%.",
+   "dateNote": "No hay elección de gobernador ni provincial en 2027: Elías Suárez fue electo en 2025. Las municipales se hicieron el 2/8/2026 (intendentes por cuatro años). En 2027 Santiago vota solo cargos nacionales (24/10/2027).",
    "system": null,
    "candidates": [],
    "gov2023": {
@@ -4742,6 +5675,18 @@
    },
    "summary": "Santiago del Estero eligió gobernador en 2025, cuando el Frente Cívico de Gerardo Zamora llevó a Elías Suárez con casi el 74%. En 2027 sólo vota en el plano nacional, y el zamorismo es uno de los pocos oficialismos que contienen claramente a LLA (14,4% en 2025).",
    "sources": [
+    {
+     "label": "La Nación (2/8/2026): Zamora se queda con todos los municipios",
+     "url": "https://www.lanacion.com.ar/politica/zamora-consigue-la-hegemonia-absoluta-en-santiago-y-se-queda-con-todos-los-municipios-nid02082026/"
+    },
+    {
+     "label": "C5N: elecciones municipales del 2/8/2026",
+     "url": "https://www.c5n.com/politica/elecciones-municipales-santiago-del-estero-2-agosto-2026"
+    },
+    {
+     "label": "Letra P: Zamora ganó en todos los municipios",
+     "url": "https://www.letrap.com.ar//politica/santiago-del-estero-zamora-gano-todos-los-municipios-ratifico-su-hegemonia-y-le-envio-un-mensaje-milei-n5425500"
+    },
     {
      "label": "Wikipedia: Elecciones provinciales de Santiago del Estero de 2025",
      "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Santiago_del_Estero_de_2025"
@@ -4766,7 +5711,18 @@
     "wiki": "Elías_Suárez",
     "lean": "center-left"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "No hay elección de gobernador en 2027.",
+   "municipal": {
+    "text": "Sin elecciones municipales en 2027: se votó el 2/8/2026 y el Frente Cívico ganó en todos los municipios (La Nación, C5N).",
+    "capital": {
+     "name": "Santiago del Estero",
+     "mayor": "Mario Benavente (electo el 2/8/2026 con el 60,53%)",
+     "party": "Frente Cívico por Santiago",
+     "reelection": "no aplica en 2027",
+     "candidates": []
+    }
+   }
   },
   "V": {
    "capital": "Ushuaia",
@@ -4810,28 +5766,43 @@
    "incumbentRunning": "no",
    "date2027": null,
    "dateStatus": "desdoblada sin fecha",
-   "dateNote": "La Constitución fueguina obliga a votar en fecha propia (según El Cronista, 90 días antes del fin del mandato). Sin fecha fijada.",
-   "system": "sin primarias; balotaje si nadie supera el 50%",
+   "dateNote": "Sin decreto: Melella descartó convocar antes de fin de 2026. La ley provincial fija la elección entre septiembre y octubre, pero permite adelantarla de tres a cinco meses cuando coincide con la nacional. Melella anticipó mayo o junio de 2027 y en su entorno se menciona el 16 de mayo (Infobae 1/12/2026, Crítica Sur). La convocatoria debe hacerse con 90 a 120 días de anticipación.",
+   "system": "Sin primarias; balotaje para gobernador si nadie supera el 50%.",
    "candidates": [
+    {
+     "name": "Walter Vuoto",
+     "party": "PJ",
+     "note": "Posible: intendente de Ushuaia, busca un acuerdo PJ-FORJA (Infobae 1/12/2026, El Tribuno Fueguino). Provisorio"
+    },
     {
      "name": "Martín Pérez",
      "party": "Provincia Grande (peronismo)",
-     "note": "Intendente de Río Grande"
-    },
-    {
-     "name": "Santiago Pauli",
-     "party": "La Libertad Avanza",
-     "note": "Diputado nacional; no oculta su intención"
+     "note": "Posible: intendente de Río Grande (Infobae, El Tribuno Fueguino). Provisorio"
     },
     {
      "name": "Agustín Coto",
      "party": "La Libertad Avanza",
-     "note": "Senador; titular del partido provincial"
+     "note": "Posible: arma territorio; sin interna definida, la decisión puede ser de la conducción nacional (Infobae, El Tribuno Fueguino). Provisorio"
     },
     {
-     "name": "Walter Vuoto",
-     "party": "PJ",
-     "note": "Intendente de Ushuaia; no definió"
+     "name": "Santiago Pauli",
+     "party": "La Libertad Avanza",
+     "note": "Posible: diputado nacional (Infobae, El Tribuno Fueguino). Provisorio"
+    },
+    {
+     "name": "Gustavo Ventura",
+     "party": "PAR",
+     "note": "Precandidato lanzado: empresario, 'Voy a ser gobernador' (Diario Prensa, Infobae). Provisorio"
+    },
+    {
+     "name": "Jorge Lechman",
+     "party": "Somos Fueguinos",
+     "note": "Posible: diputado provincial (Infobae, El Tribuno Fueguino). Provisorio"
+    },
+    {
+     "name": "Federico Sciurano",
+     "party": "UCR",
+     "note": "Posible: legislador provincial, sin confirmar el espacio (Infobae, El Tribuno Fueguino). Provisorio"
     }
    ],
    "gov2023": {
@@ -4844,6 +5815,26 @@
    },
    "summary": "Sin Melella habilitado, el panperonismo fueguino entra en una interna abierta entre los intendentes de Río Grande y Ushuaia. LLA, ganadora en 2025, tiene dos aspirantes, y el balotaje puede definir la gobernación.",
    "sources": [
+    {
+     "label": "Infobae (1/12/2026): siete candidatos para suceder a Melella",
+     "url": "https://www.infobae.com/politica/2026/12/01/tierra-del-fuego-aun-sin-fecha-para-ir-a-las-urnas-siete-candidatos-se-anotan-para-suceder-a-melella/"
+    },
+    {
+     "label": "El Tribuno Fueguino: siete dirigentes buscan la gobernación",
+     "url": "https://www.eltribufueguino.com.ar/tierra-del-fuego-empieza-a-perfilar-la-sucesion-de-melella-siete-dirigentes-buscan-llegar-a-la-gobernacion/"
+    },
+    {
+     "label": "Crítica Sur: siete nombres y la posible fecha",
+     "url": "https://criticasur.com.ar/nota/58250/los_siete_nombres_que_se_perfilan_para_disputar_la_gobernacion_y_la_posible_fecha_de_elecciones"
+    },
+    {
+     "label": "Minuto Fueguino: Melella no convocará antes de fin de año",
+     "url": "https://www.minutofueguino.com.ar/provinciales/melella-confirm-que-no-convocar-a-elecciones-provinciales-antes-de-fin-de-ao-y-evit-hablar-de-candidaturas.htm"
+    },
+    {
+     "label": "Diario Prensa: Ventura, 'Voy a ser gobernador'",
+     "url": "https://www.diarioprensa.com.ar/ventura-voy-a-ser-gobernador-de-tierra-del-fuego/"
+    },
     {
      "label": "Letra P (2/8/2026): la cuenta regresiva de Gustavo Melella",
      "url": "https://www.letrap.com.ar/politica/la-cuenta-regresiva-gustavo-melella-n5425493"
@@ -4872,7 +5863,23 @@
     "wiki": "Gustavo_Melella",
     "lean": "center-left"
    },
-   "senate2027": false
+   "senate2027": false,
+   "candidatesNote": "Melella no puede reelegir: la oposición y la Justicia frenaron su intento de reforma para habilitar un tercer mandato.",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "15 legisladores provinciales (Legislatura unicameral; estructura, sin verificar hoy)",
+    "Intendentes y concejales de Ushuaia, Río Grande y Tolhuin"
+   ],
+   "municipal": {
+    "text": "Ushuaia, Río Grande y Tolhuin eligen intendente y concejales. No se confirmó si votan el mismo día que la provincia.",
+    "capital": {
+     "name": "Ushuaia",
+     "mayor": "Walter Vuoto",
+     "party": "PJ",
+     "reelection": "busca la gobernación (proyectado por el oficialismo)",
+     "candidates": []
+    }
+   }
   },
   "T": {
    "capital": "San Miguel de Tucumán",
@@ -4916,28 +5923,28 @@
    "incumbentRunning": "sí",
    "date2027": "2027-05-09",
    "dateStatus": "confirmada",
-   "dateNote": "Fijada por decreto de Jaldo (primera provincia con fecha oficial), con Ficha Limpia. Se renuevan 347 cargos: gobernador y vice, 49 legisladores, 19 intendentes, concejales y comisionados rurales. Mandatos vencen a fines de octubre de 2027.",
-   "system": "sin primarias; sistema de acoples",
+   "dateNote": "Jaldo firmó el decreto de convocatoria en julio de 2026 (Comunicación Tucumán, sitio oficial del gobierno): elecciones el 9 de mayo de 2027, desdobladas, con Ficha Limpia por primera vez. Plazo de registro de listas: 9/4/2027 (Contexto Tucumán). La nota oficial no da el número del decreto.",
+   "system": "Sin primarias; sistema de acoples; Ficha Limpia.",
    "candidates": [
     {
-     "name": "Osvaldo Jaldo",
-     "party": "PJ",
-     "note": "Va por la reelección con Miguel Acevedo; la provincia adelantó los comicios al 9 de mayo de 2027. LLA anticipó que irá a la Corte Suprema porque sostiene que no está habilitado (fue vicegobernador ocho años)."
+     "name": "Osvaldo Jaldo – Miguel Acevedo",
+     "party": "PJ / Tucumán Primero",
+     "note": "Candidato anunciado a la reelección (LPO, Contexto Tucumán). LLA cuestiona su habilitación. Provisorio"
     },
     {
      "name": "Lisandro Catalán",
      "party": "La Libertad Avanza",
-     "note": "Presidente de LLA Tucumán y exministro del Interior (2025). LLA lo lanzó formalmente como precandidato a gobernador: 'No voy a ser candidato a gobernador, voy a ser el gobernador de Tucumán'."
+     "note": "Precandidato lanzado (Perfil, Contexto Tucumán); la encuesta de Haime lo mide con Alejandro Molinuevo de vice. Provisorio"
     },
     {
      "name": "Mariano Campero",
-     "party": "Cambia Tucumán",
-     "note": "Diputado nacional"
+     "party": "Cambia Tucumán (UCR)",
+     "note": "Posible: diputado nacional (Contexto Tucumán, La Gaceta). Provisorio"
     },
     {
      "name": "Juan Manzur",
-     "party": "peronismo disidente",
-     "note": "Amaga con competir por fuera del PJ"
+     "party": "peronismo disidente (Fuerza Patria / Unión y Cambio)",
+     "note": "Posible: lo miden La Gaceta (Isasi/Burdman) y Contexto (Haime); sin anuncio. Provisorio"
     }
    ],
    "gov2023": {
@@ -4948,8 +5955,32 @@
     "winner": "Tucumán Primero (PJ)",
     "pct": 50.61
    },
-   "summary": "Tucumán abre el calendario de gobernadores el 9 de mayo. Jaldo, aliado parlamentario de Milei, busca la reelección frente al libertario Catalán, con un posible frente peronista disidente de Manzur y un debate judicial sobre su habilitación.",
+   "summary": "Tucumán vota el 9 de mayo. Jaldo, aliado parlamentario de Milei, busca la reelección frente al libertario Catalán, con un posible frente peronista disidente de Manzur y un debate judicial sobre su habilitación.",
    "sources": [
+    {
+     "label": "Comunicación Tucumán (oficial): Jaldo confirmó elecciones el 9 de mayo con Ficha Limpia",
+     "url": "https://www.comunicaciontucuman.gob.ar/noticia/gobernacion/242302/jaldo-confirmo-elecciones-se-realizaran-9-mayo-ficha-limpia"
+    },
+    {
+     "label": "Infobae (27/7/2026): Jaldo fijó por decreto la fecha",
+     "url": "https://www.infobae.com/politica/2026/07/27/jaldo-fijo-por-decreto-la-fecha-de-las-elecciones-en-tucuman-seran-el-9-de-mayo-de-2027-con-ficha-limpia/"
+    },
+    {
+     "label": "Contexto Tucumán (4/11/2026): encuesta Haime",
+     "url": "https://contextotucuman.com/nota/427493/jaldo-aventaja-por-24-puntos-a-catalan-para-gobernador-segun-una-encuesta-de-hugo-haime-el-ranking-de-imagen.html"
+    },
+    {
+     "label": "La Gaceta (15/11/2026): encuesta Isasi/Burdman",
+     "url": "https://www.lagaceta.com.ar/nota/1162624/politica/intencion-voto-para-2027.html"
+    },
+    {
+     "label": "Contexto Tucumán: Chahla buscará la reelección",
+     "url": "https://www.contextotucuman.com/nota/406376/chahla-confirmo-que-buscara-la-reeleccion-en-la-capital-junto-a-la-formula-provincial-jaldo-acevedo.html"
+    },
+    {
+     "label": "Letra P: Chahla encamina su reelección",
+     "url": "https://www.letrap.com.ar/politica/tucuman-rossana-chahla-se-abraza-la-baja-impuesto-tratar-encaminar-su-reeleccion-n5427210"
+    },
     {
      "label": "Actualización oct 2026",
      "url": "https://www.lapoliticaonline.com/politica/jaldo-junto-a-sus-legisladores-y-anuncio-que-sera-candidato-a-la-reeleccion-con-acevedo-en-la-formula-3496/"
@@ -4965,26 +5996,6 @@
     {
      "label": "Contexto Tucumán: Tucumán elegirá gobernador el 9 de mayo",
      "url": "https://www.contextotucuman.com/nota/398163/tucuman-elegira-gobernador-el-9-de-mayo-jaldo-acevedo-por-el-pj-catalan-por-lla-y-campero-por-cambia-tucuman.html"
-    },
-    {
-     "label": "LPO: Jaldo anunció que será candidato a la reelección con Acevedo",
-     "url": "https://www.lapoliticaonline.com/politica/jaldo-junto-a-sus-legisladores-y-anuncio-que-sera-candidato-a-la-reeleccion-con-acevedo-en-la-formula-3496/"
-    },
-    {
-     "label": "Perfil: encuesta Tucumán 2027",
-     "url": "https://www.perfil.com/noticias/politica/tucuman-mira-a-2027-una-nueva-encuesta-midio-el-voto-por-espacios-politicos-y-puso-a-prueba-dos-escenarios-de-candidatos.phtml"
-    },
-    {
-     "label": "El Cronista (7/10/2026): Elecciones 2027, qué provincias esperan para definir",
-     "url": "https://www.cronista.com/economia-politica/elecciones-2027-tras-el-desdoblamiento-en-santa-fe-que-provincias-esperan-para-definir/"
-    },
-    {
-     "label": "Wikipedia: Elecciones provinciales de Tucumán de 2023",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_provinciales_de_Tucumán_de_2023"
-    },
-    {
-     "label": "Wikipedia: Elecciones legislativas de Argentina de 2025 (resultados por distrito, Diputados)",
-     "url": "https://es.wikipedia.org/wiki/Elecciones_legislativas_de_Argentina_de_2025"
     }
    ],
    "governor": {
@@ -4994,7 +6005,45 @@
     "wiki": "Osvaldo_Jaldo",
     "lean": "center-left"
    },
-   "senate2027": true
+   "senate2027": true,
+   "candidatesNote": "Jaldo puede reelegir según el oficialismo; LLA sostiene que no está habilitado. También se miden Alejandra Arreguez o Martín Correa (FIT) y Ricardo Bussi (Fuerza Republicana).",
+   "offices": [
+    "Gobernador y vicegobernador",
+    "49 legisladores provinciales",
+    "Intendentes de los 19 municipios",
+    "Concejales de la capital y del interior",
+    "93 delegados comunales"
+   ],
+   "municipal": {
+    "text": "Los 19 municipios eligen intendente y concejales el mismo día (9/5/2027), además de 93 delegados comunales.",
+    "capital": {
+     "name": "San Miguel de Tucumán",
+     "mayor": "Rossana Chahla",
+     "party": "PJ",
+     "reelection": "puede (primer mandato); confirmó que busca la reelección dentro del esquema de Jaldo (Contexto Tucumán, Letra P). Provisorio",
+     "candidates": [
+      {
+       "name": "Rossana Chahla",
+       "party": "PJ",
+       "note": "Va por la reelección (Contexto Tucumán, Letra P). Provisorio"
+      }
+     ]
+    }
+   },
+   "poll": {
+    "pollster": "Hugo Haime & Asociados",
+    "field": "23 al 31/10/2026",
+    "n": 850,
+    "method": "Domiciliaria en 20 localidades, polietápica estratificada con cuotas de sexo y edad; 16 años o más; margen ±3,43 con 95,5% de confianza. Valores de intención directa por fórmula",
+    "values": {
+     "Jaldo-Acevedo (PJ)": 48.7,
+     "Catalán-Molinuevo (LLA)": 26.2,
+     "Campero-Romano Norri (UCR-Cambia Tucumán)": 7.8,
+     "Manzur-Yedlin (Unión y Cambio)": 7.7,
+     "Correa-Arreguez (FIT)": 4.1
+    },
+    "url": "https://contextotucuman.com/nota/427493/jaldo-aventaja-por-24-puntos-a-catalan-para-gobernador-segun-una-encuesta-de-hugo-haime-el-ranking-de-imagen.html"
+   }
   }
  },
  "sources": [
