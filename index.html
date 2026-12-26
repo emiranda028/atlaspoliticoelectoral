@@ -5090,6 +5090,11 @@
   .next-card.is-brasil { background: linear-gradient(145deg, #0B4F34 0%, #0E6B45 55%, #13784E 100%); }
   .next-card.is-us { background: linear-gradient(145deg, #0B1B3F 0%, #1F3A70 55%, #8E2A2A 140%); }
   .next-card.is-es { background: linear-gradient(145deg, #3B0A0E 0%, #8A1A20 55%, #C99A1A 160%); }
+  .next-card.is-ar { background: linear-gradient(145deg, #0B1B3F 0%, #1D4E89 55%, #74ACDF 150%); }
+  .nc-agenda { list-style: none; margin: 10px 0 4px; padding: 0; display: grid; gap: 6px; }
+  .nc-agenda li { display: grid; grid-template-columns: 62px 1fr; gap: 10px; align-items: baseline; font-size: 14px; color: #E8ECF4; }
+  .nc-agenda li b { font: 700 12px var(--font-mono); text-transform: uppercase; color: #F6B40E; }
+  .nc-agenda li small { color: rgba(232,236,244,.7); margin-left: 4px; }
   .next-card-kicker {
     font-family: var(--font-sans);
     font-size: 11px;
@@ -8442,6 +8447,7 @@
         <div class="portada-search-hint" id="portada-search-hint" aria-live="polite"></div>
         <div class="portada-quick">
           <a class="quick-link is-special" href="#anio-2026" onclick="return window.__y26Go()"><span class="ql-icon">📅</span> 2026, el año electoral</a>
+          <a class="quick-link" href="#argentina" onclick="return window.__atlasGoTo('argentina')"><img class="flag-img ql-flag" src="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/4x3/ar.svg" alt="" crossorigin="anonymous"> Argentina 2027</a>
           <a class="quick-link" href="#espana" onclick="return window.__atlasGoTo('espana')"><img class="flag-img ql-flag" src="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/4x3/es.svg" alt="" crossorigin="anonymous"> Resultados España</a>
           <a class="quick-link is-games" href="#juegos" onclick="return window.__playGame()"><span class="ql-icon">🎮</span> Juegos <small class="ql-new">Nuevo</small></a>
           <a class="quick-link" href="#eeuu" onclick="return window.__atlasGoTo('eeuu')"><img class="flag-img ql-flag" src="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/4x3/us.svg" alt="" crossorigin="anonymous"> Resultados EE.UU.</a>
@@ -33690,9 +33696,34 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       <div class="next-card-sub">Dieron vuelta ${S.D.flips || 0} bancas del Senado y ${H.D.flips || 0} de la Cámara.</div>
       <a class="next-card-cta" href="#eeuu" onclick="return window.__atlasGoTo('eeuu')">Ver los resultados estado por estado <span aria-hidden="true">→</span></a>`;
   }
+  // Portada card for Argentina 2027 (featured: 'argentina')
+  function arNextCardHTML(ar) {
+    const n = ar.nacional || {}, today = startOfDay(new Date());
+    const up = Object.values(ar.provinces || {}).filter(p => p.date2027 && p.governorElection2027 !== false)
+      .map(p => ({ p, d: new Date(p.date2027 + 'T12:00:00') })).filter(x => x.d >= today).sort((a, b) => a.d - b.d);
+    const ro = arTrendCalc(n.pollSeries, 'ro'), ap = arTrendCalc(n.pollSeries, 'ap');
+    const mR = ro && ro.last['Javier Milei'], kR = ro && ro.last['Axel Kicillof'], apv = ap && ap.last.Aprueba;
+    const first = up[0];
+    const row = (lbl, v, col) => `<div class="nc-row"><span>${lbl} <small>balotaje</small></span><b>${fmtPct(v, 0)}</b><div class="nc-track"><div style="width:${Math.min(v, 100)}%;background:${col}"></div></div></div>`;
+    return `
+      <div class="next-card-kicker"><span class="live-dot" style="background:#74ACDF"></span>Argentina 2027 · sin PASO</div>
+      <div class="next-card-title">${flagOf('ARG')} Argentina elige presidente y gobernadores</div>
+      <div class="next-card-sub">La presidencial es el 24 de octubre de 2027. Antes votan las provincias que separaron su elección${first ? `: abre ${esc(first.p.name)} el ${first.d.getDate()} de ${MONTHS[first.d.getMonth()]}` : ''}.</div>
+      ${mR && kR ? `<div class="nc-res">${row('Milei', mR, '#7A4FB5')}${row('Kicillof', kR, '#4A90C8')}</div>
+      <div class="next-card-sub">Promedio ponderado de ${ro.last.n} encuestas${apv ? ` · aprobación de la gestión ${fmtPct(apv, 0)}` : ''}</div>` : ''}
+      ${up.length ? `<ul class="nc-agenda">${up.slice(0, 4).map(x => `<li><b>${x.d.getDate()} ${AR_MONTHS[x.d.getMonth()]}</b><span>${esc(x.p.name)}${x.p.dateStatus !== 'confirmada' ? '<small>(tentativa)</small>' : ''}</span></li>`).join('')}</ul>` : ''}
+      ${first ? `<div class="next-card-sub" style="margin-top:8px">Faltan para que vote ${esc(first.p.name)}:</div>` + countdownHTML(first.p.date2027 + 'T08:00:00-03:00', 'Hoy se vota') : ''}
+      <a class="next-card-cta" href="#argentina" onclick="return window.__atlasGoTo('argentina')">Abrir el especial Argentina 2027 <span aria-hidden="true">→</span></a>`;
+  }
   function renderNextCard() {
     const card = document.getElementById('next-card');
     if (!card) return;
+    if (live.data && live.data.featured === 'argentina' && live.argentina) {
+      card.className = 'next-card is-ar';
+      card.innerHTML = arNextCardHTML(live.argentina);
+      tickCountdowns();
+      return;
+    }
     if (live.data && live.data.featured === 'espana' && live.espana) {
       card.className = 'next-card is-es';
       card.innerHTML = esResHas() ? esResultsNextCardHTML(live.espana) : esNextCardHTML(live.espana);
