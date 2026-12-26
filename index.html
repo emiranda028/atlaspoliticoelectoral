@@ -6481,6 +6481,41 @@
     .tl-col { width: 160px; } .tl-cards { width: 148px; }
     .tl-nav { display: none; }
   }
+  /* ===== Especial Argentina: bandera flameando, hero compacto e índice ===== */
+  #esp-argentina .ar-hero { padding: 24px 28px 22px; margin-top: 18px; background: #0B2545; }
+  #esp-argentina .ar-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(8,24,52,.96) 0%, rgba(8,24,52,.9) 32%, rgba(8,24,52,.45) 60%, rgba(8,24,52,.25) 100%); }
+  .ar-flag { position: absolute; top: -18%; bottom: 2%; left: 34%; right: -6%; z-index: -2; display: flex; transform: rotate(-3deg); }
+  .ar-flag i { flex: 1 1 0; height: 100%; margin-right: -1px; animation: arWave 3.6s ease-in-out infinite; animation-delay: calc(var(--i) * -0.11s); }
+  @keyframes arWave { 0%, 100% { transform: translateY(-2.2%); filter: brightness(1); } 50% { transform: translateY(2.2%); filter: brightness(.82); } }
+  @media (prefers-reduced-motion: reduce) { .ar-flag i { animation: none; } }
+  #esp-argentina .ar-hero h2 { font-size: clamp(30px, 4vw, 46px); margin: 10px 0 8px; }
+  #esp-argentina .ar-hero .esp-hero-lede { font-size: 15px; line-height: 1.5; max-width: 64ch; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
+  #esp-argentina .ar-hero .esp-hero-lede.is-open { -webkit-line-clamp: unset; display: block; }
+  .ar-more { background: none; border: 0; padding: 0; margin-top: 4px; font: 600 13px var(--font-sans); color: #F6B40E; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+  #esp-argentina .ar-hero .esp-hero-dates { margin-top: 12px; }
+  #esp-argentina .ar-hero .esp-date-chip { padding: 6px 10px; font-size: 12px; }
+  #esp-argentina .ar-hero .esp-date-chip strong { font-size: 14px; }
+  #esp-argentina .ar-hero .faces-row, #esp-argentina .ar-hero .faces { margin-top: 10px; }
+  #esp-argentina .ar-hero .countdown-num { font-size: 30px; }
+  #esp-argentina .ar-hero .esp-hero-side { background: rgba(8,24,52,.62); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; padding: 12px 14px; backdrop-filter: blur(2px); }
+  #esp-argentina .ar-hero .countdown-cell { padding: 8px 4px; }
+  .ar-toc { margin: 14px 0 6px; }
+  .ar-toc-k { display: block; font: 700 11px var(--font-sans); letter-spacing: .12em; text-transform: uppercase; color: #2B6CB0; margin-bottom: 8px; }
+  .ar-toc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 8px; }
+  .ar-toc a { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #74ACDF; border-radius: 12px; padding: 10px 12px; transition: border-color .15s, box-shadow .15s, transform .15s; }
+  .ar-toc a:hover { border-color: #2B6CB0; box-shadow: 0 6px 16px rgba(11,22,40,.10); transform: translateY(-1px); }
+  .ar-toc-i { font-size: 22px; line-height: 1; }
+  .ar-toc a small { display: block; font: 700 10.5px var(--font-mono); color: #2B6CB0; }
+  .ar-toc a b { display: block; font-size: 14.5px; }
+  .ar-toc a em { display: block; font-style: normal; font-size: 12px; color: var(--muted); }
+  .ar-pills.is-hidden { display: none; }
+  @media (max-width: 760px) {
+    #esp-argentina .ar-hero { padding: 18px 16px; }
+    .ar-flag { left: 10%; right: -20%; }
+    #esp-argentina .ar-hero::before { background: linear-gradient(180deg, rgba(8,24,52,.9) 0%, rgba(8,24,52,.82) 55%, rgba(8,24,52,.55) 100%); }
+    .ar-toc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ar-toc a { padding: 8px 10px; gap: 8px; flex-direction: row; align-items: center; } .ar-toc-i { font-size: 18px; } .ar-toc a em { display: none; }
+  }
   /* ===== Portada reordenada: mapa arriba, lo demás debajo ===== */
   /* Hero más compacto para que el mapa entre en la primera pantalla */
   #portada > .portada-inner { padding-top: 22px; padding-bottom: 0; }
@@ -36522,6 +36557,14 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     </section>`;
   }
 
+  // Bandera argentina flameando (franjas en rodajas animadas; respeta prefers-reduced-motion)
+  function arFlagHTML() {
+    const rays = Array.from({ length: 32 }, (_, i) => { const a = i * Math.PI / 16, r1 = 5.2, r2 = i % 2 ? 8.6 : 10; return `<line x1="${(50 + r1 * Math.cos(a)).toFixed(1)}" y1="${(33 + r1 * Math.sin(a)).toFixed(1)}" x2="${(50 + r2 * Math.cos(a)).toFixed(1)}" y2="${(33 + r2 * Math.sin(a)).toFixed(1)}"/>`; }).join('');
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 66" preserveAspectRatio="none"><rect width="100" height="66" fill="#74ACDF"/><rect y="22" width="100" height="22" fill="#fff"/><g stroke="#F6B40E" stroke-width=".9" stroke-linecap="round">${rays}</g><circle cx="50" cy="33" r="4.6" fill="#F6B40E" stroke="#85340A" stroke-width=".4"/></svg>`;
+    const url = 'data:image/svg+xml,' + encodeURIComponent(svg);
+    const N = 36;
+    return `<div class="ar-flag" aria-hidden="true">${Array.from({ length: N }, (_, i) => `<i style="--i:${i};background-image:url('${url}');background-position:${(i / (N - 1) * 100).toFixed(2)}% 0;background-size:${N * 100}% 100%"></i>`).join('')}</div>`;
+  }
   async function renderArgentina() {
     const root = document.getElementById('esp-argentina');
     if (!root) return;
@@ -36536,12 +36579,12 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     const govCount = cal.length;
     root.innerHTML = `
       <section class="esp-hero ar-hero">
+        ${arFlagHTML()}
         <div class="esp-hero-grid">
           <div>
             <span class="esp-status"><span class="live-dot"></span>${esc(ph.label)}</span>
             <h2>Argentina <em>2027</em></h2>
-            <p class="esp-hero-lede">${esc(ar.lede || '')}</p>
-            ${facesRow('Los presidenciables', (n.candidates || []).filter(c => c.wiki && c.status !== 'inhabilitada').slice().sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0)).slice(0, 6).map(c => ({ name: c.name, role: c.party, wiki: c.wiki, color: leanColor(c.lean || 'other') })))}
+            <p class="esp-hero-lede" id="ar-lede">${esc(ar.lede || '')}</p><button type="button" class="ar-more" id="ar-more">Leer más</button>
             <div class="esp-hero-dates">
               ${gd ? `<div class="esp-date-chip">Presidenciales<strong>${fmtDateShort(gd)} 2027</strong></div>` : ''}
               <div class="esp-date-chip">Gobernaciones<strong>${govCount} de 24</strong></div>
@@ -36557,17 +36600,18 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
         </div>
       </section>
 
-      <nav class="esp-nav" aria-label="Secciones del especial">
-        <a href="#ar-sec-mapa">El mapa</a>
-        <a href="#ar-sec-cargos">Qué se elige</a>
-        <a href="#ar-sec-calendario">Calendario</a>
-        <a href="#ar-sec-candidatos">Candidatos</a>
-        ${(n.polls || []).length || n.pollSnapshot ? '<a href="#ar-sec-encuestas">Polaroid de encuestas</a>' : ''}
-        <a href="#ar-sec-congreso">Congreso</a>
-        <a href="#ar-sec-provincias">Las 24 provincias</a>
-        <a href="#ar-sec-economia">Economía</a>
-        <a href="#ar-sec-claves">Claves</a>
-      </nav>
+      ${(() => { const T = [
+          ['ar-sec-mapa', '🗺️', 'El mapa', 'Las 24 provincias y su ficha'],
+          ['ar-sec-cargos', '🗳️', 'Qué se elige', 'Presidente, Congreso y gobernaciones'],
+          ['ar-sec-calendario', '📅', 'Calendario', 'Todas las fechas de 2027'],
+          ['ar-sec-candidatos', '👥', 'Candidatos', 'Quiénes podrían competir'],
+          ...((n.polls || []).length || n.pollSnapshot ? [['ar-sec-encuestas', '📊', 'Encuestas', 'Promedios y la polaroid']] : []),
+          ['ar-sec-congreso', '🏛️', 'Congreso', 'Cómo están las cámaras'],
+          ['ar-sec-provincias', '📋', 'Las 24 provincias', 'Tabla comparada'],
+          ['ar-sec-economia', '📈', 'Economía', 'Inflación, empleo y pobreza'],
+          ['ar-sec-claves', '🔑', 'Claves', 'Lo que hay que saber']];
+        return `<nav class="ar-toc" aria-label="Qué hay en este especial"><span class="ar-toc-k">En este especial</span><div class="ar-toc-grid">${T.map(([id, ic, t, d], i) => `<a href="#${id}"><span class="ar-toc-i" aria-hidden="true">${ic}</span><span><small>${String(i + 1).padStart(2, '0')}</small><b>${t}</b><em>${d}</em></span></a>`).join('')}</div></nav>
+      <nav class="esp-nav ar-pills" aria-label="Secciones del especial">${T.map(([id, , t]) => `<a href="#${id}">${t}</a>`).join('')}</nav>`; })()}
 
       <section class="esp-sec" id="ar-sec-mapa">
         <div class="esp-sec-head"><span class="kicker">01 · El territorio</span><h3>Las 24 provincias, una por una</h3>
@@ -36637,7 +36681,11 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
         <p class="esp-sources" style="margin-top:18px"><strong>Fuentes:</strong> ${(ar.sources || []).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(' · ')}. Mapa: <a href="https://www.ign.gob.ar/" target="_blank" rel="noopener">Instituto Geográfico Nacional</a> vía georef-ar (datos.gob.ar).</p>
       </section>`;
 
-    root.querySelectorAll('.esp-nav a').forEach(a => a.addEventListener('click', ev => {
+    const lede = root.querySelector('#ar-lede'), more = root.querySelector('#ar-more');
+    if (lede && more) { if (lede.scrollHeight <= lede.clientHeight + 4) more.hidden = true; const tg = () => { const o = lede.classList.toggle('is-open'); more.textContent = o ? 'Leer menos' : 'Leer más'; }; more.addEventListener('click', tg); lede.addEventListener('click', tg); }
+    const toc = root.querySelector('.ar-toc'), pills = root.querySelector('.ar-pills');
+    if (toc && pills && 'IntersectionObserver' in window) { pills.classList.add('is-hidden'); new IntersectionObserver(es => es.forEach(e => pills.classList.toggle('is-hidden', e.isIntersecting || e.boundingClientRect.top > 0))).observe(toc); }
+    root.querySelectorAll('.esp-nav a, .ar-toc a').forEach(a => a.addEventListener('click', ev => {
       ev.preventDefault();
       const t = document.querySelector(a.getAttribute('href'));
       if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
