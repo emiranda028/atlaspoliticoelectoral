@@ -1,0 +1,603 @@
+{
+ "id": "neuquen-2027",
+ "title": "Neuquén 2027",
+ "updatedAt": "2026-12-26T12:00:00-03:00",
+ "lede": "Neuquén abre el calendario electoral de 2027: el domingo 14 de febrero elige gobernador y vice, renueva las 35 bancas de la Legislatura y vota intendentes y concejales en 13 municipios, separada de la elección nacional. Rolando Figueroa, que en 2023 terminó con más de 60 años de gobiernos del MPN, va por la reelección con Comunidad. Compiten seis fórmulas y, por primera vez desde 1962, el MPN no presenta candidato a gobernador; tampoco lo hacen el PJ ni La Libertad Avanza. Se gana por mayoría simple, sin segunda vuelta, con Boleta Única Electrónica y Ficha Limpia. Los datos de la oferta electoral son provisorios hasta la oficialización de la Justicia Electoral.",
+ "chips": [
+  {
+   "label": "Fórmulas",
+   "value": "6"
+  },
+  {
+   "label": "Diputados",
+   "value": "35 bancas"
+  },
+  {
+   "label": "Municipios",
+   "value": "13"
+  }
+ ],
+ "formulasNote": "Gana la fórmula más votada, sin segunda vuelta. Oferta inscripta al cierre del 12 de diciembre (provisorio hasta la oficialización de la Justicia Electoral).",
+ "date": "2027-02-14",
+ "decree": {
+  "number": "1860/2026",
+  "date": "2026-11-09",
+  "url": "https://www.anbariloche.com.ar/noticias/2026/11/10/122399-neuquen-ya-tiene-fecha-para-las-elecciones-de-2027-cuando-se-votara-y-que-cargos-se-elegiran",
+  "note": "Provisorio: publicado en edición especial del Boletín Oficial provincial del 9/11/2026, que no se pudo abrir; se cita la cobertura de prensa"
+ },
+ "electorate": {
+  "total": 613679,
+  "source": "Justicia Electoral de Neuquén, padrón provisorio (vía Diario Neuquino y NoticiasNQN, 11-12/12/2026)",
+  "note": "Provisorio: 607.604 argentinos y 6.075 extranjeros. El padrón definitivo se publica el 28/12/2026. Mesas y escuelas: se publican hasta el 29/1/2027"
+ },
+ "offices": [
+  {
+   "label": "Gobernador y vicegobernador",
+   "value": "1 fórmula, período 2027-2031"
+  },
+  {
+   "label": "Diputados provinciales",
+   "value": "35 titulares y 18 suplentes (renovación total)"
+  },
+  {
+   "label": "Municipios",
+   "value": "Intendentes y concejales en 13 municipios que adhirieron, entre ellos Neuquén capital (20 concejales), Cutral Co, Zapala, Centenario, San Martín de los Andes, Chos Malal y Senillosa"
+  },
+  {
+   "label": "Comisiones de fomento",
+   "value": "Presidentes y vocales; Villa Meliquina vota por primera vez"
+  },
+  {
+   "label": "Consejeros escolares",
+   "value": "Sí"
+  },
+  {
+   "label": "Consulta popular (capital)",
+   "value": "Sí o No a la enmienda de la Carta Orgánica que fija el Concejo Deliberante en 20 bancas"
+  },
+  {
+   "label": "No votan intendente el 14/2",
+   "value": "Plottier y Rincón de los Sauces (septiembre de 2027), Plaza Huincul y Villa La Angostura"
+  }
+ ],
+ "system": [
+  "Gobernador por mayoría simple, sin balotaje",
+  "Sin PASO ni internas abiertas",
+  "Boleta Única Electrónica",
+  "Diputados: distrito único, sistema D'Hondt con piso del 3%",
+  "Colectoras y listas espejo permitidas: Figueroa suma 11 opciones en la boleta y Sobisch 4",
+  "Ficha Limpia (Ley 3498): no pueden ser candidatos los condenados con sentencia confirmada en segunda instancia ni quienes aceptaron una probation",
+  "Paridad de género en las listas; votan desde los 16 años y los extranjeros empadronados"
+ ],
+ "calendar": [
+  {
+   "date": "2026-11-09",
+   "label": "Decreto 1860/2026 de convocatoria"
+  },
+  {
+   "date": "2026-11-16",
+   "label": "Padrón provisorio publicado en la web"
+  },
+  {
+   "date": "2026-12-04",
+   "label": "Vence el reconocimiento de alianzas"
+  },
+  {
+   "date": "2026-12-12",
+   "label": "Cierre de la presentación de candidaturas (36 agrupaciones)"
+  },
+  {
+   "date": "2026-12-16",
+   "label": "Comienza la campaña"
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Vence el plazo de impugnaciones; resoluciones de oficialización"
+  },
+  {
+   "date": "2026-12-28",
+   "label": "Padrón definitivo"
+  },
+  {
+   "date": "2026-12-31",
+   "label": "Se habilita la propaganda en vía pública, radio y TV"
+  },
+  {
+   "date": "2027-01-11",
+   "label": "Audiencia de pantalla de la boleta electrónica"
+  },
+  {
+   "date": "2027-01-15",
+   "label": "Vence el reconocimiento de partidos con listas ad referendum"
+  },
+  {
+   "date": "2027-01-29",
+   "label": "Publicación de mesas, lugares de votación y autoridades"
+  },
+  {
+   "date": "2027-02-14",
+   "label": "Elección y consulta popular en la capital"
+  },
+  {
+   "date": "2027-12-10",
+   "label": "Asumen las autoridades electas"
+  }
+ ],
+ "formulas": [
+  {
+   "governor": "Rolando Figueroa",
+   "vice": "Julieta Corroza",
+   "front": "Comunidad",
+   "support": "Frente Integrador Neuquino, Frente Grande, El Frente y la Participación Neuquina, PRO, Arriba Neuquén, Avanzar Neuquén, Unión Popular Neuquén, Primero Neuquén, Fuerza Neuquina y Federal, Nuevo Compromiso Neuquino",
+   "note": "Provisorio. Gobernador en ejercicio, va por la reelección; Corroza es senadora nacional",
+   "wiki": "Rolando_Figueroa"
+  },
+  {
+   "governor": "Jorge Omar Sobisch",
+   "vice": "Adolfo Fabián Vilouta",
+   "front": "Más por Neuquén",
+   "support": "Desarrollo Ciudadano, UCR, Partido Vecinal Renovador",
+   "note": "Provisorio. Exgobernador; la observación por Ficha Limpia alcanza a su lista de diputados, no a la fórmula",
+   "wiki": "Jorge_Sobisch"
+  },
+  {
+   "governor": "Pablo Todero",
+   "vice": "Silvia Sapag",
+   "front": "Partido Solidario (Neuquén Solidario / Nosotros Queremos Neuquén)",
+   "support": "",
+   "note": "Provisorio. Todero es diputado nacional; Sapag, exsenadora",
+   "wiki": null
+  },
+  {
+   "governor": "Francisco Sánchez",
+   "vice": "Leandro Elías Sfeir",
+   "front": "Cumplir",
+   "support": "",
+   "note": "Provisorio. Exsecretario de Culto de la Nación",
+   "wiki": "Francisco_Sánchez_(político_argentino)"
+  },
+  {
+   "governor": "Paula Sánchez",
+   "vice": "Leticia Mazzuca",
+   "front": "Movimiento Libres del Sur",
+   "support": "",
+   "note": "Provisorio",
+   "wiki": null
+  },
+  {
+   "governor": "Andrés Blanco",
+   "vice": "Mary Machado",
+   "front": "Frente de Izquierda y de Trabajadores-Unidad",
+   "support": "",
+   "note": "Provisorio",
+   "wiki": null
+  }
+ ],
+ "lists": [
+  {
+   "front": "Comunidad",
+   "head": "Luciana Ortiz Luna",
+   "note": "Provisorio. Siguen Gustavo Coatz, Beatriz Villalobos, Carlos Koopmann, Paloma Quiroz y Francisco Lepore"
+  },
+  {
+   "front": "Primero Neuquén (con Figueroa)",
+   "head": "Claudio Domínguez",
+   "note": "Provisorio. Siguen Claudia Argumero, Joaquín Eguía, Yamila Salas y Martín Carrupán"
+  },
+  {
+   "front": "Más por Neuquén",
+   "head": "Carlos Quintriqueo",
+   "note": "Provisorio. Lista no oficializada por la candidatura de Juan Carlos Levi (Ficha Limpia); apelada ante la Junta Electoral, sin fallo conocido al 26/12"
+  },
+  {
+   "front": "Neuquén Solidario",
+   "head": "Darío Martínez",
+   "note": "Provisorio"
+  },
+  {
+   "front": "La Libertad Avanza",
+   "head": "María Alejandra Durdos",
+   "note": "Provisorio. Sin fórmula a gobernador. Siguen Andrés Ros y Juliana Rojas"
+  }
+ ],
+ "capital": {
+  "mayor": "Mariano Gaido",
+  "candidates": [
+   {
+    "name": "María 'La Tana' Pasqualini",
+    "party": "Primero Neuquén (13 sellos, incluida Comunidad)",
+    "note": "Provisorio"
+   },
+   {
+    "name": "Juan Esteban Peláez",
+    "party": "UCR (con Más por Neuquén, Desarrollo Ciudadano, Partido Vecinal Renovador y Acción NQN)",
+    "note": "Provisorio"
+   },
+   {
+    "name": "David Pablo Schlereth",
+    "party": "La Libertad Avanza",
+    "note": "Provisorio"
+   },
+   {
+    "name": "Leandro López",
+    "party": "Arriba Neuquén (con el PRO)",
+    "note": "Provisorio"
+   },
+   {
+    "name": "Nicolás Martín Vaamonde",
+    "party": "Cumplir",
+    "note": "Provisorio"
+   },
+   {
+    "name": "Julián 'Mechón' Ocampo",
+    "party": "Frente de Izquierda-Unidad",
+    "note": "Provisorio"
+   },
+   {
+    "name": "Maximiliano Ariel Irrazábal",
+    "party": "MAS",
+    "note": "Provisorio"
+   },
+   {
+    "name": "Sergio Adrián Lardies",
+    "party": "Partido Solidario",
+    "note": "Provisorio"
+   }
+  ],
+  "note": "El intendente Mariano Gaido termina su segundo mandato y no es candidato. Se inscribieron 8 candidaturas (provisorio). La capital vota además una consulta por Sí o No para fijar el Concejo Deliberante en 20 bancas."
+ },
+ "municipal": [
+  {
+   "city": "Cutral Co",
+   "candidates": [
+    {
+     "name": "Ramón Rioseco",
+     "party": "El Frente y la Participación Neuquina (con Comunidad y Primero Neuquén; intendente)"
+    },
+    {
+     "name": "César Pérez",
+     "party": "Más por Neuquén"
+    },
+    {
+     "name": "Mario Jordán Díaz",
+     "party": "PRO (con Arriba Neuquén)"
+    },
+    {
+     "name": "Fernanda Guala",
+     "party": "La Libertad Avanza"
+    }
+   ],
+   "note": "Provisorio. Ocho candidatos en total"
+  },
+  {
+   "city": "Zapala",
+   "candidates": [
+    {
+     "name": "Diego Koopmann",
+     "party": "Comunidad"
+    },
+    {
+     "name": "Diego Villegas",
+     "party": "Primero Neuquén"
+    },
+    {
+     "name": "Ana María Mundano",
+     "party": "La Libertad Avanza"
+    }
+   ],
+   "note": "Provisorio. El intendente Carlos Koopmann no puede volver a presentarse"
+  },
+  {
+   "city": "Centenario",
+   "candidates": [
+    {
+     "name": "Esteban Cimolai",
+     "party": "Comunidad (intendente)"
+    },
+    {
+     "name": "Jorge Alberti",
+     "party": "Primero Neuquén"
+    },
+    {
+     "name": "Ernesto Novoa",
+     "party": "Avanzar (con el PRO)"
+    },
+    {
+     "name": "Darío Reyes",
+     "party": "La Libertad Avanza"
+    }
+   ],
+   "note": "Provisorio. Diez candidatos en total"
+  },
+  {
+   "city": "San Martín de los Andes",
+   "candidates": [
+    {
+     "name": "Max Knüll",
+     "party": "Comunidad"
+    }
+   ],
+   "note": "Provisorio. El intendente Carlos Saloniti no es candidato"
+  },
+  {
+   "city": "Plottier",
+   "candidates": [],
+   "note": "No elige intendente el 14/2: vota en septiembre de 2027"
+  }
+ ],
+ "results2023": {
+  "turnout": 76.2,
+  "electors": 546166,
+  "rows": [
+   {
+    "name": "Rolando Figueroa",
+    "party": "Comunidad y aliados (Neuquinizate)",
+    "pct": 35.6,
+    "pctValid": 36.94,
+    "votes": 148136
+   },
+   {
+    "name": "Marcos Koopmann",
+    "party": "MPN y aliados",
+    "pct": 33.15,
+    "pctValid": 34.4,
+    "votes": 137965
+   },
+   {
+    "name": "Ramón Rioseco",
+    "party": "Frente de Todos y aliados",
+    "pct": 12.68,
+    "pctValid": 13.15,
+    "votes": 52735
+   },
+   {
+    "name": "Carlos Eguía",
+    "party": "Cumplir",
+    "pct": 7.95,
+    "pctValid": 8.25,
+    "votes": 33095
+   },
+   {
+    "name": "Pablo Cervi",
+    "party": "Juntos por el Cambio",
+    "pct": 3.74,
+    "pctValid": 3.88,
+    "votes": 15571
+   },
+   {
+    "name": "Patricia Jure",
+    "party": "FIT",
+    "pct": 3.25,
+    "pctValid": 3.37,
+    "votes": 13513
+   }
+  ],
+  "source": "Dirección Nacional Electoral, informe Neuquén 2023 (escrutinio definitivo): https://www.argentina.gob.ar/sites/default/files/2023/06/neuquen_2023_-_elecciones_provinciales_0.pdf",
+  "note": "pct sobre votos emitidos (como publica la DINE); pctValid sobre votos afirmativos (401.015), cálculo propio"
+ },
+ "results2025": {
+  "rows": [
+   {
+    "party": "La Libertad Avanza",
+    "pct": 33.36
+   },
+   {
+    "party": "La Neuquinidad",
+    "pct": 31.55
+   },
+   {
+    "party": "Fuerza Patria",
+    "pct": 13.13
+   },
+   {
+    "party": "Fuerza Libertaria",
+    "pct": 7.19
+   },
+   {
+    "party": "Más por Neuquén",
+    "pct": 6.1
+   },
+   {
+    "party": "FIT-U",
+    "pct": 4.51
+   },
+   {
+    "party": "Desarrollo Ciudadano",
+    "pct": 2.14
+   }
+  ],
+  "source": "Conteo provisorio del 26/10/2025, vía Minuto Neuquén y Diario Jornada",
+  "note": "Provisorio: no se pudo abrir el escrutinio definitivo de la CNE. Bancas: LLA 2, La Neuquinidad 1"
+ },
+ "legislature": [
+  {
+   "bloc": "Movimiento Popular Neuquino",
+   "seats": 10
+  },
+  {
+   "bloc": "Comunidad",
+   "seats": 5
+  },
+  {
+   "bloc": "PRO-Nuevo Compromiso Neuquino",
+   "seats": 4
+  },
+  {
+   "bloc": "Democracia Neuquén",
+   "seats": 3
+  },
+  {
+   "bloc": "Unión por la Patria",
+   "seats": 3
+  },
+  {
+   "bloc": "Fuerza Libertaria",
+   "seats": 2
+  },
+  {
+   "bloc": "Arriba",
+   "seats": 1
+  },
+  {
+   "bloc": "Neuquén Federal",
+   "seats": 1
+  },
+  {
+   "bloc": "Avanzar",
+   "seats": 1
+  },
+  {
+   "bloc": "Cumplir",
+   "seats": 1
+  },
+  {
+   "bloc": "Juntos",
+   "seats": 1
+  },
+  {
+   "bloc": "Juntos por el Cambio NQN-UCR",
+   "seats": 1
+  },
+  {
+   "bloc": "MST-FITU",
+   "seats": 1
+  },
+  {
+   "bloc": "Partido Obrero-FITU",
+   "seats": 1
+  }
+ ],
+ "context": {
+  "population": 710814,
+  "poverty": "19,6% de las personas en Neuquén-Plottier, 1.er semestre 2026 (INDEC; CV 16,1%); indigencia 2,8%",
+  "unemployment": "5,4% en Neuquén-Plottier, 3.er trimestre 2026 (INDEC)",
+  "economy": "Provisorio: en octubre de 2026 Neuquén produjo 723.929 barriles diarios de petróleo (récord; 97,8% no convencional, Vaca Muerta) y 96,94 millones de m³ diarios de gas: el 75% del petróleo y el 73% del gas del país (Subsecretaría de Hidrocarburos de Neuquén, vía iProfesional y LMNeuquén)",
+  "governor": "Rolando Figueroa (desde el 10/12/2023)",
+  "vice": "Vacante desde el 19/12/2024: la Legislatura destituyó a Gloria Ruiz por 'inhabilidad moral' con 30 votos de 35; ejerce provisoriamente la vicepresidenta primera, Zulma Reina (provisorio)"
+ },
+ "polls": [
+  {
+   "pollster": "Pulso Patagónico",
+   "field": "2026-11-18/2026-11-24",
+   "n": 684,
+   "method": "CATI, muestra probabilística polietápica estratificada por localidad y sexo, ponderada por edad, género y localidad; no respuesta 62%",
+   "moe": 3.7,
+   "values": {
+    "Rolando Figueroa": 39,
+    "Indecisos / ninguno": 29
+   },
+   "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/30/362898-figueroa-lidera-la-intencion-de-voto-en-neuquen-y-aventaja-por-22-puntos-al-segundo",
+   "note": "La nota dice que Figueroa aventaja por 22 puntos al segundo sin nombrarlo; no informa quién la encargó"
+  }
+ ],
+ "keys": [
+  "Neuquén es la primera provincia en votar en 2027 y desdobló su elección de la nacional",
+  "Por primera vez desde 1962 el MPN no presenta candidato a gobernador; su conducción anunció que trabajará por la reelección de Figueroa",
+  "Tampoco presentan fórmula el PJ ni La Libertad Avanza, que solo compite por bancas e intendencias",
+  "El MPN, que hoy tiene 10 de las 35 bancas, no tendrá bloque en la Legislatura desde el 10/12/2027",
+  "Figueroa va por la reelección con 11 opciones en la boleta electrónica; Sobisch, gobernador en 1991-1995 y 1999-2007, vuelve a competir con 4",
+  "Primera aplicación de Ficha Limpia (Ley 3498): la lista de diputados de Más por Neuquén no se oficializó por una probation de Juan Carlos Levi y está en apelación",
+  "El padrón provisorio tiene 613.679 electores, más de 67.000 más que en 2023",
+  "La vicegobernación está vacante desde la destitución de Gloria Ruiz, el 19/12/2024",
+  "La capital vota además una consulta popular para fijar el Concejo Deliberante en 20 bancas",
+  "En 2023 Figueroa ganó por 2,45 puntos (35,60% contra 33,15%) y terminó con más de 60 años de gobiernos del MPN"
+ ],
+ "flag": {
+  "law": "Ley provincial 1817 (31/10/1989); su uso lo regula la Ley 2855 (2013)",
+  "description": "Tres franjas verticales iguales: celeste, blanca y celeste. En el centro de la franja blanca, un disco azul con el volcán Lanín y un pehuén delante, rodeado por ramas de laurel unidas abajo por una estrella federal, y 16 estrellas amarillas en semicírculo, una por cada departamento. Diseño de Mario Aldo Mástice (provisorio: descripción según el texto de la ley reproducido por FOTW y la prensa local)",
+  "svgUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bandera_de_la_Provincia_del_Neuquen.svg",
+  "license": "CC BY 4.0 (Wikimedia Commons; vector de Lu1g1-ktupq, diseño de Aldo Mástice; plantilla Insignia). No es dominio público: requiere atribución",
+  "url": "icons/flags/neuquen.svg",
+  "credit": "Bandera de la Provincia del Neuquén (Ley 1817, 1989; diseño de Mario Aldo Mástice). Archivo vectorial: Lu1g1-ktupq, Wikimedia Commons, CC BY 4.0."
+ },
+ "sources": [
+  {
+   "label": "DINE: Neuquén 2023, elecciones provinciales (escrutinio definitivo)",
+   "url": "https://www.argentina.gob.ar/sites/default/files/2023/06/neuquen_2023_-_elecciones_provinciales_0.pdf"
+  },
+  {
+   "label": "Legislatura del Neuquén: representantes por bloque (26/12/2026)",
+   "url": "https://www.legislaturaneuquen.gob.ar/Representantes.aspx"
+  },
+  {
+   "label": "INDEC: pobreza, 1.er semestre 2026",
+   "url": "https://www.indec.gob.ar/uploads/informesdeprensa/eph_pobreza_09_2670733F4C4D.pdf"
+  },
+  {
+   "label": "INDEC: mercado de trabajo, 3.er trimestre 2026",
+   "url": "https://www.indec.gob.ar/uploads/informesdeprensa/mercado_trabajo_eph_3trim26391DC18BAC.pdf"
+  },
+  {
+   "label": "ANBariloche (10/11/2026): Decreto 1860/2026",
+   "url": "https://www.anbariloche.com.ar/noticias/2026/11/10/122399-neuquen-ya-tiene-fecha-para-las-elecciones-de-2027-cuando-se-votara-y-que-cargos-se-elegiran"
+  },
+  {
+   "label": "LMNeuquén (12/11/2026): cronograma electoral",
+   "url": "https://www.lmneuquen.com/neuquen/hasta-cuando-hay-tiempo-presentar-los-candidatos-y-cuando-arranca-la-campana-el-cronograma-las-elecciones-2027-n1260874"
+  },
+  {
+   "label": "Infobae (4/12/2026): calendario, qué se vota y padrón",
+   "url": "https://www.infobae.com/politica/2026/12/04/calendario-electoral-2027-cuando-se-vota-en-neuquen-y-como-consultar-el-padron/"
+  },
+  {
+   "label": "Diario Neuquino: padrón de 613.679 electores",
+   "url": "https://diarioneuquino.com.ar/elecciones-2027-en-neuquen-habilitaron-el-padron-para-613-679-votantes-y-hay-plazo-hasta-el-11-de-diciembre-para-reclamar/"
+  },
+  {
+   "label": "Diario Neuquino (12/12/2026): seis fórmulas y ocho candidatos en la capital",
+   "url": "https://diarioneuquino.com.ar/neuquen-cerro-la-inscripcion-de-candidatos-seis-formulas-para-la-gobernacion-y-ocho-postulantes-para-la-capital/"
+  },
+  {
+   "label": "Río Negro (13/12/2026): las seis fórmulas",
+   "url": "https://www.rionegro.com.ar/politica/elecciones-2027-en-neuquen-quienes-componen-las-seis-formulas-a-gobernador-confirmadas-para-el-14-de-febrero-4835255/"
+  },
+  {
+   "label": "Río Negro (22/12/2026): oficialización y causales",
+   "url": "https://www.rionegro.com.ar/politica/vence-el-plazo-para-la-oficializacion-de-listas-en-neuquen-que-puede-invalidar-una-candidatura-4844200/"
+  },
+  {
+   "label": "Letra P (14/12/2026): la Legislatura que viene",
+   "url": "https://www.letrap.com.ar/politica/la-legislatura-que-viene-neuquen-el-cierre-listas-anticipa-un-cambio-historico-el-mpn-ni-el-pj-n5428974"
+  },
+  {
+   "label": "LMNeuquén: Ficha Limpia y la lista de Quintriqueo",
+   "url": "https://www.lmneuquen.com/neuquen/por-una-probation-levi-la-ley-ficha-limpia-impidio-oficializar-la-lista-carlos-quintriqueo-diputados-n1265878"
+  },
+  {
+   "label": "Agencia NOVA (26/12/2026): estado de la campaña",
+   "url": "https://www.agencianova.com/interior-del-pais/2026/12/26/177073/el-deseo-de-navidad-los-candidatos-brindaron-pensando-en-el-sillon-de-gobernador-en-neuquen/"
+  },
+  {
+   "label": "Letra P (5/11/2026): enmienda de 20 bancas en la capital",
+   "url": "https://www.letrap.com.ar/el-congelamiento-bancas-la-ciudad-neuquen-se-mete-lleno-la-campana-2027-n5428009"
+  },
+  {
+   "label": "NoticiasNQN (12/12/2026): candidatos de La Libertad Avanza",
+   "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/12/364423-elecciones-2027-en-neuquen-estos-son-los-candidatos-de-la-libertad-avanza-en-neuquen"
+  },
+  {
+   "label": "NoticiasNQN (30/11/2026): encuesta Pulso Patagónico",
+   "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/30/362898-figueroa-lidera-la-intencion-de-voto-en-neuquen-y-aventaja-por-22-puntos-al-segundo"
+  },
+  {
+   "label": "Minuto Neuquén (27/10/2025): diputados nacionales 2025",
+   "url": "https://www.minutoneuquen.com/neuquen/2025/10/27/la-libertad-avanza-se-impuso-en-neuquen-logro-dos-bancas-en-el-senado-dos-en-diputados-399445.html"
+  },
+  {
+   "label": "C5N (19/12/2024): destitución de Gloria Ruiz",
+   "url": "https://www.c5n.com/politica/destituyeron-gloria-ruiz-la-vicegobernacion-neuquen-n184970"
+  },
+  {
+   "label": "iProfesional: producción de octubre de 2026",
+   "url": "https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723-929-barriles-de-crudo-al-dia"
+  },
+  {
+   "label": "FOTW: bandera de Neuquén y texto de la Ley 1817",
+   "url": "https://fotw.info/FLAGS/ar-q.html"
+  },
+  {
+   "label": "Wikimedia Commons: Bandera de la Provincia del Neuquen.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_del_Neuquen.svg"
+  }
+ ]
+}

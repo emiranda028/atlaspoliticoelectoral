@@ -6525,6 +6525,76 @@
     .ar-toc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .ar-toc a { padding: 8px 10px; gap: 8px; flex-direction: row; align-items: center; } .ar-toc-i { font-size: 18px; } .ar-toc a em { display: none; }
   }
+  /* ===== Especial provincial Neuquén ===== */
+  #esp-neuquen .esp-sec-head .kicker, #esp-neuquen .ar-toc-k, #esp-neuquen .ar-toc a small { color: #1D4E89; }
+  #esp-neuquen .ar-hero, .nq-hero { padding: 24px 28px 22px; margin-top: 18px; background: #0B2545; }
+  #esp-neuquen .ar-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(8,24,52,.96) 0%, rgba(8,24,52,.88) 34%, rgba(8,24,52,.42) 62%, rgba(8,24,52,.22) 100%); }
+  #esp-neuquen .ar-hero h2 { font-size: clamp(30px, 4vw, 46px); margin: 10px 0 8px; }
+  #esp-neuquen .ar-hero h2 em { color: #F6B40E; }
+  #esp-neuquen .ar-hero .esp-hero-lede { font-size: 15px; line-height: 1.5; max-width: 64ch; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
+  #esp-neuquen .ar-hero .esp-hero-lede.is-open { -webkit-line-clamp: unset; display: block; }
+  #esp-neuquen .ar-hero .esp-hero-side { background: rgba(8,24,52,.62); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; padding: 12px 14px; }
+  #esp-neuquen .ar-hero .countdown-num { font-size: 30px; }
+  #esp-neuquen .ar-hero .esp-date-chip { padding: 6px 10px; font-size: 12px; } #esp-neuquen .ar-hero .esp-date-chip strong { font-size: 14px; }
+  #esp-neuquen .esp-nav a:hover { border-color: #1D4E89; color: #1D4E89; }
+  .ar-flag.is-nqn { top: -34%; bottom: 14%; }
+  .nq-back { display: inline-block; margin: 0 10px 8px 0; font: 600 12.5px var(--font-sans); color: #F6B40E; text-decoration: none; }
+  .nq-back:hover { text-decoration: underline; }
+  .nq-forms { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .nq-form { display: flex; gap: 12px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #1D4E89; border-radius: 12px; padding: 12px 14px; }
+  .nq-form b { display: block; font-size: 15px; color: var(--ink); }
+  .nq-form span { display: block; font-size: 13px; color: var(--ink-soft); }
+  .nq-form em { display: block; font-style: normal; font-size: 13px; font-weight: 600; color: #1D4E89; margin-top: 2px; }
+  .nq-form small { display: block; font-size: 12px; color: var(--ink-soft); margin-top: 4px; line-height: 1.4; }
+  .nq-forms.is-small { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+  .nq-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .nq-ul { margin: 6px 0 0 18px; padding: 0; font-size: 14px; line-height: 1.5; color: var(--ink-soft); } .nq-ul li { margin: 3px 0; } .nq-ul b { color: var(--ink); }
+  .nq-list { margin: 6px 0 0 18px; padding: 0; font-size: 14px; color: var(--ink-soft); line-height: 1.5; }
+  .nq-seats { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13.5px; color: var(--ink-soft); margin-top: 6px; } .nq-seats b { color: var(--ink); font-size: 16px; }
+  .nq-keys { margin: 0 0 10px 20px; padding: 0; font-size: 15px; line-height: 1.55; color: var(--ink-soft); } .nq-keys li { margin: 6px 0; }
+  .ar-prov-specials { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+  .ar-ps { display: block; width: 100%; text-align: left; font: inherit; cursor: pointer; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; position: relative; overflow: hidden; }
+  .ar-ps.is-on { border-color: #1D4E89; box-shadow: 0 6px 18px rgba(11,22,40,.10); }
+  .ar-ps.is-on:hover { transform: translateY(-1px); }
+  .ar-ps small { display: block; font: 700 11px var(--font-mono); text-transform: uppercase; color: #2B6CB0; }
+  .ar-ps b { display: block; font-size: 17px; margin: 2px 0; color: var(--ink); }
+  .ar-ps span { display: block; font-size: 12.5px; color: var(--muted); }
+  .ar-ps em { display: inline-block; margin-top: 8px; font-style: normal; font: 600 12.5px var(--font-sans); color: #1D4E89; }
+  .ar-ps:not(.is-on) em { color: var(--muted); }
+  @media (max-width: 760px) { #esp-neuquen .ar-hero { padding: 18px 16px; } #esp-neuquen .ar-hero::before { background: linear-gradient(180deg, rgba(8,24,52,.9) 0%, rgba(8,24,52,.82) 55%, rgba(8,24,52,.55) 100%); } }
+  /* ===== Ficha provincial: gobernador y oficialismo vs. oposición ===== */
+  .ar-ph .face-img { width: 58px; height: 58px; font-size: 19px; border-width: 3px; box-shadow: 0 4px 10px rgba(11,22,40,.18); }
+  .ar-ph.is-lg .face-img { width: 92px; height: 92px; font-size: 30px; border-width: 4px; }
+  .ar-gov2 { display: flex; gap: 16px; align-items: center; margin: 10px 0 8px; padding: 14px; border-radius: 16px; background: linear-gradient(120deg, color-mix(in srgb, var(--c) 14%, var(--surface)), var(--surface)); border: 1px solid var(--line); }
+  .ar-gov2-t small { display: block; font: 700 11px var(--font-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .ar-gov2-t b { display: block; font: 700 22px/1.15 var(--font-serif); color: var(--ink); margin: 2px 0; }
+  .ar-gov2-t > span { display: block; font-size: 13.5px; color: var(--ink-soft); }
+  .ar-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .ar-chip { display: inline-flex; align-items: center; gap: 5px; font: 600 11.5px var(--font-sans); padding: 3px 9px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); color: var(--ink-soft); }
+  .ar-chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+  .ar-chip.is-rel { background: #EEF4FB; border-color: #C9DAEE; color: #1D4E89; }
+  .ar-chip.is-lla { background: #F2ECFA; border-color: #D9C9EE; color: #5B3A8E; }
+  .ar-chip.is-prov { background: transparent; border-style: dashed; color: var(--muted); font-weight: 500; }
+  .ar-chip.st-confirmado, .ar-chip.st-inscripta { background: #E7F4EC; border-color: #BFE0CB; color: #17663A; }
+  .ar-chip.st-precandidato { background: #FFF4DC; border-color: #F1DAA2; color: #8A5A00; }
+  .ar-chip.st-posible { background: var(--bg); color: var(--ink-soft); }
+  .ar-vs-wrap { margin: 10px 0 12px; }
+  .ar-vs { display: grid; grid-template-columns: minmax(0, 1fr) 34px minmax(0, 1fr); gap: 8px; align-items: start; margin-top: 8px; }
+  .ar-vs-col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .ar-vs-h { display: flex; justify-content: space-between; align-items: center; font: 700 11.5px var(--font-sans); letter-spacing: .08em; text-transform: uppercase; padding: 0 2px 4px; border-bottom: 3px solid var(--line-strong); color: var(--ink-soft); }
+  .ar-vs-col.is-ofi .ar-vs-h { border-color: #1D4E89; color: #1D4E89; } .ar-vs-col.is-opo .ar-vs-h { border-color: #C44A3A; color: #A33A2C; }
+  .ar-vs-h small { font: 700 12px var(--font-mono); }
+  .ar-vs-badge { align-self: center; justify-self: center; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #fff; font: 800 13px var(--font-serif); font-style: italic; margin-top: 40px; }
+  .ar-cand { display: flex; gap: 10px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+  .ar-cand-t { min-width: 0; }
+  .ar-cand-t b { display: block; font-size: 14.5px; line-height: 1.2; color: var(--ink); }
+  .ar-cand-t > span { display: block; font-size: 12.5px; color: var(--ink-soft); margin-top: 1px; }
+  .ar-cand-n { margin: 6px 0 0; font-size: 12px; line-height: 1.4; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
+  .ar-cand-n.is-open { -webkit-line-clamp: unset; display: block; }
+  @media (max-width: 560px) {
+    .ar-vs { grid-template-columns: 1fr; } .ar-vs-badge { margin: 0 auto; }
+    .ar-ph.is-lg .face-img { width: 76px; height: 76px; } .ar-gov2-t b { font-size: 19px; }
+  }
   /* ===== Portada reordenada: mapa arriba, lo demás debajo ===== */
   /* Hero más compacto para que el mapa entre en la primera pantalla */
   #portada > .portada-inner { padding-top: 22px; padding-bottom: 0; }
@@ -8903,6 +8973,9 @@
   </div>
   <div class="atlas-view" data-view="argentina">
     <div class="esp" id="esp-argentina"><div class="esp-loading">Cargando especial…</div></div>
+  </div>
+  <div class="atlas-view" data-view="neuquen">
+    <div class="esp" id="esp-neuquen"><div class="esp-loading">Cargando especial…</div></div>
   </div>
   <div class="atlas-view" data-view="espana">
     <div class="esp" id="esp-espana"><div class="esp-loading">Cargando especial…</div></div>
@@ -32857,7 +32930,7 @@ function renderElectionsTimeline() {  const today = new Date();
   // Also marks the corresponding nav link as active.
   // ============ SPA ROUTER ============
   // Maps nav hrefs (#nav-map, #nav-calendar, …) and view ids to canonical views.
-  const VIEW_IDS = ['inicio', 'mapa', 'elecciones', 'analisis', 'cambio', 'metodologia', 'especiales', 'brasil', 'eeuu', 'israel', 'espana', 'argentina', 'juegos'];
+  const VIEW_IDS = ['inicio', 'mapa', 'elecciones', 'analisis', 'cambio', 'metodologia', 'especiales', 'brasil', 'eeuu', 'israel', 'espana', 'argentina', 'neuquen', 'juegos'];
   const NAV_TO_VIEW = {
     'nav-map': 'mapa',            // the map lives on the home view; #mapa shows it alone, on top
     'nav-calendar': 'elecciones',
@@ -32888,7 +32961,7 @@ function renderElectionsTimeline() {  const today = new Date();
     // Highlight the active nav link
     document.querySelectorAll('.topic-nav-link').forEach(l => {
       const href = (l.getAttribute('href') || '').replace('#', '');
-      l.classList.toggle('is-active', mapPage ? href === 'nav-map' : (NAV_TO_VIEW[href] === view || href === view || (href === 'especiales' && ['brasil', 'eeuu', 'israel'].includes(view))));
+      l.classList.toggle('is-active', mapPage ? href === 'nav-map' : (NAV_TO_VIEW[href] === view || href === view || (href === 'especiales' && ['brasil', 'eeuu', 'israel'].includes(view)) || (href === 'argentina' && view === 'neuquen')));
     });
 
     // On the map view the filters live inside the map (left panel)
@@ -36384,6 +36457,45 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       ${c.name ? `<p><b>${esc(c.name)}:</b> ${c.mayor ? 'intendente ' + esc(c.mayor) + (c.party ? ' (' + esc(c.party) + ')' : '') : ''}${c.reelection ? ' · ' + esc(c.reelection) : ''}</p>` : ''}
       ${(c.candidates || []).length ? `<ul>${c.candidates.map(x => `<li><b>${esc(x.name)}</b>${x.party ? ' · ' + esc(x.party) : ''}${x.note ? ' <span class="muted">(' + esc(x.note) + ')</span>' : ''}</li>`).join('')}</ul>` : ''}</div>`;
   }
+  function arPhoto(name, wiki, color, size) {
+    const w = wiki ? String(wiki).replace(/^en:/, '') : ''; // solo artículos verificados: evita fotos de homónimos
+    return `<div class="ar-ph ${size === 'lg' ? 'is-lg' : ''}"><div class="face-img" data-wiki="${esc(w)}" style="--c:${color}"><span>${esc(initialsOf(name || '?'))}</span></div></div>`;
+  }
+  const AR_STATUS = [[/^Fórmula inscripta|^Inscript/i, 'Inscripta'], [/^Candidat[oa] confirmad|^Confirmó|^Candidat[oa] proclamad|^Candidat[oa] anunciad|^Candidat[oa] a la reelección|^Anunció que busca|^Va por la reelección|^Busca la reelección/i, 'Confirmado'], [/^Precandidat/i, 'Precandidato'], [/^Posible/i, 'Posible']];
+  function arCandStatus(note) {
+    const n = String(note || '');
+    for (const [re, lbl] of AR_STATUS) if (re.test(n)) return lbl;
+    return '';
+  }
+  function arSideOf(c, g) {
+    if (c.side) return c.side === 'oficialismo' ? 'ofi' : 'opo';
+    const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const last = norm(g.name).split(' ').pop();
+    if (last && norm(c.name).includes(last)) return 'ofi';
+    const stop = new Set(['partido', 'frente', 'alianza', 'con', 'por', 'de', 'la', 'el', 'los', 'y', 'ex', 'en', 'del', 'aliado', 'lla', 'sector', 'posible']);
+    const tok = t => norm(t).split(/[^a-z0-9]+/).filter(x => x.length >= 2 && !stop.has(x));
+    const gt = new Set(tok(g.party)), ct = tok(c.party);
+    return ct.some(x => gt.has(x)) ? 'ofi' : 'opo';
+  }
+  function arCandsHTML(p, iso) {
+    const cs = p.candidates || [];
+    if (!cs.length) return p.candidatesNote ? `<p class="muted" style="font-size:12.5px">${esc(p.candidatesNote)}</p>` : '';
+    const g = p.governor || {};
+    const card = c => {
+      const st = arCandStatus(c.note), lla = /libertad avanza|\bLLA\b/i.test(c.party || '');
+      let rest = String(c.note || '').replace(/^[^:]{0,40}:\s*/, ''); rest = rest.charAt(0).toUpperCase() + rest.slice(1);
+      const side = arSideOf(c, g);
+      const col = side === 'ofi' ? leanColor(g.lean || 'other') : lla ? '#7A4FB5' : '#8A99B4';
+      return `<div class="ar-cand">${arPhoto(c.name, c.wiki, col)}<div class="ar-cand-t"><b>${esc(c.name)}</b><span>${esc(c.party || '')}</span>
+        <div class="ar-chips">${st ? `<span class="ar-chip is-st st-${st.toLowerCase()}">${st}</span>` : ''}${lla ? '<span class="ar-chip is-lla">Partido del Gobierno nacional</span>' : ''}${/provisorio/i.test(c.note || '') ? '<span class="ar-chip is-prov">provisorio</span>' : ''}</div>
+        ${rest ? `<p class="ar-cand-n">${esc(rest.replace(/\s*Provisorio\.?\s*$/i, ''))}</p>` : ''}</div></div>`;
+    };
+    const ofi = cs.filter(c => arSideOf(c, g) === 'ofi'), opo = cs.filter(c => arSideOf(c, g) !== 'ofi');
+    const col = (t, arr, cls) => `<div class="ar-vs-col ${cls}"><div class="ar-vs-h">${t}<small>${arr.length}</small></div>${arr.length ? arr.map(card).join('') : '<p class="muted" style="font-size:12.5px;margin:6px 0">Sin candidatura confirmada.</p>'}</div>`;
+    return `<div class="ar-vs-wrap"><div class="ar-sub"><b>${iso === 'C' ? 'La pelea por la Jefatura de Gobierno' : 'La pelea por la gobernación'}</b></div>
+      <div class="ar-vs">${col('Oficialismo provincial', ofi, 'is-ofi')}<div class="ar-vs-badge" aria-hidden="true">vs</div>${col('Oposición', opo, 'is-opo')}</div>
+      ${p.candidatesNote ? `<p class="muted" style="font-size:12.5px;margin:8px 0 0">${esc(p.candidatesNote)}</p>` : ''}</div>`;
+  }
   function arCardHTML(iso) {
     const p = arProv(iso);
     if (!p.name) return '<p class="muted">Tocá una provincia en el mapa.</p>';
@@ -36392,13 +36504,16 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     return `
       <div class="ar-kick">${iso === 'C' ? 'Ciudad Autónoma' : 'Provincia'}${p.capital ? ' · capital: ' + esc(p.capital) : ''}</div>
       <h4>${esc(p.name)}</h4>
+      ${AR_PROV_SPECIALS[iso] ? `<a class="next-card-cta" style="margin:6px 0 8px" href="#${AR_PROV_SPECIALS[iso]}" onclick="return window.__atlasGoTo('${AR_PROV_SPECIALS[iso]}')">Abrir el especial de ${esc(p.name)} <span aria-hidden="true">→</span></a>` : ''}
       <span class="ar-date-pill ${st === 3 ? 'is-tent' : st === 4 ? 'is-none' : ''}">${p.governorElection2027 === false ? 'No elige gobernador en 2027' : (iso === 'C' ? 'Jefatura de Gobierno' : 'Gobernador') + ': ' + arDateTxt(p)}</span>
-      <div class="ar-gov">${faceHTML({ name: g.name || '—', wiki: g.wiki, color: leanColor(g.lean || 'other') }, 'sm')}
-        <div><div class="muted" style="font-size:12px">Gobierna</div><b>${esc(g.name || '—')}</b><div class="muted" style="font-size:13px">${esc(g.party || '')}${g.since ? ' · desde ' + esc(String(g.since).slice(0, 4)) : ''}</div></div></div>
+      <div class="ar-gov2" style="--c:${leanColor(g.lean || 'other')}">
+        ${arPhoto(g.name, g.wiki, leanColor(g.lean || 'other'), 'lg')}
+        <div class="ar-gov2-t"><small>Gobierna${g.since ? ' desde ' + esc(String(g.since).slice(0, 4)) : ''}</small><b>${esc(g.name || '—')}</b><span>${esc(g.party || '')}</span>
+          <div class="ar-chips"><span class="ar-chip" style="--c:${leanColor(g.lean || 'other')}"><i></i>${esc((IDEOLOGIES[g.lean] || IDEOLOGIES.other).label)}</span>${g.relation ? `<span class="ar-chip is-rel">${esc(g.relation)}</span>` : ''}</div></div></div>
       ${g.note ? `<p style="font-size:13px;margin:4px 0;color:var(--ink-soft)">${esc(g.note)}</p>` : ''}
       ${p.reelection || p.incumbentRunning ? `<p style="font-size:13.5px;margin:4px 0"><b>Reelección:</b> ${esc(p.reelection || '')}${p.incumbentRunning ? ` · ¿se presenta? ${esc(p.incumbentRunning)}` : ''}</p>` : ''}
       ${p.summary ? `<p style="font-size:14px;line-height:1.55;color:var(--ink-soft)">${esc(p.summary)}</p>` : ''}
-      ${(p.candidates || []).length ? `<div class="ar-sub"><b>${iso === 'C' ? 'Candidatos a jefe de Gobierno' : 'Candidatos a gobernador'}</b></div><div class="el-cands" style="margin:6px 0 8px">${p.candidates.slice(0, 8).map(c => `<div class="el-cand"><b>${esc(c.name)}</b>${c.party ? `<span>${esc(c.party)}</span>` : ''}${c.note ? `<small>${esc(c.note)}</small>` : ''}</div>`).join('')}</div>${p.candidatesNote ? `<p class="muted" style="font-size:12.5px;margin:0 0 8px">${esc(p.candidatesNote)}</p>` : ''}` : ''}
+      ${arCandsHTML(p, iso)}
       ${p.poll && p.poll.values ? arPollHTML(p.poll) : ''}
       <div class="ar-facts">
         <div><span>Población</span><b>${p.population ? fmtM(p.population, 2) : '—'}</b></div>
@@ -36424,7 +36539,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     el.innerHTML = arMapSVG();
     try { arLayoutLabels(el.querySelector('svg')); } catch (e) {}
     if (lg) lg.innerHTML = arLegendHTML();
-    if (card) { card.innerHTML = arCardHTML(live.arSel); activateFaces(card); }
+    if (card) { card.innerHTML = arCardHTML(live.arSel); activateFaces(card); card.querySelectorAll('.ar-cand-n').forEach(n => n.addEventListener('click', () => n.classList.toggle('is-open'))); }
     el.querySelectorAll('[data-ar]').forEach(pth => pth.addEventListener('click', () => { live.arSel = pth.getAttribute('data-ar'); renderArMap(); if (window.innerWidth < 900 && card) card.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
   }
   function renderArTable() {
@@ -36625,12 +36740,116 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   }
 
   // Bandera argentina flameando (franjas en rodajas animadas; respeta prefers-reduced-motion)
+  function wavingFlagHTML(svg, cls, src) {
+    const url = src || ('data:image/svg+xml,' + encodeURIComponent(svg)), N = 36;
+    return `<div class="ar-flag ${cls || ''}" aria-hidden="true">${Array.from({ length: N }, (_, i) => `<i style="--i:${i};background-image:url('${url}');background-position:${(i / (N - 1) * 100).toFixed(2)}% 0;background-size:${N * 100}% 100%"></i>`).join('')}</div>`;
+  }
   function arFlagHTML() {
     const rays = Array.from({ length: 32 }, (_, i) => { const a = i * Math.PI / 16, r1 = 5.2, r2 = i % 2 ? 8.6 : 10; return `<line x1="${(50 + r1 * Math.cos(a)).toFixed(1)}" y1="${(33 + r1 * Math.sin(a)).toFixed(1)}" x2="${(50 + r2 * Math.cos(a)).toFixed(1)}" y2="${(33 + r2 * Math.sin(a)).toFixed(1)}"/>`; }).join('');
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 66" preserveAspectRatio="none"><rect width="100" height="66" fill="#74ACDF"/><rect y="22" width="100" height="22" fill="#fff"/><g stroke="#F6B40E" stroke-width=".9" stroke-linecap="round">${rays}</g><circle cx="50" cy="33" r="4.6" fill="#F6B40E" stroke="#85340A" stroke-width=".4"/></svg>`;
     const url = 'data:image/svg+xml,' + encodeURIComponent(svg);
     const N = 36;
     return `<div class="ar-flag" aria-hidden="true">${Array.from({ length: N }, (_, i) => `<i style="--i:${i};background-image:url('${url}');background-position:${(i / (N - 1) * 100).toFixed(2)}% 0;background-size:${N * 100}% 100%"></i>`).join('')}</div>`;
+  }
+  /* ===================== ESPECIAL PROVINCIAL: NEUQUÉN 2027 =====================
+     Datos: data/especiales/neuquen-2027.json (se carga al abrir la vista). */
+  const NEUQUEN_URL = 'data/especiales/neuquen-2027.json';
+  const AR_PROV_SPECIALS = { Q: 'neuquen' };
+  async function renderNeuquen() {
+    const root = document.getElementById('esp-neuquen');
+    if (!root) return;
+    if (!live.nqn) { try { live.nqn = await fetchJSON(NEUQUEN_URL); } catch (e) { root.innerHTML = '<div class="esp-loading">No se pudieron cargar los datos del especial.</div>'; return; } }
+    const q = live.nqn, d = new Date(q.date + 'T12:00:00');
+    const today = startOfDay(new Date());
+    const bars = (rows, key, lbl, col) => { const mx = Math.max(...rows.map(r => r.pct || 0), 1); return rows.map(r => `<div class="pbar"><div class="pbar-top"><span>${esc(lbl(r))}</span><b>${fmtPct(r.pct, 1)}${r.votes ? ` <small class="muted">${fmtInt(r.votes)} votos</small>` : ''}</b></div><div class="pbar-track"><div class="pbar-fill" style="width:${(r.pct / mx * 100).toFixed(1)}%;background:${col(r)}"></div></div></div>`).join(''); };
+    const T = [
+      ['nq-sec-formulas', '👥', 'Las fórmulas', 'Quiénes compiten por la gobernación'],
+      ['nq-sec-vota', '🗳️', 'Qué se vota', 'Cargos y reglas de la elección'],
+      ['nq-sec-cal', '📅', 'Calendario', 'De la convocatoria al escrutinio'],
+      ...((q.polls || []).length ? [['nq-sec-enc', '📊', 'Encuestas', 'Qué dicen las mediciones']] : []),
+      ['nq-sec-ant', '📜', 'Antecedentes', '2023, 2025 y la Legislatura'],
+      ['nq-sec-cap', '🏙️', 'Neuquén capital', 'La pelea por la intendencia'],
+      ['nq-sec-claves', '🔑', 'Claves', 'Lo que hay que saber']];
+    const chips = (q.chips || (q.offices || []).slice(0, 4)).map(o => `<div class="esp-date-chip">${esc(o.label)}<strong>${esc(o.value)}</strong></div>`).join('');
+    root.innerHTML = `
+      <section class="esp-hero ar-hero nq-hero">
+        ${q.flag && q.flag.url ? wavingFlagHTML('', 'is-nqn', q.flag.url) : ''}
+        <div class="esp-hero-grid">
+          <div>
+            <a class="nq-back" href="#argentina" onclick="return window.__atlasGoTo('argentina')">← Argentina 2027</a>
+            <span class="esp-status"><span class="live-dot"></span>Especial provincial · ${d.getDate()} de ${MONTHS[d.getMonth()]} de ${d.getFullYear()}</span>
+            <h2>Neuquén <em>2027</em></h2>
+            <p class="esp-hero-lede" id="nq-lede">${esc(q.lede || '')}</p><button type="button" class="ar-more" id="nq-more">Leer más</button>
+            <div class="esp-hero-dates">${chips}${q.electorate && q.electorate.total ? `<div class="esp-date-chip">Electores<strong>${fmtInt(q.electorate.total)}</strong></div>` : ''}</div>
+          </div>
+          <div class="esp-hero-side">
+            <div class="next-card-kicker">Cuenta regresiva para la elección</div>
+            ${countdownHTML(q.date + 'T08:00:00-03:00', 'Hoy se vota')}
+            <div class="esp-updated">Datos al ${esc(fmtDateLong(new Date(q.updatedAt)))}</div>
+          </div>
+        </div>
+      </section>
+      <nav class="ar-toc" aria-label="Qué hay en este especial"><span class="ar-toc-k">En este especial</span><div class="ar-toc-grid">${T.map(([id, ic, t, dd], i) => `<a href="#${id}"><span class="ar-toc-i" aria-hidden="true">${ic}</span><span><small>${String(i + 1).padStart(2, '0')}</small><b>${t}</b><em>${dd}</em></span></a>`).join('')}</div></nav>
+      <nav class="esp-nav ar-pills" aria-label="Secciones del especial">${T.map(([id, , t]) => `<a href="#${id}">${t}</a>`).join('')}</nav>
+
+      <section class="esp-sec" id="nq-sec-formulas">
+        <div class="esp-sec-head"><span class="kicker">01 · La oferta</span><h3>${(q.formulas || []).length} fórmulas para la gobernación</h3>
+          <p>${esc(q.formulasNote || 'Gana la fórmula más votada, sin segunda vuelta.')}</p></div>
+        <div class="nq-forms">${(q.formulas || []).map(f => `<article class="nq-form">
+          ${arPhoto(f.governor, f.wiki, f.color || '#1D4E89')}
+          <div><b>${esc(f.governor)}</b><span>Vice: ${esc(f.vice || '—')}</span><em>${esc(f.front || '')}</em>${f.support ? `<small>${esc(f.support)}</small>` : ''}${f.note ? `<small class="muted">${esc(f.note)}</small>` : ''}</div></article>`).join('')}</div>
+        ${(q.lists || []).length ? `<h4 class="pol-sub">Quiénes encabezan las listas a diputados</h4><ul class="nq-list">${q.lists.map(l => `<li><b>${esc(l.front)}</b> · ${esc(l.head)}${l.note ? ` <span class="muted">(${esc(l.note)})</span>` : ''}</li>`).join('')}</ul>` : ''}
+      </section>
+
+      <section class="esp-sec" id="nq-sec-vota">
+        <div class="esp-sec-head"><span class="kicker">02 · Las reglas</span><h3>Qué se vota y cómo</h3></div>
+        <div class="nq-two">
+          <div class="office-card"><div class="office-label">Cargos en juego</div><ul class="nq-ul">${(q.offices || []).map(o => `<li><b>${esc(o.value)}</b> ${esc(o.label)}</li>`).join('')}</ul></div>
+          <div class="office-card"><div class="office-label">Sistema</div><ul class="nq-ul">${(q.system || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>${q.decree ? `<p class="muted" style="font-size:12.5px;margin:8px 0 0">Convocatoria: Decreto ${esc(q.decree.number)}${q.decree.date ? ' del ' + esc(fmtDateLong(new Date(q.decree.date + 'T12:00:00'))) : ''}${q.decree.url ? ` · <a href="${esc(q.decree.url)}" target="_blank" rel="noopener">ver</a>` : ''}.</p>` : ''}</div>
+        </div>
+      </section>
+
+      <section class="esp-sec" id="nq-sec-cal">
+        <div class="esp-sec-head"><span class="kicker">03 · Fechas</span><h3>El calendario de la elección</h3></div>
+        <ul class="br-cal">${(q.calendar || []).slice().sort((a, b) => a.date.localeCompare(b.date)).map(c => { const cd = new Date(c.date + 'T12:00:00'); return `<li class="${cd < today ? 'is-past' : ''}${c.date === q.date ? ' is-key' : ''}"><span class="br-cal-date">${cd.getDate()} ${AR_MONTHS[cd.getMonth()]} ${cd.getFullYear()}</span><span class="br-cal-dot"></span><span><span class="br-cal-label">${esc(c.label)}</span></span></li>`; }).join('')}</ul>
+      </section>
+
+      ${(q.polls || []).length ? `<section class="esp-sec" id="nq-sec-enc">
+        <div class="esp-sec-head"><span class="kicker">04 · El clima</span><h3>Qué dicen las encuestas</h3><p>Solo se muestran mediciones con ficha técnica publicada (consultora, fechas de campo, casos y método).</p></div>
+        <div class="ro-grid">${q.polls.map(pl => { const vals = Object.entries(pl.values || {}).sort((a, b) => b[1] - a[1]); const mx = Math.max(...vals.map(v => v[1]), 1); return `<div class="ro-card"><h4>${esc(pl.pollster)}</h4><div class="muted">${esc(pl.field || '')}${pl.n ? ' · ' + fmtInt(pl.n) + ' casos' : ''}${pl.method ? ' · ' + esc(pl.method) : ''}${pl.moe ? ' · ±' + esc(String(pl.moe)) : ''}</div>
+          ${vals.map(([k, v]) => `<div class="pbar"><div class="pbar-top"><span>${esc(k)}</span><b>${fmtPct(v)}</b></div><div class="pbar-track"><div class="pbar-fill" style="width:${(v / mx * 100).toFixed(1)}%;background:#1D4E89"></div></div></div>`).join('')}
+          ${pl.url ? `<span class="poll-src"><a href="${esc(pl.url)}" target="_blank" rel="noopener">Fuente</a></span>` : ''}</div>`; }).join('')}</div>
+      </section>` : ''}
+
+      <section class="esp-sec" id="nq-sec-ant">
+        <div class="esp-sec-head"><span class="kicker">05 · De dónde viene</span><h3>Antecedentes</h3></div>
+        <div class="nq-two">
+          ${q.results2023 ? `<div class="office-card"><div class="office-label">Gobernador 2023</div>${bars(q.results2023.rows || [], 'pct', r => r.name + (r.party ? ' (' + r.party + ')' : ''), () => '#1D4E89')}<p class="muted" style="font-size:12px">Porcentajes sobre votos emitidos, como los publica la Dirección Nacional Electoral.${q.results2023.turnout ? ' Participación ' + fmtPct(q.results2023.turnout, 1) + '.' : ''}</p></div>` : ''}
+          ${q.results2025 ? `<div class="office-card"><div class="office-label">Diputados nacionales 2025 en Neuquén</div>${bars(q.results2025.rows || [], 'pct', r => r.party, () => '#4A90C8')}<p class="muted" style="font-size:12px">${esc(q.results2025.note || q.results2025.source || '')}</p></div>` : ''}
+        </div>
+        ${(q.legislature || []).length ? `<div class="office-card" style="margin-top:12px"><div class="office-label">La Legislatura hoy (${q.legislature.reduce((a, b) => a + b.seats, 0)} bancas)</div><div class="nq-seats">${q.legislature.map(b => `<span><b>${b.seats}</b> ${esc(b.bloc)}</span>`).join('')}</div></div>` : ''}
+        ${q.context ? `<div class="ar-facts" style="margin-top:12px">${q.context.population ? `<div><span>Población (censo 2022)</span><b>${fmtInt(q.context.population)}</b></div>` : ''}${q.context.poverty ? `<div><span>Pobreza</span><b>${esc(q.context.poverty)}</b></div>` : ''}${q.context.unemployment ? `<div><span>Desocupación</span><b>${esc(q.context.unemployment)}</b></div>` : ''}</div>${q.context.economy ? `<p class="muted" style="font-size:13px"><b>Economía:</b> ${esc(q.context.economy)}</p>` : ''}` : ''}
+      </section>
+
+      <section class="esp-sec" id="nq-sec-cap">
+        <div class="esp-sec-head"><span class="kicker">06 · La capital</span><h3>Neuquén capital elige intendente</h3><p>${esc((q.capital && q.capital.note) || '')}</p></div>
+        <div class="nq-forms is-small">${((q.capital && q.capital.candidates) || []).map(c => `<article class="nq-form"><div><b>${esc(c.name)}</b><em>${esc(c.party || '')}</em>${c.note ? `<small class="muted">${esc(c.note)}</small>` : ''}</div></article>`).join('')}</div>
+        ${(q.municipal || []).length ? `<h4 class="pol-sub">Otras ciudades</h4><ul class="nq-list">${q.municipal.map(m => `<li><b>${esc(m.city)}:</b> ${(m.candidates || []).map(c => esc(c.name) + (c.party ? ' (' + esc(c.party) + ')' : '')).join(' · ')}${m.note ? ` <span class="muted">${esc(m.note)}</span>` : ''}</li>`).join('')}</ul>` : ''}
+      </section>
+
+      <section class="esp-sec" id="nq-sec-claves">
+        <div class="esp-sec-head"><span class="kicker">07 · Para entender</span><h3>Claves de la elección</h3></div>
+        <ol class="nq-keys">${(q.keys || []).map(k => `<li>${esc(k)}</li>`).join('')}</ol>
+        ${(q.sources || []).length ? `<p class="esp-sources">Fuentes: ${q.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(' · ')}</p>` : ''}
+        ${q.flag && q.flag.credit ? `<p class="esp-sources">${esc(q.flag.credit)}</p>` : ''}
+      </section>`;
+    const lede = root.querySelector('#nq-lede'), more = root.querySelector('#nq-more');
+    if (lede && more) { if (lede.scrollHeight <= lede.clientHeight + 4) more.hidden = true; const tg = () => { const o = lede.classList.toggle('is-open'); more.textContent = o ? 'Leer menos' : 'Leer más'; }; more.addEventListener('click', tg); lede.addEventListener('click', tg); }
+    const toc = root.querySelector('.ar-toc'), pills = root.querySelector('.ar-pills');
+    if (toc && pills && 'IntersectionObserver' in window) { pills.classList.add('is-hidden'); new IntersectionObserver(es => es.forEach(e => pills.classList.toggle('is-hidden', e.isIntersecting || e.boundingClientRect.top > 0))).observe(toc); }
+    root.querySelectorAll('.esp-nav a, .ar-toc a').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); const t = document.querySelector(a.getAttribute('href')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+    activateFaces(root);
+    tickCountdowns();
   }
   async function renderArgentina() {
     const root = document.getElementById('esp-argentina');
@@ -36671,6 +36890,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
           ['ar-sec-mapa', '🗺️', 'El mapa', 'Las 24 provincias y su ficha'],
           ['ar-sec-cargos', '🗳️', 'Qué se elige', 'Presidente, Congreso y gobernaciones'],
           ['ar-sec-calendario', '📅', 'Calendario', 'Todas las fechas de 2027'],
+          ['ar-sec-provesp', '⭐', 'Especiales provinciales', 'Cada elección, a fondo'],
           ['ar-sec-candidatos', '👥', 'Candidatos', 'Quiénes podrían competir'],
           ...((n.polls || []).length || n.pollSnapshot ? [['ar-sec-encuestas', '📊', 'Encuestas', 'Promedios y la polaroid']] : []),
           ['ar-sec-congreso', '🏛️', 'Congreso', 'Cómo están las cámaras'],
@@ -36701,6 +36921,12 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
         <div class="esp-sec-head"><span class="kicker">03 · Fechas</span><h3>El calendario electoral de 2027</h3>
           <p>Las provincias pueden separar su elección de la nacional. Las fechas marcadas como tentativas todavía no fueron fijadas por decreto o ley.</p></div>
         <div class="tl" id="ar-cal-wrap"><button type="button" class="tl-nav is-prev" data-tl="-1" aria-label="Fechas anteriores">‹</button><div class="tl-scroll" id="ar-cal" tabindex="0" aria-label="Línea de tiempo del calendario electoral"></div><button type="button" class="tl-nav is-next" data-tl="1" aria-label="Fechas siguientes">›</button></div><div class="tl-legend"><span class="tl-hint">Deslizá hacia el costado para ver todo el año →</span><span><i class="is-nac"></i>Nacional</span><span><i class="is-conf"></i>Provincial con fecha confirmada</span><span><i class="is-tent"></i>Provincial tentativa</span></div><div class="tl-undated" id="ar-cal-undated"></div>
+      </section>
+
+      <section class="esp-sec" id="ar-sec-provesp">
+        <div class="esp-sec-head"><span class="kicker">Especiales provinciales</span><h3>Cada elección provincial, a fondo</h3>
+          <p>Un especial por provincia a medida que se acerca su elección: candidatos, reglas, calendario, encuestas y antecedentes. Empezamos por Neuquén, la primera en votar.</p></div>
+        <div class="ar-prov-specials">${cal.filter(x => x.d && x.d >= startOfDay(new Date())).slice(0, 6).map(x => { const on = AR_PROV_SPECIALS[x.iso]; const tag = on ? 'a' : 'button'; return `<${tag} class="ar-ps${on ? ' is-on' : ''}" ${on ? `href="#${on}" onclick="return window.__atlasGoTo('${on}')"` : `type="button" data-ar-go="${x.iso}"`}><small>${x.d.getDate()} ${AR_MONTHS[x.d.getMonth()]} 2027${x.p.dateStatus !== 'confirmada' ? ' · tentativa' : ''}</small><b>${esc(x.p.name)}</b><span>${esc(x.iso === 'C' ? 'Jefatura de Gobierno' : 'Gobernador')}${(x.p.candidates || []).length ? ' · ' + x.p.candidates.length + ' candidaturas' : ''}</span><em>${on ? 'Abrir el especial →' : 'Próximamente · ver ficha'}</em></${tag}>`; }).join('')}</div>
       </section>
 
       <section class="esp-sec" id="ar-sec-candidatos">
@@ -37488,6 +37714,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     if (view === 'israel' && !document.querySelector('#esp-israel .esp-hero')) renderIsrael();
     if (view === 'espana' && !document.querySelector('#esp-espana .esp-hero')) renderEspana();
     if (view === 'argentina' && !document.querySelector('#esp-argentina .esp-hero')) renderArgentina();
+    if (view === 'neuquen' && !document.querySelector('#esp-neuquen .esp-hero')) renderNeuquen();
     if (view === 'inicio') renderPortada();
     if (view === 'juegos') loadJuegos();
   };
@@ -37523,6 +37750,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   if (isViewActive('espana')) renderEspana();
   if (isViewActive('juegos')) loadJuegos();
   if (isViewActive('argentina')) renderArgentina();
+  if (isViewActive('neuquen')) renderNeuquen();
   refresh();
   setInterval(tickCountdowns, 1000);
   setInterval(() => { renderNow(); renderFreshness(); renderBrUpdated(); }, 30000);
