@@ -6411,6 +6411,16 @@
   @media (max-width: 600px) { .cbx-ideo { display: none; } }
 
   /* ===== Contador de gobiernos ===== */
+  .ar-sub { font-size: 13px; margin-top: 10px; color: var(--ink); }
+  .ar-muni p { font-size: 13px; margin: 4px 0; color: var(--ink-soft); line-height: 1.5; }
+  .ar-poll { margin: 8px 0 10px; padding: 10px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; }
+  .ar-poll > b { display: block; font-size: 13px; margin-bottom: 6px; }
+  .ar-poll-row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 48px; gap: 8px; align-items: center; font-size: 12.5px; margin: 3px 0; }
+  .ar-poll-row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ar-poll-track { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .ar-poll-track i { display: block; height: 100%; background: var(--ink-soft); border-radius: 4px; }
+  .ar-poll-row em { font-style: normal; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  .ar-poll small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
   /* ===== Portada reordenada: mapa arriba, lo demás debajo ===== */
   /* Hero más compacto para que el mapa entre en la primera pantalla */
   #portada > .portada-inner { padding-top: 22px; padding-bottom: 0; }
@@ -36174,6 +36184,19 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     const vals = Object.values(live.argentina.provinces || {}).map(m.get).filter(v => v != null);
     return vals.length ? `<span>Menor: <b>${m.fmt(Math.min(...vals))}</b></span><span>Mayor: <b>${m.fmt(Math.max(...vals))}</b></span><span class="muted">Color más intenso = valor más alto</span>` : '';
   }
+  function arPollHTML(q) {
+    const vals = Object.entries(q.values).filter(([, v]) => typeof v === 'number').sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const max = Math.max(...vals.map(v => v[1]), 1);
+    return `<div class="ar-poll"><b>Última encuesta provincial</b>
+      ${vals.map(([k, v]) => `<div class="ar-poll-row"><span>${esc(k)}</span><div class="ar-poll-track"><i style="width:${v / max * 100}%"></i></div><em>${fmtPct(v, 1)}</em></div>`).join('')}
+      <small>${esc(q.pollster || '')}${q.field ? ' · campo ' + esc(q.field) : ''}${q.n ? ' · ' + fmtInt(q.n) + ' casos' : ''}${q.method ? ' · ' + esc(q.method) : ''}${q.url ? ` · <a href="${esc(q.url)}" target="_blank" rel="noopener">fuente</a>` : ''}</small></div>`;
+  }
+  function arMuniHTML(m) {
+    const c = m.capital || {};
+    return `<div class="ar-offices ar-muni"><b>Elecciones municipales</b>${m.text ? `<p>${esc(m.text)}</p>` : ''}
+      ${c.name ? `<p><b>${esc(c.name)}:</b> ${c.mayor ? 'intendente ' + esc(c.mayor) + (c.party ? ' (' + esc(c.party) + ')' : '') : ''}${c.reelection ? ' · ' + esc(c.reelection) : ''}</p>` : ''}
+      ${(c.candidates || []).length ? `<ul>${c.candidates.map(x => `<li><b>${esc(x.name)}</b>${x.party ? ' · ' + esc(x.party) : ''}${x.note ? ' <span class="muted">(' + esc(x.note) + ')</span>' : ''}</li>`).join('')}</ul>` : ''}</div>`;
+  }
   function arCardHTML(iso) {
     const p = arProv(iso);
     if (!p.name) return '<p class="muted">Tocá una provincia en el mapa.</p>';
@@ -36188,7 +36211,8 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       ${g.note ? `<p style="font-size:13px;margin:4px 0;color:var(--ink-soft)">${esc(g.note)}</p>` : ''}
       ${p.reelection || p.incumbentRunning ? `<p style="font-size:13.5px;margin:4px 0"><b>Reelección:</b> ${esc(p.reelection || '')}${p.incumbentRunning ? ` · ¿se presenta? ${esc(p.incumbentRunning)}` : ''}</p>` : ''}
       ${p.summary ? `<p style="font-size:14px;line-height:1.55;color:var(--ink-soft)">${esc(p.summary)}</p>` : ''}
-      ${(p.candidates || []).length ? `<div class="el-cands" style="margin:8px 0">${p.candidates.slice(0, 4).map(c => `<div class="el-cand"><b>${esc(c.name)}</b>${c.party ? `<span>${esc(c.party)}</span>` : ''}${c.note ? `<small>${esc(c.note)}</small>` : ''}</div>`).join('')}</div>` : ''}
+      ${(p.candidates || []).length ? `<div class="ar-sub"><b>${iso === 'C' ? 'Candidatos a jefe de Gobierno' : 'Candidatos a gobernador'}</b></div><div class="el-cands" style="margin:6px 0 8px">${p.candidates.slice(0, 8).map(c => `<div class="el-cand"><b>${esc(c.name)}</b>${c.party ? `<span>${esc(c.party)}</span>` : ''}${c.note ? `<small>${esc(c.note)}</small>` : ''}</div>`).join('')}</div>${p.candidatesNote ? `<p class="muted" style="font-size:12.5px;margin:0 0 8px">${esc(p.candidatesNote)}</p>` : ''}` : ''}
+      ${p.poll && p.poll.values ? arPollHTML(p.poll) : ''}
       <div class="ar-facts">
         <div><span>Población</span><b>${p.population ? fmtM(p.population, 2) : '—'}</b></div>
         <div><span>Electores</span><b>${p.electorate ? fmtInt(p.electorate) : '—'}</b></div>
@@ -36202,7 +36226,8 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       ${p.economy ? `<p class="muted" style="font-size:13px"><b>Economía:</b> ${esc(p.economy)}</p>` : ''}
       ${iso === 'V' ? '<p class="muted" style="font-size:12.5px">Incluye las Islas Malvinas, Georgias del Sur y Sandwich del Sur —ocupadas por el Reino Unido— y el Sector Antártico Argentino.</p>' : ''}
       ${p.dateNote ? `<p class="muted" style="font-size:12.5px">${esc(p.dateNote)}</p>` : ''}
-      ${(p.offices || []).length ? `<div class="ar-offices"><b>Qué se vota</b><ul>${p.offices.map(o => `<li>${esc(o)}</li>`).join('')}</ul></div>` : ''}
+      ${(p.offices || []).length ? `<div class="ar-offices"><b>Qué se vota en la provincia</b><ul>${p.offices.map(o => `<li>${esc(o)}</li>`).join('')}</ul></div>` : ''}
+      ${p.municipal ? arMuniHTML(p.municipal) : ''}
       ${p.system ? `<p class="muted" style="font-size:12.5px"><b>Sistema:</b> ${esc(p.system)}</p>` : ''}
       ${(p.sources || []).length ? `<p class="esp-sources">Fuentes: ${p.sources.slice(0, 3).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(' · ')}</p>` : ''}`;
   }
