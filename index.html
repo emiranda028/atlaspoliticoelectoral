@@ -3915,7 +3915,8 @@
   .cc-btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 30px; height: 30px; padding: 0 8px; border: 1px solid var(--line-strong, #CBD2DC); border-radius: 999px; background: var(--surface); color: var(--muted); cursor: pointer; font: 600 11px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; transition: color .15s, border-color .15s, background .15s; }
   .cc-btn:hover, .cc-btn:focus-visible { color: var(--accent); border-color: var(--accent); background: rgba(194,65,12,.06); outline: none; }
   .cc-tools .chart-export-btn { position: static; opacity: 1; }
-  .cc-box > h3:first-of-type, .cc-box > .esp-sec-head, .cc-box > .ptr-head, .cc-box > .wg-shifts-head { padding-right: 132px; }
+  .cc-box > h3:first-of-type, .cc-box > .esp-sec-head, .cc-box > .ptr-head, .cc-box > .wg-shifts-head { padding-right: 250px; }
+  .cc-btn.is-loading { opacity: .5; pointer-events: none; }
   .wgov.cc-box > .wg-head { padding-right: 0; margin-top: 34px; }
   .esp-sec.cc-box > .cc-tools { top: 0; right: 0; }
   .wg-shifts.cc-box > .cc-tools { top: 16px; right: 0; }
@@ -3926,7 +3927,7 @@
   .cc-box.is-max { position: fixed !important; inset: 12px; z-index: 6000; margin: 0 !important; max-width: none !important; overflow: auto; background: var(--surface); border-radius: 16px; box-shadow: 0 0 0 100vmax rgba(11,22,40,.55), 0 30px 80px rgba(0,0,0,.35); padding: 28px 32px !important; }
   .cc-box.is-max > .cc-tools { position: sticky; top: 0; float: right; margin: -10px -14px 0 12px; }
   body.cc-lock { overflow: hidden; }
-  @media (max-width: 640px) { .cc-box.is-max { inset: 0; border-radius: 0; padding: 18px 14px !important; } .cc-tools { top: 10px; right: 10px; } .cc-box > h3, .cc-box > .esp-sec-head, .cc-box > .ptr-head, .cc-box > .wg-shifts-head { padding-right: 112px; } .cc-btn { min-width: 28px; height: 28px; } }
+  @media (max-width: 640px) { .cc-box.is-max { inset: 0; border-radius: 0; padding: 18px 14px !important; } .cc-tools { top: 10px; right: 10px; gap: 4px; } .cc-box > h3, .cc-box > .esp-sec-head, .cc-box > .ptr-head, .cc-box > .wg-shifts-head { padding-right: 132px; } .cc-btn { min-width: 28px; height: 28px; padding: 0 6px; } .cc-btn span { display: none; } }
   @media print { .cc-tools { display: none !important; } }
   /* ===== Ocho miradas: pequeños múltiplos ===== */
   .multi-metric-wrap { overflow: visible !important; }
@@ -6595,6 +6596,31 @@
     .ar-vs { grid-template-columns: 1fr; } .ar-vs-badge { margin: 0 auto; }
     .ar-ph.is-lg .face-img { width: 76px; height: 76px; } .ar-gov2-t b { font-size: 19px; }
   }
+  /* ===== Tabla de las 24 provincias ===== */
+  .ar-tfilters { display: grid; gap: 8px; margin-bottom: 10px; }
+  .ar-tsearch { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 12px; padding: 0 12px; max-width: 460px; }
+  .ar-tsearch input { flex: 1; border: 0; background: none; font: inherit; font-size: 14.5px; padding: 10px 0; color: var(--ink); outline: none; }
+  .ar-tchips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ar-tchips button { font: 600 12.5px var(--font-sans); color: var(--ink-soft); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 11px; cursor: pointer; }
+  .ar-tchips button small { color: var(--muted); font-weight: 600; margin-left: 2px; }
+  .ar-tchips button.is-active { background: #1D4E89; border-color: #1D4E89; color: #fff; } .ar-tchips button.is-active small { color: rgba(255,255,255,.8); }
+  .ar-tchips.is-reg button.is-active { background: var(--ink); border-color: var(--ink); }
+  .ar-tcount { font-size: 13px; color: var(--ink-soft); } .ar-tcount button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+  .ar-table th[data-sort] { cursor: pointer; user-select: none; white-space: nowrap; }
+  .ar-table th[data-sort]:hover { color: var(--ink); }
+  .ar-table th.is-sorted { color: #1D4E89; }
+  .ar-sort { margin-left: 4px; font-size: 10px; opacity: .6; } .ar-table th.is-sorted .ar-sort { opacity: 1; }
+  #ar-table .ar-table-wrap { max-height: 72vh; overflow: auto; }
+  .ar-table thead th { position: sticky; top: 0; background: var(--surface-2, #F4F6F9); z-index: 1; }
+  .ar-table tbody tr { cursor: pointer; } .ar-table tbody tr:hover { background: #F3F7FC; }
+  .ar-tgov { display: flex; gap: 8px; align-items: flex-start; } .ar-tgov i { flex: 0 0 auto; width: 10px; height: 10px; border-radius: 50%; margin-top: 5px; }
+  .ar-tgov small { display: block; font-size: 12px; color: var(--muted); }
+  .ar-tdate { display: inline-block; font-size: 12.5px; font-weight: 600; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+  .ar-tdate.is-conf { background: #E3EDF8; color: #1D4E89; } .ar-tdate.is-tent { background: #FFF4DC; color: #8A5A00; border: 1px dashed #E4C67A; }
+  .ar-tdate.is-nodate { background: var(--bg); color: var(--ink-soft); } .ar-tdate.is-none { background: transparent; color: var(--muted); font-weight: 500; white-space: normal; }
+  .ar-treel { font-size: 12.5px; color: var(--ink-soft); max-width: 260px; }
+  .ar-tsen { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #E3EDF8; color: #1D4E89; white-space: nowrap; }
+  .ar-tspecial { font-size: 12px; font-weight: 700; color: #1D4E89; text-decoration: none; }
   /* ===== Portada reordenada: mapa arriba, lo demás debajo ===== */
   /* Hero más compacto para que el mapa entre en la primera pantalla */
   #portada > .portada-inner { padding-top: 22px; padding-bottom: 0; }
@@ -33368,101 +33394,94 @@ function getCitationFooterHTML() {
   `;
 }
 
-async function exportSectionAsPNG(sectionEl, sectionTitle) {
-  if (!window.htmlToImage) {
-    alert('La librería de exportación no está cargada. Probá refrescar la página.');
-    return;
-  }
-  if (!sectionEl) return;
-
-  // Resolve CSS variable values up front so the wrap doesn't depend on cascade
+// Imagen de una sección con la marca del Atlas (logo, nombre, sección, sitio y cita)
+async function buildSectionImage(sectionEl, sectionTitle) {
+  if (!window.htmlToImage) throw new Error('La librería de exportación no está cargada. Probá refrescar la página.');
   const styles = getComputedStyle(document.body);
   const bgColor = styles.getPropertyValue('--bg').trim() || '#F4F5F7';
   const inkColor = styles.getPropertyValue('--ink').trim() || '#0B1628';
   const accentColor = styles.getPropertyValue('--accent').trim() || '#A02B3E';
-
-  // Wrapper visible on-screen but absolutely positioned at a far offscreen
-  // location. html-to-image needs the element rendered in the layout pass —
-  // putting it left:-100000px keeps it out of view but in the document flow.
+  // Los contenidos con desplazamiento lateral (tablas, línea de tiempo) se exportan completos
+  const scrollers = [...sectionEl.querySelectorAll('.tl-scroll, .ar-table-wrap, .table-wrap, [data-export-full]')];
+  const extra = scrollers.reduce((m, e) => Math.max(m, e.scrollWidth - e.clientWidth), 0);
+  const targetWidth = Math.min(Math.max(sectionEl.offsetWidth + extra + 4, 900), 4200);
   const wrap = document.createElement('div');
   wrap.className = 'export-wrap';
-  const targetWidth = Math.max(sectionEl.offsetWidth, 900);
-  wrap.style.cssText = `
-    position: absolute;
-    left: -100000px;
-    top: 0;
-    width: ${targetWidth}px;
-    background: ${bgColor};
-    color: ${inkColor};
-    padding: 32px 32px 24px;
-    box-sizing: border-box;
-    font-family: 'Inter', sans-serif;
-    z-index: -1;
-  `;
+  wrap.style.cssText = `position:absolute;left:-100000px;top:0;width:${targetWidth}px;background:${bgColor};color:${inkColor};padding:28px 32px 22px;box-sizing:border-box;font-family:'Inter',sans-serif;z-index:-1;`;
+  const today = new Date().toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' });
   wrap.innerHTML = `
-    <div class="export-header" style="border-bottom: 2px solid ${inkColor}; padding-bottom: 12px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap;">
-      <div class="export-header-title" style="font-family: 'Newsreader', Georgia, serif; font-size: 22px; font-weight: 700; font-style: italic; color: ${inkColor}; letter-spacing: -0.01em;">Atlas Político Electoral <span style="color: ${accentColor}">·</span> 2026</div>
-      <div class="export-header-section" style="font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; color: ${accentColor};">${sectionTitle || ''}</div>
-    </div>
-  `;
-  // Clone and append the section content
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:3px solid ${inkColor};padding-bottom:12px;margin-bottom:18px;">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="/favicon.svg" alt="" style="width:40px;height:40px;border-radius:10px;display:block">
+        <div><div style="font-family:'Newsreader',Georgia,serif;font-size:24px;font-weight:700;line-height:1;color:${inkColor}">Atlas <em style="color:${accentColor}">Político</em> Electoral</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#5B6678;margin-top:4px">atlaspoliticoelectoral.com</div></div>
+      </div>
+      <div style="text-align:right"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:${accentColor}">${(sectionTitle || '').replace(/[<>&]/g, '')}</div>
+      <div style="font-size:11px;color:#5B6678;margin-top:3px">Datos al ${today}</div></div>
+    </div>`;
   const clone = sectionEl.cloneNode(true);
-  // Remove any export buttons from the clone so they don't appear in the image
-  clone.querySelectorAll('.chart-export-btn, .export-btn, .cc-tools').forEach(b => b.remove());
+  clone.classList.remove('is-max', 'is-collapsed');
+  clone.querySelectorAll('.chart-export-btn, .export-btn, .cc-tools, .tl-nav, .ar-tsearch, .ar-tchips, #ar-tclear, .tl-hint, .ar-toc, .ar-pills').forEach(b => b.remove());
+  clone.querySelectorAll('.tl-scroll, .ar-table-wrap, .table-wrap, [data-export-full]').forEach(e => { e.style.overflow = 'visible'; e.style.maxWidth = 'none'; e.style.maxHeight = 'none'; });
   wrap.appendChild(clone);
-
-  // Add citation footer
   const footer = document.createElement('div');
   footer.innerHTML = getCitationFooterHTML();
   wrap.appendChild(footer.firstElementChild);
-
   document.body.appendChild(wrap);
-
   try {
-    // Wait for layout, fonts, and images to settle. Longer wait for sections
-    // with many flag images (the CDN sometimes responds slowly).
     await new Promise(r => setTimeout(r, 350));
-    // Pre-load all images inside the clone — html-to-image fails silently on
-    // images that haven't decoded. Decoded promises resolve once each <img>
-    // is ready to paint.
     const imgs = Array.from(wrap.querySelectorAll('img'));
-    await Promise.all(imgs.map(img => {
-      if (img.complete && img.naturalWidth > 0) return Promise.resolve();
-      return new Promise(resolve => {
-        img.onload = img.onerror = resolve;
-        // Force re-fetch (cacheBust handled by appending query param)
-        if (!img.complete) {
-          const src = img.src;
-          if (src && !src.includes('?_t=')) img.src = src + (src.includes('?') ? '&' : '?') + '_t=' + Date.now();
-        }
-        // Safety timeout: 4s per image max
-        setTimeout(resolve, 4000);
-      });
-    }));
-
-    const dataUrl = await window.htmlToImage.toPng(wrap, {
-      pixelRatio: 2,
-      backgroundColor: bgColor,
-      cacheBust: true,
-      // Skip any image that fails to load instead of breaking the whole render
-      filter: (node) => true,
-      // Higher quality for the embedded SVGs
-      style: { transform: 'none' },
-    });
-
-    // Trigger download
+    await Promise.all(imgs.map(img => (img.complete && img.naturalWidth > 0) ? null : new Promise(res => { img.onload = img.onerror = res; setTimeout(res, 4000); })));
+    const dataUrl = await window.htmlToImage.toPng(wrap, { pixelRatio: 2, backgroundColor: bgColor, cacheBust: true, width: wrap.offsetWidth, height: wrap.offsetHeight, style: { transform: 'none', position: 'static', left: '0', top: '0', margin: '0' } });
+    return { dataUrl, w: wrap.offsetWidth, h: wrap.offsetHeight };
+  } finally { document.body.removeChild(wrap); }
+}
+function exportSlug(t) {
+  return (t || 'seccion').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
+}
+async function exportSectionAsPNG(sectionEl, sectionTitle) {
+  if (!sectionEl) return;
+  try {
+    const { dataUrl } = await buildSectionImage(sectionEl, sectionTitle);
     const link = document.createElement('a');
-    const slug = (sectionTitle || 'seccion').toLowerCase()
-      .replace(/[áéíóú]/g, c => ({á:'a',é:'e',í:'i',ó:'o',ú:'u'})[c])
-      .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
-    link.download = `atlas-politico-${slug}-${new Date().toISOString().slice(0,10)}.png`;
-    link.href = dataUrl;
-    link.click();
+    link.download = `atlas-politico-${exportSlug(sectionTitle)}-${new Date().toISOString().slice(0, 10)}.png`;
+    link.href = dataUrl; link.click();
   } catch (err) {
     console.error('Export PNG failed:', err);
-    alert('No se pudo generar la imagen. Probá de nuevo o usá la opción "Imprimir / PDF".\n\nError: ' + (err && err.message || err));
-  } finally {
-    document.body.removeChild(wrap);
+    alert('No se pudo generar la imagen. Probá de nuevo.\n\n' + (err && err.message || err));
+  }
+}
+let jsPdfLoading = null;
+function loadJsPDF() {
+  if (window.jspdf) return Promise.resolve(window.jspdf);
+  if (!jsPdfLoading) jsPdfLoading = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'; sc.onload = () => res(window.jspdf); sc.onerror = () => { jsPdfLoading = null; rej(new Error('No se pudo cargar el generador de PDF.')); }; document.head.appendChild(sc); });
+  return jsPdfLoading;
+}
+async function exportSectionAsPDF(sectionEl, sectionTitle) {
+  if (!sectionEl) return;
+  try {
+    const [{ dataUrl, w, h }, lib] = await Promise.all([buildSectionImage(sectionEl, sectionTitle), loadJsPDF()]);
+    const landscape = w > h * 1.1;
+    const doc = new lib.jsPDF({ orientation: landscape ? 'landscape' : 'portrait', unit: 'mm', format: 'a4' });
+    const pw = doc.internal.pageSize.getWidth(), ph = doc.internal.pageSize.getHeight(), m = 8;
+    const iw = pw - 2 * m, scale = iw / w, fullH = h * scale, pageH = ph - 2 * m;
+    if (fullH <= pageH) { doc.addImage(dataUrl, 'PNG', m, m, iw, fullH); }
+    else {
+      // Secciones largas: se cortan en varias páginas
+      const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = dataUrl; });
+      const slicePx = Math.floor(pageH / scale * (img.naturalWidth / w));
+      for (let y = 0, pg = 0; y < img.naturalHeight; y += slicePx, pg++) {
+        const c = document.createElement('canvas'); c.width = img.naturalWidth; c.height = Math.min(slicePx, img.naturalHeight - y);
+        c.getContext('2d').drawImage(img, 0, y, c.width, c.height, 0, 0, c.width, c.height);
+        if (pg) doc.addPage();
+        doc.addImage(c.toDataURL('image/png'), 'PNG', m, m, iw, c.height * (iw / c.width));
+      }
+    }
+    doc.setProperties({ title: `Atlas Político Electoral — ${sectionTitle || ''}`, author: 'Atlas Político Electoral', subject: 'atlaspoliticoelectoral.com' });
+    doc.save(`atlas-politico-${exportSlug(sectionTitle)}-${new Date().toISOString().slice(0, 10)}.pdf`);
+  } catch (err) {
+    console.error('Export PDF failed:', err);
+    alert('No se pudo generar el PDF. Probá de nuevo.\n\n' + (err && err.message || err));
   }
 }
 
@@ -33479,6 +33498,7 @@ const ccGet = k => { try { return localStorage.getItem(k); } catch (e) { return 
 const ccSet = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
 const CC_ICON = {
   png: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PNG</span>',
+  pdf: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z M14 3v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>PDF</span>',
   min: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
   open: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   max: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -33502,7 +33522,7 @@ function ccSetMax(el, on) {
 }
 function attachExportButtons() {
   document.querySelectorAll(CC_SEL).forEach(card => {
-    if (card.querySelector(':scope > .cc-tools')) return;
+    if (card.querySelector(':scope > .cc-tools') || card.closest('.export-wrap')) return;
     if (card.matches('.esp-sec') && !card.querySelector(':scope > .esp-sec-head')) return;
     card.classList.add('cc-box');
     const old = card.querySelector(':scope > .chart-export-btn'); if (old) old.remove();
@@ -33510,11 +33530,14 @@ function attachExportButtons() {
     tools.className = 'cc-tools';
     const h = card.querySelector('h3, h4');
     const title = h ? h.textContent.trim() : 'Sección';
-    if (card.matches('.chart-card, .wgov')) {
+    {
       const png = document.createElement('button');
-      png.type = 'button'; png.className = 'cc-btn cc-png chart-export-btn'; png.title = 'Descargar como imagen PNG'; png.innerHTML = CC_ICON.png;
+      png.type = 'button'; png.className = 'cc-btn cc-png chart-export-btn'; png.title = 'Descargar como imagen (PNG)'; png.innerHTML = CC_ICON.png;
       png.addEventListener('click', e => { e.stopPropagation(); png.classList.add('is-loading'); exportSectionAsPNG(card, title).finally(() => png.classList.remove('is-loading')); });
-      tools.appendChild(png);
+      const pdf = document.createElement('button');
+      pdf.type = 'button'; pdf.className = 'cc-btn cc-png cc-pdf chart-export-btn'; pdf.title = 'Descargar como PDF'; pdf.innerHTML = CC_ICON.pdf;
+      pdf.addEventListener('click', e => { e.stopPropagation(); pdf.classList.add('is-loading'); exportSectionAsPDF(card, title).finally(() => pdf.classList.remove('is-loading')); });
+      tools.append(png, pdf);
     }
     const min = document.createElement('button'); min.type = 'button'; min.className = 'cc-btn cc-min'; min.innerHTML = CC_ICON.min; min.title = 'Minimizar'; min.setAttribute('aria-expanded', 'true');
     min.addEventListener('click', e => { e.stopPropagation(); if (card.classList.contains('is-max')) ccSetMax(card, false); ccSetCollapsed(card, !card.classList.contains('is-collapsed'), true); });
@@ -33533,6 +33556,7 @@ window.addEventListener('load', () => setTimeout(attachExportButtons, 300));
 document.addEventListener('click', e => { const b = e.target.closest('[data-mapmode]'); if (b && window.__globe) window.__globe.setMode(b.dataset.mapmode, true); });
 window.addEventListener('load', () => { let m = null; try { m = localStorage.getItem('atlas-map-mode'); } catch (e) {} if (m === 'globe' && window.__globe) setTimeout(() => window.__globe.setMode('globe', false), 400); });
 window.exportSectionAsPNG = exportSectionAsPNG;
+window.exportSectionAsPDF = exportSectionAsPDF;
 window.exportFullAtlasPDF = exportFullAtlasPDF;
 
 /* ===========================================================
@@ -33540,7 +33564,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
    Appears after scrolling past ~600px; clicking smoothly returns
    to the page top. The button is fixed in the lower-right corner.
    =========================================================== */
-(function() {
+(function() { const init = () => {
   const btn = document.getElementById('back-to-top');
   if (!btn) return;
 
@@ -33562,12 +33586,12 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   btn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
-})();
+}; if (document.getElementById('back-to-top')) init(); else document.addEventListener('DOMContentLoaded', init); })();
 
 /* ===========================================================
    EXPORT PDF floating button — visibility tied to scroll like back-to-top
    =========================================================== */
-(function() {
+(function() { const init = () => {
   const fab = document.getElementById('export-fab');
   if (!fab) return;
   let visible = false;
@@ -33583,7 +33607,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   fab.addEventListener('click', () => {
     if (window.exportFullAtlasPDF) window.exportFullAtlasPDF();
   });
-})();
+}; if (document.getElementById('export-fab')) init(); else document.addEventListener('DOMContentLoaded', init); })();
 
 /* ===========================================================
    PORTADA + LIVE DATA + ESPECIALES
@@ -36542,27 +36566,58 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     if (card) { card.innerHTML = arCardHTML(live.arSel); activateFaces(card); card.querySelectorAll('.ar-cand-n').forEach(n => n.addEventListener('click', () => n.classList.toggle('is-open'))); }
     el.querySelectorAll('[data-ar]').forEach(pth => pth.addEventListener('click', () => { live.arSel = pth.getAttribute('data-ar'); renderArMap(); if (window.innerWidth < 900 && card) card.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
   }
+  const AR_REG = { NOA: ['Y', 'A', 'T', 'K', 'G', 'F'], NEA: ['P', 'H', 'W', 'N'], Cuyo: ['M', 'J', 'D'], Centro: ['X', 'S', 'E'], 'Buenos Aires y CABA': ['B', 'C'], Patagonia: ['L', 'Q', 'R', 'U', 'Z', 'V'] };
+  const AR_TF = [
+    ['all', 'Todas', () => true],
+    ['gov', 'Eligen gobernador', p => p.governorElection2027 !== false],
+    ['conf', 'Fecha confirmada', p => p.governorElection2027 !== false && p.date2027 && p.dateStatus === 'confirmada'],
+    ['split', 'Separadas de la nacional', p => p.governorElection2027 !== false && ((p.date2027 && p.date2027 !== '2027-10-24') || /desdobl/i.test(p.dateStatus || ''))],
+    ['nac', 'Con la nacional', p => p.date2027 === '2027-10-24'],
+    ['nodate', 'Sin fecha', p => p.governorElection2027 !== false && !p.date2027],
+    ['sen', 'Eligen senadores', p => !!p.senate2027],
+    ['reel', 'El gobernador puede reelegir', p => /^puede/i.test(p.reelection || '')]
+  ];
   function renderArTable() {
     const el = document.getElementById('ar-table');
     const ar = live.argentina;
     if (!el || !ar) return;
-    const rows = Object.entries(ar.provinces || {}).map(([iso, p]) => ({ iso, p }));
-    const key = live.arSort;
-    const val = r => key === 'name' ? r.p.name : key === 'date' ? (r.p.governorElection2027 === false ? '9999' : r.p.date2027 || '9998') : key === 'electorate' ? -(r.p.electorate || 0) : key === 'poverty' ? -((r.p.poverty && r.p.poverty.pct) || 0) : key === 'dip' ? -(r.p.deputies2027 || 0) : 0;
-    rows.sort((a, b) => (val(a) > val(b) ? 1 : val(a) < val(b) ? -1 : 0));
-    el.innerHTML = `<div class="ar-table-wrap"><table class="ar-table">
-      <thead><tr><th data-sort="name">Distrito</th><th>Gobierna</th><th data-sort="date">Elección de gobernador</th><th>Reelección</th><th data-sort="dip">Diputados en juego</th><th>Senado</th><th data-sort="electorate">Electores</th><th data-sort="poverty">Pobreza</th></tr></thead>
-      <tbody>${rows.map(({ iso, p }) => `<tr data-ar-row="${iso}">
-        <td><b>${esc(p.name)}</b></td>
-        <td><i style="background:${leanColor((p.governor && p.governor.lean) || 'other')}"></i>${esc((p.governor && p.governor.name) || '—')}<br><span class="muted" style="font-size:12px">${esc((p.governor && p.governor.party) || '')}</span></td>
-        <td>${arDateTxt(p)}</td>
-        <td style="font-size:12.5px">${esc(p.reelection || '—')}</td>
+    const F = live.arTF || (live.arTF = { q: '', f: 'all', reg: 'all', dir: 1 });
+    const all = Object.entries(ar.provinces || {}).map(([iso, p]) => ({ iso, p }));
+    const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const ff = (AR_TF.find(x => x[0] === F.f) || AR_TF[0])[2];
+    const rows = all.filter(({ iso, p }) => ff(p) && (F.reg === 'all' || (AR_REG[F.reg] || []).includes(iso))
+      && (!F.q || norm([p.name, p.capital, p.governor && p.governor.name, p.governor && p.governor.party, ...(p.candidates || []).map(c => c.name + ' ' + (c.party || ''))].join(' ')).includes(norm(F.q))));
+    const key = live.arSort || 'date';
+    const val = r => key === 'name' ? r.p.name : key === 'date' ? (r.p.governorElection2027 === false ? '9999' : r.p.date2027 || '9998') : key === 'electorate' ? (r.p.electorate || 0) : key === 'poverty' ? ((r.p.poverty && r.p.poverty.pct) || 0) : key === 'dip' ? (r.p.deputies2027 || 0) : key === 'cands' ? (r.p.candidates || []).length : 0;
+    const numeric = ['electorate', 'poverty', 'dip', 'cands'].includes(key);
+    rows.sort((a, b) => { const x = val(a), y = val(b); const c = x > y ? 1 : x < y ? -1 : 0; return (numeric ? -c : c) * F.dir; });
+    const th = (k, l, cls) => `<th data-sort="${k}" class="${cls || ''}${key === k ? ' is-sorted' : ''}" aria-sort="${key === k ? (F.dir > 0 ? 'ascending' : 'descending') : 'none'}">${l}<span class="ar-sort">${key === k ? (F.dir > 0 ? '▲' : '▼') : '↕'}</span></th>`;
+    const st = p => p.governorElection2027 === false ? 'is-none' : !p.date2027 ? 'is-nodate' : p.dateStatus === 'confirmada' ? 'is-conf' : 'is-tent';
+    el.innerHTML = `<div class="ar-tfilters">
+        <label class="ar-tsearch"><span aria-hidden="true">🔍</span><input type="search" id="ar-tq" placeholder="Buscar provincia, gobernador o candidato…" value="${esc(F.q)}" autocomplete="off"></label>
+        <div class="ar-tchips" role="group" aria-label="Filtrar">${AR_TF.map(([k, l, fn]) => `<button type="button" data-tf="${k}" class="${F.f === k ? 'is-active' : ''}">${l} <small>${all.filter(r => fn(r.p)).length}</small></button>`).join('')}</div>
+        <div class="ar-tchips is-reg" role="group" aria-label="Región"><button type="button" data-treg="all" class="${F.reg === 'all' ? 'is-active' : ''}">Todo el país</button>${Object.keys(AR_REG).map(r => `<button type="button" data-treg="${r}" class="${F.reg === r ? 'is-active' : ''}">${r}</button>`).join('')}</div>
+        <div class="ar-tcount">Mostrando <b>${rows.length}</b> de 24 distritos${F.f !== 'all' || F.reg !== 'all' || F.q ? ' · <button type="button" id="ar-tclear">Quitar filtros</button>' : ''}</div>
+      </div>
+      <div class="ar-table-wrap"><table class="ar-table">
+      <thead><tr>${th('name', 'Distrito')}<th>Gobierna</th>${th('date', 'Elección de gobernador')}<th>Reelección</th>${th('cands', 'Candidaturas', 'num')}${th('dip', 'Diputados en juego', 'num')}<th>Senado</th>${th('electorate', 'Electores', 'num')}${th('poverty', 'Pobreza', 'num')}</tr></thead>
+      <tbody>${rows.length ? rows.map(({ iso, p }) => `<tr data-ar-row="${iso}">
+        <td><b>${esc(p.name)}</b>${AR_PROV_SPECIALS[iso] ? `<br><a class="ar-tspecial" href="#${AR_PROV_SPECIALS[iso]}" onclick="event.stopPropagation();return window.__atlasGoTo('${AR_PROV_SPECIALS[iso]}')">Especial →</a>` : ''}</td>
+        <td><span class="ar-tgov"><i style="background:${leanColor((p.governor && p.governor.lean) || 'other')}"></i><span>${esc((p.governor && p.governor.name) || '—')}<small>${esc((p.governor && p.governor.party) || '')}</small></span></span></td>
+        <td><span class="ar-tdate ${st(p)}">${arDateTxt(p)}</span></td>
+        <td class="ar-treel">${esc(p.reelection || '—')}</td>
+        <td class="num">${(p.candidates || []).length || '—'}</td>
         <td class="num">${p.deputies2027 != null ? p.deputies2027 : '—'}</td>
-        <td>${p.senate2027 ? '3 bancas' : '—'}</td>
+        <td>${p.senate2027 ? '<span class="ar-tsen">3 bancas</span>' : '—'}</td>
         <td class="num">${p.electorate ? fmtInt(p.electorate) : '—'}</td>
-        <td class="num">${p.poverty && p.poverty.pct != null ? fmtPct(p.poverty.pct) : '—'}</td></tr>`).join('')}</tbody></table></div>
-      <p class="esp-sources">Pobreza y desempleo: INDEC, EPH (por aglomerado urbano principal de cada provincia). Electores: registrados en las legislativas de 2025. Tocá una fila para verla en el mapa.</p>`;
-    el.querySelectorAll('[data-sort]').forEach(th => th.addEventListener('click', () => { live.arSort = th.getAttribute('data-sort'); renderArTable(); }));
+        <td class="num">${p.poverty && p.poverty.pct != null ? fmtPct(p.poverty.pct) : '—'}</td></tr>`).join('') : '<tr><td colspan="9" class="muted" style="text-align:center;padding:20px">Ningún distrito cumple con esos filtros.</td></tr>'}</tbody></table></div>
+      <p class="esp-sources">Pobreza y desempleo: INDEC, EPH (por aglomerado urbano principal de cada provincia). Electores: registrados en las legislativas de 2025. Tocá una fila para verla en el mapa; tocá un encabezado para ordenar.</p>`;
+    el.querySelectorAll('[data-sort]').forEach(t => t.addEventListener('click', () => { const k = t.getAttribute('data-sort'); if (live.arSort === k) F.dir = -F.dir; else { live.arSort = k; F.dir = 1; } renderArTable(); }));
+    el.querySelectorAll('[data-tf]').forEach(b => b.addEventListener('click', () => { F.f = b.dataset.tf; renderArTable(); }));
+    el.querySelectorAll('[data-treg]').forEach(b => b.addEventListener('click', () => { F.reg = b.dataset.treg; renderArTable(); }));
+    const clr = el.querySelector('#ar-tclear'); if (clr) clr.addEventListener('click', () => { F.q = ''; F.f = 'all'; F.reg = 'all'; renderArTable(); });
+    const qi = el.querySelector('#ar-tq');
+    if (qi) qi.addEventListener('input', () => { F.q = qi.value; clearTimeout(live.arTqT); live.arTqT = setTimeout(() => { renderArTable(); const n = document.getElementById('ar-tq'); if (n) { n.focus(); n.setSelectionRange(n.value.length, n.value.length); } }, 220); });
     el.querySelectorAll('[data-ar-row]').forEach(tr => tr.addEventListener('click', () => { live.arSel = tr.getAttribute('data-ar-row'); renderArMap(); const m = document.getElementById('ar-sec-mapa'); if (m) m.scrollIntoView({ behavior: 'smooth' }); }));
   }
 
@@ -36959,7 +37014,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       </section>
 
       <section class="esp-sec" id="ar-sec-provincias">
-        <div class="esp-sec-head"><span class="kicker">07 · Distrito por distrito</span><h3>Las 24 provincias en una tabla</h3><p>Ordená por fecha, electores, bancas en juego o pobreza.</p></div>
+        <div class="esp-sec-head"><span class="kicker">07 · Distrito por distrito</span><h3>Las 24 provincias en una tabla</h3><p>Filtrá por tipo de elección o región, buscá por nombre y ordená por cualquier columna. Podés descargar la tabla como imagen o PDF.</p></div>
         <div id="ar-table"></div>
       </section>
 
@@ -37928,7 +37983,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     <path d="M12 4 L4 14 L9 14 L9 20 L15 20 L15 14 L20 14 Z"
           fill="currentColor" stroke="currentColor" stroke-width="0.5" stroke-linejoin="round"/>
   </svg>
-  <span class="back-to-top-label">Inicio</span>
+  <span class="back-to-top-label">Volver arriba</span>
 </button>
 <script>
 /* Language switcher buttons */
@@ -37960,6 +38015,8 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     .app-tabs a.is-on svg { stroke: #C2410C; stroke-width: 2.1; }
     body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
     .pwa-install { bottom: calc(76px + env(safe-area-inset-bottom)) !important; }
+    .back-to-top { bottom: calc(78px + env(safe-area-inset-bottom)) !important; right: 12px !important; z-index: 1501 !important; }
+    .export-fab { bottom: calc(78px + env(safe-area-inset-bottom)) !important; z-index: 1501 !important; }
   }
 </style>
 <script>
@@ -37968,7 +38025,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   function sync() {
     var v = document.body.getAttribute('data-view') || 'inicio';
     if (document.documentElement.classList.contains('map-page')) v = 'mapa';
-    if (['brasil', 'eeuu', 'israel', 'espana', 'argentina'].indexOf(v) >= 0) v = 'especiales';
+    if (['brasil', 'eeuu', 'israel', 'espana', 'argentina', 'neuquen'].indexOf(v) >= 0) v = 'especiales';
     tabs.querySelectorAll('a').forEach(function (a) { var on = a.getAttribute('data-tab') === v; a.classList.toggle('is-on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   }
   new MutationObserver(sync).observe(document.body, { attributes: true, attributeFilter: ['data-view'] });
