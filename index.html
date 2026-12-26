@@ -6362,6 +6362,12 @@
   .ar-map .ar-grat { fill: none; stroke: #B8C3D1; stroke-width: .5; }
   .ar-map .ar-lbl { font: 600 8.5px var(--font-sans); fill: #33415C; }
   .ar-map .ar-val { font: 700 9px var(--font-sans); fill: #0B1628; stroke: #fff; stroke-width: 2.6px; stroke-linejoin: round; paint-order: stroke; pointer-events: none; }
+  .ar-map .ar-name { font: 600 7.4px var(--font-sans); fill: #23324D; stroke: rgba(255,255,255,.92); stroke-width: 2.4px; stroke-linejoin: round; paint-order: stroke; pointer-events: none; letter-spacing: .01em; }
+  .ar-map .ar-name.is-sel { font-weight: 800; fill: #0B1628; }
+  @media (max-width: 760px) { .ar-map .ar-name { font-size: 10.5px; stroke-width: 3px; } .ar-map .ar-val { font-size: 12px; stroke-width: 3.2px; } }
+  .ar-map path.ar-prov { stroke-linejoin: round; }
+  .ar-map path.ar-prov:hover { filter: brightness(1.06); }
+  .ar-map path.ar-prov.is-sel { filter: drop-shadow(0 2px 4px rgba(11,22,40,.35)); }
   .ar-map .ar-caba-dot { fill: none; stroke: #0B1628; stroke-width: 1; }
   .ar-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; margin-top: 10px; color: var(--ink-soft); }
   .ar-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
@@ -36273,9 +36279,13 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     }).join('');
     const labels = (dec.labels || []).map(t => `<text class="ar-lbl" x="${t.x}" y="${t.y}" text-anchor="${t.a || 'start'}">${esc(t.t)}</text>`).join('');
     // The value of the chosen variable, written inside each province
+    const SHORT = { G: 'Sgo. del Estero', C: 'CABA', V: 'Tierra del Fuego' };
+    const OFF = { T: [10, -2, 'start'], K: [-6, 6], F: [-4, 0], Y: [-4, -4], A: [16, 6], N: [2, 0], W: [0, 4], E: [0, 4], H: [0, -4] };
     const vals = g.locations.filter(l => l.lx != null).map(l => {
-      const t = arValueLabel(l.id);
-      return t ? `<text class="ar-val" x="${l.lx}" y="${l.ly}" text-anchor="${l.lanchor || 'middle'}" dominant-baseline="middle">${esc(t)}</text>` : '';
+      const t = arValueLabel(l.id), o = OFF[l.id] || [0, 0], x = l.lx + o[0], y = l.ly + o[1], an = o[2] || l.lanchor || 'middle';
+      const nm = SHORT[l.id] || l.name;
+      return `<text class="ar-name${live.arSel === l.id ? ' is-sel' : ''}" x="${x}" y="${t ? y - 5 : y}" text-anchor="${an}" dominant-baseline="middle">${esc(nm)}</text>`
+        + (t ? `<text class="ar-val" x="${x}" y="${y + 5}" text-anchor="${an}" dominant-baseline="middle">${esc(t)}</text>` : '');
     }).join('');
     const dot = dec.caba_dot ? `<circle class="ar-caba-dot" cx="${dec.caba_dot[0]}" cy="${dec.caba_dot[1]}" r="5"/>` : '';
     return `<svg viewBox="${g.viewBox}" role="img" aria-label="Mapa bicontinental de la República Argentina">${frames}<path class="ar-grat" d="${dec.graticule || ''}"/><path class="ar-sector" d="${dec.sector || ''}"/>${paths}${dot}${labels}<g class="ar-vals">${vals}</g></svg>`;
