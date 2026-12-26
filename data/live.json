@@ -3,6 +3,16 @@
  "refreshSeconds": 300,
  "specials": [
   {
+   "id": "argentina-2027",
+   "view": "argentina",
+   "status": "active",
+   "iso": "ARG",
+   "tag": "Especial · sin PASO en 2027",
+   "title": "Argentina 2027",
+   "date": "2027-10-24",
+   "blurb": "Sin PASO en 2027. Presidente, 130 diputados, 24 senadores y las gobernaciones: provincia por provincia, candidatos, qué se vota, elecciones municipales, encuestas y el calendario. Neuquén abre el 14 de febrero."
+  },
+  {
    "id": "espana-2026",
    "view": "espana",
    "status": "active",
@@ -29,16 +39,6 @@
    "date": "2026-11-03",
    "blurb": "Los demócratas recuperan el Congreso: desde el 3 de enero, 56 a 44 en el Senado (con los independientes) y 260 a 175 en la Cámara (provisorio). Resultados estado por estado y por condado, la Cámara distrito por distrito y fichas para compartir.",
    "view": "eeuu"
-  },
-  {
-   "id": "argentina-2027",
-   "view": "argentina",
-   "status": "active",
-   "iso": "ARG",
-   "tag": "Especial · sin PASO en 2027",
-   "title": "Argentina 2027",
-   "date": "2027-10-24",
-   "blurb": "Presidente, 130 diputados, 24 senadores y las gobernaciones provincia por provincia. Neuquén abre el calendario el 14 de febrero. Fechas, candidatos, encuestas y datos sociales en un mapa bicontinental con Malvinas y la Antártida."
   },
   {
    "id": "israel-2026",
@@ -210,5 +210,5 @@
    "view": "brasil"
   }
  ],
- "featured": "espana"
+ "featured": "argentina"
 }
