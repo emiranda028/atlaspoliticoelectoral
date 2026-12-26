@@ -6421,6 +6421,61 @@
   .ar-poll-track i { display: block; height: 100%; background: var(--ink-soft); border-radius: 4px; }
   .ar-poll-row em { font-style: normal; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
   .ar-poll small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+  /* ===== Línea de tiempo horizontal (especial Argentina) ===== */
+  .tl { position: relative; margin-top: 8px; }
+  .tl-scroll { overflow-x: auto; overflow-y: hidden; scroll-behavior: smooth; scrollbar-width: thin; padding: 4px 0 10px; -webkit-overflow-scrolling: touch; }
+  .tl-scroll:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .tl-track { --half: 230px; position: relative; display: flex; align-items: stretch; height: calc(var(--half) * 2 + 56px); padding: 0 44px; width: max-content; }
+  .tl-track::before { content: ""; position: absolute; left: 0; right: 0; top: calc(var(--half) + 26px); height: 3px; background: var(--line-strong); border-radius: 2px; }
+  .tl-col { position: relative; width: 190px; flex: 0 0 auto; display: grid; grid-template-rows: var(--half) 56px var(--half); justify-items: center; }
+  .tl-col > * { grid-column: 1; justify-self: center; }
+  .tl-cards { display: flex; flex-direction: column; gap: 6px; width: 172px; position: relative; }
+  .tl-col.is-up .tl-cards { grid-row: 1; align-self: end; margin-bottom: 4px; }
+  .tl-col.is-down .tl-cards { grid-row: 3; align-self: start; margin-top: 4px; }
+  .tl-cards::after { content: ""; position: absolute; left: 50%; width: 2px; height: 18px; background: var(--line-strong); }
+  .tl-col.is-up .tl-cards::after { top: 100%; }
+  .tl-col.is-down .tl-cards::after { bottom: 100%; }
+  .tl-dot { grid-row: 2; align-self: center; position: relative; width: 14px; height: 14px; border-radius: 50%; background: var(--surface); border: 3px solid var(--ink); z-index: 1; }
+  .tl-dot.is-big { width: 20px; height: 20px; background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 5px rgba(200,80,40,.18); }
+  .tl-date { grid-row: 2; align-self: end; white-space: nowrap; font: 700 11.5px var(--font-mono); text-transform: uppercase; color: var(--ink-soft); }
+  .tl-col.is-down .tl-date { align-self: start; }
+  .tl-card { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--ink)); border-radius: 10px; padding: 8px 10px; box-shadow: 0 2px 8px rgba(11,22,40,.06); }
+  .tl-card small { display: block; font: 700 10px var(--font-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+  .tl-card b { display: block; font-size: 14.5px; color: var(--ink); }
+  .tl-card span { display: block; font-size: 12.5px; line-height: 1.4; color: var(--ink-soft); }
+  .tl-card.is-prov { --c: #2B6CB0; cursor: pointer; }
+  .tl-card.is-prov:hover { border-color: var(--c); box-shadow: 0 6px 16px rgba(11,22,40,.12); }
+  .tl-card.is-prov.is-tent { --c: #8FB3DA; border-style: dashed; border-left-style: solid; }
+  .tl-card.is-nac { --c: var(--accent); }
+  .tl-card.is-nac.is-est { --c: #E3A587; background: var(--bg); }
+  .tl-card.is-big { background: var(--ink); border-color: var(--ink); }
+  .tl-card.is-big small { color: rgba(255,255,255,.7); }
+  .tl-card.is-big span { color: #fff; font-weight: 700; font-size: 13.5px; }
+  .tl-col.is-past { opacity: .55; }
+  .tl-col.is-past .tl-dot { background: var(--line-strong); border-color: var(--line-strong); }
+  .tl-month { position: relative; flex: 0 0 auto; width: 34px; display: flex; align-items: center; justify-content: center; }
+  .tl-month::before { content: ""; position: absolute; top: 18%; bottom: 18%; left: 50%; border-left: 1px dashed var(--line-strong); }
+  .tl-month span { position: relative; z-index: 1; writing-mode: vertical-rl; transform: rotate(180deg); background: var(--bg); padding: 8px 2px; font: 700 11px var(--font-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .tl-today { position: relative; flex: 0 0 auto; width: 30px; }
+  .tl-today::before { content: ""; position: absolute; top: 10%; bottom: 10%; left: 50%; border-left: 2px solid var(--accent); }
+  .tl-today span { position: absolute; top: 6%; left: 50%; transform: translateX(-50%); background: var(--accent); color: #fff; font: 700 10.5px var(--font-sans); text-transform: uppercase; letter-spacing: .06em; padding: 2px 7px; border-radius: 999px; z-index: 2; }
+  .tl-nav { position: absolute; top: calc(50% - 20px); z-index: 3; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); font-size: 24px; line-height: 1; cursor: pointer; box-shadow: 0 4px 12px rgba(11,22,40,.12); }
+  .tl-nav.is-prev { left: -6px; } .tl-nav.is-next { right: -6px; }
+  .tl.at-start .tl-nav.is-prev, .tl.at-end .tl-nav.is-next { opacity: 0; pointer-events: none; }
+  .tl-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--ink-soft); margin: 4px 0 10px; }
+  .tl-legend i { display: inline-block; width: 14px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .tl-legend i.is-nac { background: var(--accent); } .tl-legend i.is-conf { background: #2B6CB0; } .tl-legend i.is-tent { border: 2px dashed #8FB3DA; }
+  .tl-hint { flex-basis: 100%; font-weight: 600; color: var(--ink); }
+  @media (min-width: 761px) { .tl-hint { display: none; } }
+  .tl-undated { font-size: 13px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tl-undated button { font: inherit; font-size: 12.5px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; cursor: pointer; }
+  .tl-undated button small { color: var(--muted); margin-left: 5px; }
+  .tl-undated button:hover { border-color: var(--ink-soft); }
+  @media (max-width: 760px) {
+    .tl-track { --half: 215px; padding: 0 16px; }
+    .tl-col { width: 160px; } .tl-cards { width: 148px; }
+    .tl-nav { display: none; }
+  }
   /* ===== Portada reordenada: mapa arriba, lo demás debajo ===== */
   /* Hero más compacto para que el mapa entre en la primera pantalla */
   #portada > .portada-inner { padding-top: 22px; padding-bottom: 0; }
@@ -36503,7 +36558,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       <section class="esp-sec" id="ar-sec-calendario">
         <div class="esp-sec-head"><span class="kicker">03 · Fechas</span><h3>El calendario electoral de 2027</h3>
           <p>Las provincias pueden separar su elección de la nacional. Las fechas marcadas como tentativas todavía no fueron fijadas por decreto o ley.</p></div>
-        <ul class="br-cal" id="ar-cal"></ul>
+        <div class="tl" id="ar-cal-wrap"><button type="button" class="tl-nav is-prev" data-tl="-1" aria-label="Fechas anteriores">‹</button><div class="tl-scroll" id="ar-cal" tabindex="0" aria-label="Línea de tiempo del calendario electoral"></div><button type="button" class="tl-nav is-next" data-tl="1" aria-label="Fechas siguientes">›</button></div><div class="tl-legend"><span class="tl-hint">Deslizá hacia el costado para ver todo el año →</span><span><i class="is-nac"></i>Nacional</span><span><i class="is-conf"></i>Provincial con fecha confirmada</span><span><i class="is-tent"></i>Provincial tentativa</span></div><div class="tl-undated" id="ar-cal-undated"></div>
       </section>
 
       <section class="esp-sec" id="ar-sec-candidatos">
@@ -36564,12 +36619,47 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     }));
     const calEl = document.getElementById('ar-cal');
     if (calEl) {
-      const items = cal.map(x => ({ d: x.d, label: `${x.p.name}: ${x.iso === 'C' ? 'jefe/a de Gobierno' : 'gobernador'}${x.p.dateStatus && x.p.dateStatus !== 'confirmada' ? ' (' + x.p.dateStatus + ')' : ''}`, key: false }))
-        .concat((n.calendar || []).map(c => ({ d: new Date(c.date + 'T12:00:00'), label: c.label, key: true })));
-      const dated = items.filter(i => i.d).sort((a, b) => a.d - b.d), undated = items.filter(i => !i.d);
+      const iso10 = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      const prov = cal.filter(x => x.d).map(x => ({ d: x.d, kind: 'prov', iso: x.iso, title: x.p.name, sub: x.iso === 'C' ? 'Jefatura de Gobierno' : 'Gobernador', tent: x.p.dateStatus !== 'confirmada', detail: '' }));
+      const nac = [];
+      (n.calendar || []).forEach(c => {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(c.date || '')) return;
+        const d = new Date(c.date + 'T12:00:00');
+        const m = prov.find(x => iso10(x.d) === c.date && c.label.startsWith(x.title));
+        if (m) { m.detail = c.label.slice(m.title.length).replace(/^[\s:,]+/, ''); return; }
+        nac.push({ d, kind: 'nac', title: c.label, big: /^Elecciones generales/.test(c.label), est: /estimad/i.test(c.label) });
+      });
+      const groups = {};
+      prov.concat(nac).forEach(i => { (groups[iso10(i.d)] = groups[iso10(i.d)] || []).push(i); });
+      const keys = Object.keys(groups).sort();
       const today = startOfDay(new Date());
-      calEl.innerHTML = dated.map(i => `<li class="${[i.d < today ? 'is-past' : '', i.key ? 'is-key' : ''].join(' ')}"><span class="br-cal-date">${fmtDateShort(i.d)} ${i.d.getFullYear()}</span><span class="br-cal-dot"></span><span><span class="br-cal-label">${esc(i.label)}</span></span></li>`).join('')
-        + (undated.length ? `<li><span class="br-cal-date">Sin fecha</span><span class="br-cal-dot"></span><span><span class="br-cal-label">${undated.map(i => esc(i.label.split(':')[0])).join(', ')}</span></span></li>` : '');
+      let html = '', lastM = '', todayDone = false, k = 0;
+      keys.forEach(key => {
+        const d = new Date(key + 'T12:00:00'), gs = groups[key];
+        const mLbl = `${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+        if (!todayDone && d >= today) { html += `<div class="tl-today" id="ar-tl-today"><span>Hoy</span></div>`; todayDone = true; }
+        if (mLbl !== lastM) { html += `<div class="tl-month"><span>${esc(mLbl)}</span></div>`; lastM = mLbl; }
+        const past = d < today;
+        html += `<div class="tl-col ${k++ % 2 ? 'is-down' : 'is-up'}${past ? ' is-past' : ''}">
+          <div class="tl-cards">${gs.map(i => i.kind === 'prov'
+            ? `<button type="button" class="tl-card is-prov${i.tent ? ' is-tent' : ''}" data-ar-go="${i.iso}"><small>${i.tent ? 'Tentativa' : 'Confirmada'}</small><b>${esc(i.title)}</b><span>${esc(i.detail || i.sub)}</span></button>`
+            : `<div class="tl-card is-nac${i.big ? ' is-big' : ''}${i.est ? ' is-est' : ''}"><small>${i.est ? 'Nacional · estimado' : 'Nacional'}</small><span>${esc(i.title)}</span></div>`).join('')}</div>
+          <span class="tl-dot${gs.some(i => i.big) ? ' is-big' : ''}"></span>
+          <span class="tl-date">${d.getDate()} ${esc(MONTHS_SHORT[d.getMonth()])}</span></div>`;
+      });
+      calEl.innerHTML = `<div class="tl-track">${html}</div>`;
+      const und = cal.filter(x => !x.d);
+      const uEl = document.getElementById('ar-cal-undated');
+      if (uEl) uEl.innerHTML = und.length ? `<b>Todavía sin fecha (${und.length}):</b> ${und.map(x => `<button type="button" data-ar-go="${x.iso}">${esc(x.p.name)}<small>${esc(x.p.dateStatus || '')}</small></button>`).join('')}` : '';
+      root.querySelectorAll('[data-ar-go]').forEach(b => b.addEventListener('click', () => {
+        live.arSel = b.dataset.arGo; renderArMap();
+        const mp = document.getElementById('ar-sec-mapa'); if (mp) mp.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }));
+      const wrap = document.getElementById('ar-cal-wrap');
+      const upd = () => { if (!wrap) return; wrap.classList.toggle('at-start', calEl.scrollLeft < 8); wrap.classList.toggle('at-end', calEl.scrollLeft + calEl.clientWidth > calEl.scrollWidth - 8); };
+      root.querySelectorAll('[data-tl]').forEach(b => b.addEventListener('click', () => calEl.scrollBy({ left: +b.dataset.tl * calEl.clientWidth * 0.8, behavior: 'smooth' })));
+      calEl.addEventListener('scroll', upd, { passive: true });
+      requestAnimationFrame(() => { const t = document.getElementById('ar-tl-today'); if (t) calEl.scrollLeft = Math.max(0, t.offsetLeft - Math.min(260, calEl.clientWidth * 0.12)); upd(); });
     }
     wireHemicycleHover(root);
     activateFaces(root);
