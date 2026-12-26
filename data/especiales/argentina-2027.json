@@ -1,7 +1,7 @@
 {
  "id": "argentina-2027",
  "title": "Elecciones 2027",
- "updatedAt": "2026-12-26T12:00:00-03:00",
+ "updatedAt": "2026-12-26T18:00:00-03:00",
  "lede": "El 24 de octubre de 2027 la Argentina elige presidente y vice, renueva 130 de las 257 bancas de Diputados y 24 de las 72 del Senado (ocho provincias). Javier Milei va por la reelección después de ganar las legislativas de 2025 con el 40,7% y quedar como primera minoría en Diputados; enfrente, Axel Kicillof se perfila como la principal figura del peronismo. A un año de la votación, las encuestas muestran un escenario parejo, la desaprobación del Gobierno ronda el 60% y no habrá PASO: el Congreso sancionó en diciembre su suspensión para 2027 (falta la publicación en el Boletín Oficial). Neuquén abre el calendario provincial el 14 de febrero, Chubut vota el 21 de marzo, Misiones el 4 de abril, Tucumán el 9 de mayo, Salta el 16 de mayo y Santa Fe el 13 de junio.",
  "dates": {
   "paso": "2027-08-08",
@@ -2737,12 +2737,18 @@
     {
      "name": "Jorge Macri",
      "party": "PRO",
-     "note": "Confirmó que será candidato a la reelección: 'Voy a ser candidato a jefe de Gobierno el año que viene'. Negocia una alianza con LLA (Buenos Aires Times 20/12/2026, BAE Negocios, iProfesional)."
+     "note": "Confirmó que será candidato a la reelección: 'Voy a ser candidato a jefe de Gobierno el año que viene'. Negocia una alianza con LLA (Buenos Aires Times 20/12/2026, BAE Negocios, iProfesional).",
+     "wiki": "Jorge_Macri",
+     "side": "oficialismo",
+     "sideNote": "Es el jefe de Gobierno"
     },
     {
      "name": "Horacio Rodríguez Larreta",
      "party": "espacio propio (ex PRO)",
-     "note": "Posible: anunció su intención de competir (El Litoral) y su alianza sigue sin definir (Letra P 19/11/2026). Provisorio."
+     "note": "Posible: anunció su intención de competir (El Litoral) y su alianza sigue sin definir (Letra P 19/11/2026). Provisorio.",
+     "wiki": "Horacio_Rodríguez_Larreta",
+     "side": "oposicion",
+     "sideNote": "Ex PRO, compite con espacio propio"
     }
    ],
    "gov2023": {
@@ -2801,7 +2807,10 @@
     "party": "PRO",
     "since": "2023-12",
     "wiki": "Jorge_Macri",
-    "lean": "center-right"
+    "lean": "center-right",
+    "relation": "Fue en alianza con LLA en 2025 (lista común Alianza La Libertad Avanza con el PRO)",
+    "allianceLLA2025": true,
+    "relationSource": "https://www.perfil.com/noticias/politica/lla-acordo-con-cinco-gobernadores-y-jugara-con-pro-en-siete-provincias.phtml"
    },
    "senate2027": false,
    "candidatesNote": "El acuerdo PRO-LLA está en negociación (Buenos Aires Times 20/12/2026): en una de las variantes, Macri encabeza y LLA lleva a Pilar Ramírez en la lista de legisladores. El peronismo no tiene candidato definido. Puede reelegir (primer mandato) y quiere hacerlo.",
@@ -2863,22 +2872,33 @@
     {
      "name": "Diego Santilli",
      "party": "PRO / alianza con LLA",
-     "note": "Posible: jefe de Gabinete de la Nación. Lo miden como el principal candidato del espacio LLA-PRO (DC Consultores vía iProfesional 5/12/2026; Vozna vía Letra P 29/9/2026; Zuban Córdoba vía Perfil). No hay lanzamiento. Provisorio."
+     "note": "Posible: jefe de Gabinete de la Nación. Lo miden como el principal candidato del espacio LLA-PRO (DC Consultores vía iProfesional 5/12/2026; Vozna vía Letra P 29/9/2026; Zuban Córdoba vía Perfil). No hay lanzamiento. Provisorio.",
+     "wiki": "Diego_Santilli",
+     "side": "oposicion"
     },
     {
      "name": "Gabriel Katopodis",
      "party": "PJ / Fuerza Patria",
-     "note": "Posible: lo mencionan Río Negro (19/12/2026) y La Política Online, y lo miden DC Consultores y Vozna. Provisorio."
+     "note": "Posible: lo mencionan Río Negro (19/12/2026) y La Política Online, y lo miden DC Consultores y Vozna. Provisorio.",
+     "wiki": "Gabriel_Katopodis",
+     "side": "oficialismo",
+     "sideNote": "PJ / Fuerza Patria, frente del gobernador"
     },
     {
      "name": "Jorge Ferraresi",
      "party": "PJ / MDF",
-     "note": "Posible: propuesto por Andrés Larroque (Letra P); lo mencionan Río Negro (19/12/2026) y DC Consultores. Provisorio."
+     "note": "Posible: propuesto por Andrés Larroque (Letra P); lo mencionan Río Negro (19/12/2026) y DC Consultores. Provisorio.",
+     "wiki": "Jorge_Ferraresi",
+     "side": "oficialismo",
+     "sideNote": "PJ / MDF, sector del gobernador dentro de Fuerza Patria"
     },
     {
      "name": "Sergio Massa",
      "party": "Frente Renovador / Fuerza Patria",
-     "note": "Posible: lo miden Vozna (Letra P) y DC Consultores (iProfesional). No se postuló públicamente. Provisorio."
+     "note": "Posible: lo miden Vozna (Letra P) y DC Consultores (iProfesional). No se postuló públicamente. Provisorio.",
+     "wiki": "Sergio_Massa",
+     "side": "oficialismo",
+     "sideNote": "Frente Renovador, socio de Fuerza Patria"
     }
    ],
    "gov2023": {
@@ -2937,7 +2957,10 @@
     "party": "PJ / Fuerza Patria (ex Unión por la Patria)",
     "since": "2019-12-10",
     "wiki": "Axel_Kicillof",
-    "lean": "center-left"
+    "lean": "center-left",
+    "relation": "Compitió contra LLA en 2025 (Fuerza Patria)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "ephOther": [
@@ -3026,7 +3049,10 @@
     {
      "name": "Gustavo Saadi",
      "party": "PJ",
-     "note": "Precandidato lanzado a suceder a Jalil, con respaldo del gobernador ('ya saben quién es mi candidato'). Lo informan Letra P, La Política Online y El Ancasti (19/11/2026). El PJ busca una compañera de fórmula. Provisorio."
+     "note": "Precandidato lanzado a suceder a Jalil, con respaldo del gobernador ('ya saben quién es mi candidato'). Lo informan Letra P, La Política Online y El Ancasti (19/11/2026). El PJ busca una compañera de fórmula. Provisorio.",
+     "wiki": "Gustavo_Saadi",
+     "side": "oficialismo",
+     "sideNote": "Candidato a sucesor con respaldo de Jalil"
     }
    ],
    "gov2023": {
@@ -3085,7 +3111,10 @@
     "party": "PJ",
     "since": "2019-12",
     "wiki": "Raúl_Jalil",
-    "lean": "center-left"
+    "lean": "center-left",
+    "relation": "Compitió contra LLA en 2025 (Fuerza Patria)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.elancasti.com.ar/edicion-impresa/el-oficialismo-local-logro-ponerle-un-freno-al-tsunami-libertario-n597502"
    },
    "senate2027": true,
    "candidatesNote": "Jalil no buscaría un tercer mandato y tiene la oferta de ser candidato a senador nacional en 2027, sin decisión (Letra P 7/12/2026; La Política Online). LLA no tiene candidato definido.",
@@ -3153,22 +3182,28 @@
     {
      "name": "Leandro Zdero",
      "party": "UCR / alianza con LLA",
-     "note": "Posible: admitió que trabaja en la posibilidad de un nuevo mandato; no hay anuncio formal (Perfil). Ratificó la alianza con Milei. Provisorio."
+     "note": "Posible: admitió que trabaja en la posibilidad de un nuevo mandato; no hay anuncio formal (Perfil). Ratificó la alianza con Milei. Provisorio.",
+     "wiki": "Leandro_Zdero",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Javier Martínez",
      "party": "PJ",
-     "note": "Precandidato lanzado: intendente de Margarita Belén con licencia desde agosto para competir por la gobernación (Letra P 19/10/2026; Perfil 27/10/2026). Provisorio."
+     "note": "Precandidato lanzado: intendente de Margarita Belén con licencia desde agosto para competir por la gobernación (Letra P 19/10/2026; Perfil 27/10/2026). Provisorio.",
+     "side": "oposicion"
     },
     {
      "name": "Juan Manuel García",
      "party": "PJ",
-     "note": "Posible: intendente de Machagai; lo mencionan Perfil (27/10/2026) y Letra P. Provisorio."
+     "note": "Posible: intendente de Machagai; lo mencionan Perfil (27/10/2026) y Letra P. Provisorio.",
+     "side": "oposicion"
     },
     {
      "name": "Santiago Pérez Pons",
      "party": "PJ",
-     "note": "Posible: diputado provincial y exministro de Economía; lo mencionan Perfil (27/10/2026) y Letra P. Provisorio."
+     "note": "Posible: diputado provincial y exministro de Economía; lo mencionan Perfil (27/10/2026) y Letra P. Provisorio.",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -3227,7 +3262,10 @@
     "party": "UCR (alianza con LLA en 2025)",
     "since": "2023-12",
     "wiki": "Leandro_Zdero",
-    "lean": "center-right"
+    "lean": "center-right",
+    "relation": "Fue en alianza con LLA en 2025",
+    "allianceLLA2025": true,
+    "relationSource": "https://www.perfil.com/noticias/politica/lla-acordo-con-cinco-gobernadores-y-jugara-con-pro-en-siete-provincias.phtml"
    },
    "senate2027": false,
    "candidatesNote": "Capitanich anunció que no será candidato a gobernador. El PJ definiría su fórmula en la interna abierta del 4/7/2027. Zdero puede reelegir (primer mandato).",
@@ -3295,12 +3333,16 @@
     {
      "name": "Ignacio Torres",
      "party": "Despierta Chubut (UCR, PRO, Partido Acción Chubutense, Primero Chubut y vecinales)",
-     "note": "Candidato a la reelección. Su compañero de fórmula se anunciaría tras la interna del 10/1 (Letra P, Ámbito 23/12/2026, LM Neuquén). Provisorio hasta que la Junta oficialice las listas, el 15/1."
+     "note": "Candidato a la reelección. Su compañero de fórmula se anunciaría tras la interna del 10/1 (Letra P, Ámbito 23/12/2026, LM Neuquén). Provisorio hasta que la Junta oficialice las listas, el 15/1.",
+     "wiki": "Ignacio_Agustín_Torres",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Juan Pablo Luque",
      "party": "Unidos por Chubut (PJ, Frente Renovador y otros)",
-     "note": "Fórmula oficializada por el frente: Luque gobernador y Dante Bowen (intendente de Dolavon) vice (Ámbito 23/12/2026, Letra P, Cholila Online). Provisorio hasta que la Junta oficialice las listas."
+     "note": "Fórmula oficializada por el frente: Luque gobernador y Dante Bowen (intendente de Dolavon) vice (Ámbito 23/12/2026, Letra P, Cholila Online). Provisorio hasta que la Junta oficialice las listas.",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -3359,7 +3401,10 @@
     "party": "PRO / Despierta Chubut",
     "since": "2023-12",
     "wiki": "Ignacio_Agustín_Torres",
-    "lean": "center-right"
+    "lean": "center-right",
+    "relation": "Compitió contra LLA en 2025 (Despierta Chubut, en el espacio Provincias Unidas)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": true,
    "ephOther": [
@@ -3438,22 +3483,32 @@
     {
      "name": "Martín Llaryora",
      "party": "Hacemos Unidos por Córdoba",
-     "note": "Busca la reelección: activó juntas promotoras de campaña (La Política Online; Perfil). Sin lanzamiento formal. Provisorio."
+     "note": "Busca la reelección: activó juntas promotoras de campaña (La Política Online; Perfil). Sin lanzamiento formal. Provisorio.",
+     "wiki": "Martín_Llaryora",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Gabriel Bornoroni",
      "party": "La Libertad Avanza",
-     "note": "Precandidato lanzado: Karina Milei lo presentó como candidato a gobernador el 12/12/2026 en el estadio Atenas (Conclusión, El Ancasti, Diario Panorama, Perfil). Provisorio."
+     "note": "Precandidato lanzado: Karina Milei lo presentó como candidato a gobernador el 12/12/2026 en el estadio Atenas (Conclusión, El Ancasti, Diario Panorama, Perfil). Provisorio.",
+     "wiki": "Gabriel_Bornoroni",
+     "side": "oposicion"
     },
     {
      "name": "Rodrigo de Loredo",
      "party": "UCR",
-     "note": "Precandidato: Letra P (16/12/2026) lo nombra candidato radical a gobernador y Perfil informa que disputa el liderazgo opositor. Su alianza con LLA no está definida. Provisorio."
+     "note": "Precandidato: Letra P (16/12/2026) lo nombra candidato radical a gobernador y Perfil informa que disputa el liderazgo opositor. Su alianza con LLA no está definida. Provisorio.",
+     "wiki": "Rodrigo_de_Loredo",
+     "side": "oposicion",
+     "sideNote": "UCR, opositora al PJ cordobés"
     },
     {
      "name": "Luis Juez",
      "party": "Frente Cívico",
-     "note": "Posible: aliado de Bornoroni; dice que es 'secundario quién encabeza la lista' (Letra P 16/12/2026, Perfil). Provisorio."
+     "note": "Posible: aliado de Bornoroni; dice que es 'secundario quién encabeza la lista' (Letra P 16/12/2026, Perfil). Provisorio.",
+     "wiki": "Luis_Juez",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -3512,7 +3567,10 @@
     "party": "PJ / Hacemos Unidos por Córdoba",
     "since": "2023-12",
     "wiki": "Martín_Llaryora",
-    "lean": "center"
+    "lean": "center",
+    "relation": "Compitió contra LLA en 2025 (lista Provincias Unidas)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": true,
    "ephOther": [
@@ -3630,7 +3688,10 @@
     "party": "UCR / Vamos Corrientes",
     "since": "2025-12",
     "wiki": "Juan_Pablo_Valdés",
-    "lean": "center"
+    "lean": "center",
+    "relation": "Compitió contra LLA en 2025 (Vamos Corrientes)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": true,
    "candidatesNote": "Sin elección de gobernador en 2027.",
@@ -3698,17 +3759,22 @@
     {
      "name": "Rogelio Frigerio",
      "party": "Juntos por Entre Ríos (PRO), posible alianza con LLA",
-     "note": "Posible candidato a la reelección: no la confirmó (Cholila Online 19/12/2026; Letra P). Provisorio."
+     "note": "Posible candidato a la reelección: no la confirmó (Cholila Online 19/12/2026; Letra P). Provisorio.",
+     "wiki": "Rogelio_Frigerio_(nieto)",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Juan José Bahillo",
      "party": "PJ",
-     "note": "Precandidato: lo respaldan Bahl, Michel, Bordet, la presidenta del PJ Silvia Moreno e intendentes (Letra P 30/11/2026). Lo mide Pulso Research. Provisorio."
+     "note": "Precandidato: lo respaldan Bahl, Michel, Bordet, la presidenta del PJ Silvia Moreno e intendentes (Letra P 30/11/2026). Lo mide Pulso Research. Provisorio.",
+     "side": "oposicion"
     },
     {
      "name": "Gustavo Bastián",
      "party": "PJ (sector MDF / Kicillof)",
-     "note": "Precandidato: intendente de San José; pide internas (Letra P 30/11/2026). Provisorio."
+     "note": "Precandidato: intendente de San José; pide internas (Letra P 30/11/2026). Provisorio.",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -3767,7 +3833,10 @@
     "party": "PRO (aliado de LLA en 2025)",
     "since": "2023-12",
     "wiki": "Rogelio_Frigerio_(nieto)",
-    "lean": "center-right"
+    "lean": "center-right",
+    "relation": "Fue en alianza con LLA en 2025 (Alianza La Libertad Avanza)",
+    "allianceLLA2025": true,
+    "relationSource": "https://www.perfil.com/noticias/politica/lla-acordo-con-cinco-gobernadores-y-jugara-con-pro-en-siete-provincias.phtml"
    },
    "senate2027": false,
    "ephOther": [
@@ -3860,7 +3929,9 @@
     {
      "name": "Yanina Insfrán",
      "party": "PJ",
-     "note": "Posible: hija del gobernador y diputada provincial desde 2019; la mencionan Letra P, Perfil y Contexto Tucumán tras el fallo. Provisorio."
+     "note": "Posible: hija del gobernador y diputada provincial desde 2019; la mencionan Letra P, Perfil y Contexto Tucumán tras el fallo. Provisorio.",
+     "side": "oficialismo",
+     "sideNote": "PJ, hija del gobernador"
     }
    ],
    "gov2023": {
@@ -3919,7 +3990,10 @@
     "party": "PJ / Frente de la Victoria",
     "since": "1995-12-10",
     "wiki": "Gildo_Insfrán",
-    "lean": "center-left"
+    "lean": "center-left",
+    "relation": "Compitió contra LLA en 2025 (Frente de la Victoria)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "candidatesNote": "El 22/12/2026 la Corte Suprema declaró, por unanimidad, inconstitucional la cláusula transitoria cuarta de la Constitución de Formosa (reforma 2025), que contaba el mandato actual como primero. Insfrán no puede ser candidato en 2027 y el vicegobernador Eber Solís tampoco (causa CSJ 2218/2025, 'Confederación Frente Amplio Formoseño c/ Formosa, Provincia de s/ acción declarativa'). Fuentes: Los Andes, Ámbito, iProfesional, Parlamentario, Palabras del Derecho, todas del 22/12/2026. Provisorio hasta la publicación del fallo. El mandato de Insfrán vence el 10/12/2027. Insfrán criticó el fallo ('peligroso precedente para el federalismo').",
@@ -3987,17 +4061,23 @@
     {
      "name": "Carlos Sadir",
      "party": "UCR / Frente Jujuy Crece",
-     "note": "Confirmó que será candidato a la reelección (video del 22/12/2026), en ruptura con Gerardo Morales; pidió la renuncia de todo su gabinete (Todo Jujuy, La Nación, Perfil, Los Andes, 22/12/2026)."
+     "note": "Confirmó que será candidato a la reelección (video del 22/12/2026), en ruptura con Gerardo Morales; pidió la renuncia de todo su gabinete (Todo Jujuy, La Nación, Perfil, Los Andes, 22/12/2026).",
+     "wiki": "Carlos_Sadir",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Ezequiel Atauche",
      "party": "La Libertad Avanza",
-     "note": "Posible: senador nacional; lo mencionan La Nación (22/12/2026) y Letra P. Provisorio."
+     "note": "Posible: senador nacional; lo mencionan La Nación (22/12/2026) y Letra P. Provisorio.",
+     "wiki": "Ezequiel_Atauche",
+     "side": "oposicion"
     },
     {
      "name": "Manuel Quintar",
      "party": "La Libertad Avanza",
-     "note": "Posible: diputado nacional; lo mencionan La Nación (22/12/2026) y Letra P. Provisorio."
+     "note": "Posible: diputado nacional; lo mencionan La Nación (22/12/2026) y Letra P. Provisorio.",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -4056,7 +4136,10 @@
     "party": "UCR / Frente Jujuy Crece",
     "since": "2023-12",
     "wiki": "Carlos_Sadir",
-    "lean": "center"
+    "lean": "center",
+    "relation": "Compitió contra LLA en 2025 (Frente Jujuy Crece, en el espacio Provincias Unidas)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "candidatesNote": "Sadir puede reelegir (una reelección inmediata) y va por ella. Descartó una alianza con LLA (Letra P). El peronismo no tiene candidato definido.",
@@ -4161,7 +4244,10 @@
     "party": "PJ",
     "since": "2019-12",
     "wiki": "Sergio_Ziliotto",
-    "lean": "center-left"
+    "lean": "center-left",
+    "relation": "Compitió contra LLA en 2025 (Frente Defendamos La Pampa)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": true,
    "candidatesNote": "Ziliotto no puede reelegir. Todavía no hay candidaturas confirmadas por fuentes oficiales o por al menos dos medios.",
@@ -4229,7 +4315,9 @@
     {
      "name": "Martín Menem",
      "party": "La Libertad Avanza",
-     "note": "Posible: presidente de Diputados; evitó confirmar y dice que LLA tendrá candidato (El Intransigente, julio 2026; El Cronista; Letra P lo ubica al frente de la oposición). Provisorio."
+     "note": "Posible: presidente de Diputados; evitó confirmar y dice que LLA tendrá candidato (El Intransigente, julio 2026; El Cronista; Letra P lo ubica al frente de la oposición). Provisorio.",
+     "wiki": "Martín_Menem",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -4280,7 +4368,10 @@
     "party": "PJ",
     "since": "2019-12",
     "wiki": "Ricardo_Quintela",
-    "lean": "center-left"
+    "lean": "center-left",
+    "relation": "Compitió contra LLA en 2025 (Federales Defendamos La Rioja)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "candidatesNote": "Quintela no puede reelegir. El PJ todavía no definió candidato ni mecanismo para elegirlo.",
@@ -4348,27 +4439,41 @@
     {
      "name": "Luis Petri",
      "party": "La Libertad Avanza",
-     "note": "Posible: busca la candidatura; Cornejo exige que el candidato de la alianza sea radical (Letra P 23/12/2026, LPO). Provisorio"
+     "note": "Posible: busca la candidatura; Cornejo exige que el candidato de la alianza sea radical (Letra P 23/12/2026, LPO). Provisorio",
+     "wiki": "Luis_Petri",
+     "side": "oposicion",
+     "sideNote": "LLA fue en alianza con Cambia Mendoza en 2025, pero no es del partido del gobernador y Cornejo exige un candidato radical: aliado parcial"
     },
     {
      "name": "Tadeo García Zalazar",
      "party": "UCR / Cambia Mendoza",
-     "note": "Posible: ministro de Educación con aspiraciones (Letra P 23/12/2026, Sitio Andino). Provisorio"
+     "note": "Posible: ministro de Educación con aspiraciones (Letra P 23/12/2026, Sitio Andino). Provisorio",
+     "wiki": "Tadeo_García_Zalazar",
+     "side": "oficialismo",
+     "sideNote": "UCR / Cambia Mendoza, ministro de Cornejo"
     },
     {
      "name": "Natalio Mema",
      "party": "Cambia Mendoza (PD)",
-     "note": "Posible: ministro de Gobierno con aspiraciones (Letra P 23/12/2026, Sitio Andino). Provisorio"
+     "note": "Posible: ministro de Gobierno con aspiraciones (Letra P 23/12/2026, Sitio Andino). Provisorio",
+     "wiki": "Natalio_Mema",
+     "side": "oficialismo",
+     "sideNote": "Cambia Mendoza, ministro de Cornejo"
     },
     {
      "name": "Ulpiano Suárez",
      "party": "UCR / Cambia Mendoza",
-     "note": "Precandidato lanzado: dijo que competirá por la gobernación (MDZ, Letra P 23/12/2026). Provisorio"
+     "note": "Precandidato lanzado: dijo que competirá por la gobernación (MDZ, Letra P 23/12/2026). Provisorio",
+     "wiki": "Ulpiano_Suárez",
+     "side": "oficialismo",
+     "sideNote": "UCR / Cambia Mendoza"
     },
     {
      "name": "Matías Stevanato",
      "party": "PJ",
-     "note": "Posible: intendente de Maipú, se mostró dispuesto a encabezar (Letra P 23/12/2026). Provisorio"
+     "note": "Posible: intendente de Maipú, se mostró dispuesto a encabezar (Letra P 23/12/2026). Provisorio",
+     "wiki": "Matías_Stevanato",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -4427,7 +4532,10 @@
     "party": "UCR / Cambia Mendoza (aliado de LLA)",
     "since": "2023-12",
     "wiki": "Alfredo_Cornejo",
-    "lean": "center-right"
+    "lean": "center-right",
+    "relation": "Fue en alianza con LLA en 2025",
+    "allianceLLA2025": true,
+    "relationSource": "https://www.perfil.com/noticias/politica/lla-acordo-con-cinco-gobernadores-y-jugara-con-pro-en-siete-provincias.phtml"
    },
    "senate2027": true,
    "candidatesNote": "Cornejo no puede reelegir. Sin PASO, la candidatura oficialista se define por negociación de la UCR y con LLA. Además de los listados, Letra P menciona a Raúl Rufeil (UCR, San Martín) y a Florencia Destéfanis (PJ, Santa Rosa).",
@@ -4496,17 +4604,22 @@
     {
      "name": "Hugo Passalacqua",
      "party": "Movimiento por lo que Viene",
-     "note": "Candidato anunciado: confirmó el 27/11/2026 que va por la reelección (Letra P, Primera Edición). Provisorio"
+     "note": "Candidato anunciado: confirmó el 27/11/2026 que va por la reelección (Letra P, Primera Edición). Provisorio",
+     "wiki": "Hugo_Passalacqua",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Adrián Núñez",
      "party": "La Libertad Avanza",
-     "note": "Precandidato lanzado: presidente de LLA Misiones, anunció su candidatura el 13/11/2026 (Infobae, MisionesOnline, Letra P). Diego Hartfield también aspira; la conducción nacional decide. Provisorio"
+     "note": "Precandidato lanzado: presidente de LLA Misiones, anunció su candidatura el 13/11/2026 (Infobae, MisionesOnline, Letra P). Diego Hartfield también aspira; la conducción nacional decide. Provisorio",
+     "side": "oposicion"
     },
     {
      "name": "Leonardo 'Lalo' Stelatto",
      "party": "Unión Independiente (UNI)",
-     "note": "Posible: lo mencionan Letra P y LPO como carta del rovirismo; él no lo confirmó. Provisorio"
+     "note": "Posible: lo mencionan Letra P y LPO como carta del rovirismo; él no lo confirmó. Provisorio",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -4565,7 +4678,10 @@
     "party": "Movimiento por lo que Viene (ex Frente Renovador de la Concordia)",
     "since": "2023-12",
     "wiki": "Hugo_Passalacqua",
-    "lean": "center"
+    "lean": "center",
+    "relation": "Compitió contra LLA en 2025 (Renovador de la Concordia NEO)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "candidatesNote": "Passalacqua puede reelegir (primer mandato consecutivo). Carlos Rovira dijo que no será candidato. En el oficialismo, Sartori habló del apoyo de 77 intendentes.",
@@ -4634,32 +4750,43 @@
     {
      "name": "Rolando Figueroa – Julieta Corroza",
      "party": "Comunidad (más 10 sellos de apoyo)",
-     "note": "Fórmula inscripta, va por la reelección; no aparece entre las observadas. Provisorio hasta ver la oficialización publicada"
+     "note": "Fórmula inscripta, va por la reelección; no aparece entre las observadas. Provisorio hasta ver la oficialización publicada",
+     "wiki": "Rolando_Figueroa",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Jorge Sobisch – Adolfo Fabián Vilouta",
      "party": "Más por Neuquén (más 3 sellos de apoyo)",
-     "note": "Fórmula inscripta; la observación por Ficha Limpia afecta su lista de diputados, no la fórmula. Provisorio"
+     "note": "Fórmula inscripta; la observación por Ficha Limpia afecta su lista de diputados, no la fórmula. Provisorio",
+     "wiki": "Jorge_Sobisch",
+     "side": "oposicion"
     },
     {
      "name": "Pablo Todero – Silvia Sapag",
      "party": "Neuquén Solidario / Nosotros Queremos Neuquén",
-     "note": "Fórmula inscripta. Provisorio"
+     "note": "Fórmula inscripta. Provisorio",
+     "side": "oposicion"
     },
     {
      "name": "Francisco Sánchez – Leandro Sfeir",
      "party": "Cumplir",
-     "note": "Fórmula inscripta. Provisorio"
+     "note": "Fórmula inscripta. Provisorio",
+     "wiki": "Francisco_Sánchez_(político_argentino)",
+     "side": "oposicion",
+     "sideNote": "Ex diputado nacional por Neuquén y ex secretario de Culto"
     },
     {
      "name": "Paula Sánchez – Leticia Mazzuca",
      "party": "Libres del Sur",
-     "note": "Fórmula inscripta. Provisorio"
+     "note": "Fórmula inscripta. Provisorio",
+     "side": "oposicion"
     },
     {
      "name": "Andrés Blanco – Mary Machado",
      "party": "Frente de Izquierda-Unidad",
-     "note": "Fórmula inscripta. Provisorio"
+     "note": "Fórmula inscripta. Provisorio",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -4718,7 +4845,10 @@
     "party": "Comunidad / La Neuquinidad",
     "since": "2023-12",
     "wiki": "Rolando_Figueroa",
-    "lean": "center"
+    "lean": "center",
+    "relation": "Compitió contra LLA en 2025 (La Neuquinidad)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "decree": {
@@ -4844,17 +4974,24 @@
     {
      "name": "Alberto Weretilneck",
      "party": "Juntos Somos Río Negro",
-     "note": "Posible: puede reelegir; dijo que la candidatura se define más adelante y que no se 'autoproclama' (El Cordillerano, LM Cipolletti). Provisorio"
+     "note": "Posible: puede reelegir; dijo que la candidatura se define más adelante y que no se 'autoproclama' (El Cordillerano, LM Cipolletti). Provisorio",
+     "wiki": "Alberto_Weretilneck",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "María Emilia Soria",
      "party": "PJ",
-     "note": "Precandidata lanzada: intendenta de General Roca (Letra P, Agencia Nova). Provisorio"
+     "note": "Precandidata lanzada: intendenta de General Roca (Letra P, Agencia Nova). Provisorio",
+     "wiki": "María_Emilia_Soria",
+     "side": "oposicion"
     },
     {
      "name": "Aníbal Tortoriello",
      "party": "La Libertad Avanza / PRO",
-     "note": "Precandidato lanzado: diputado nacional (LPO, La Política Río Negro). Provisorio"
+     "note": "Precandidato lanzado: diputado nacional (LPO, La Política Río Negro). Provisorio",
+     "wiki": "en:Aníbal_Tortoriello",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -4913,7 +5050,10 @@
     "party": "Juntos Somos Río Negro",
     "since": "2023-12",
     "wiki": "Alberto_Weretilneck",
-    "lean": "center"
+    "lean": "center",
+    "relation": "Compitió contra LLA en 2025 (Juntos Defendemos Río Negro)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "candidatesNote": "Weretilneck puede ir por otro mandato y no lo anunció formalmente.",
@@ -4980,17 +5120,24 @@
     {
      "name": "Gustavo Sáenz",
      "party": "Partido Identidad Salteña",
-     "note": "Posible: no oficializó la candidatura. Su ministro de Gobierno, Ignacio Jarsún, dice que puede y que 'no hay plan B' (Salta Zoom, Salta al Instante, Voces Críticas). La habilitación se discute por el art. 140 reformado en 2021; según Impacto Castex hay una acción declarativa de certeza ante la Corte provincial. Provisorio"
+     "note": "Posible: no oficializó la candidatura. Su ministro de Gobierno, Ignacio Jarsún, dice que puede y que 'no hay plan B' (Salta Zoom, Salta al Instante, Voces Críticas). La habilitación se discute por el art. 140 reformado en 2021; según Impacto Castex hay una acción declarativa de certeza ante la Corte provincial. Provisorio",
+     "wiki": "Gustavo_Sáenz",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Emilia Orozco",
      "party": "La Libertad Avanza",
-     "note": "Posible: senadora nacional; LLA proyecta candidatura propia (Letra P, El Tribuno). Provisorio"
+     "note": "Posible: senadora nacional; LLA proyecta candidatura propia (Letra P, El Tribuno). Provisorio",
+     "wiki": "Emilia_Orozco",
+     "side": "oposicion"
     },
     {
      "name": "Juan Manuel Urtubey",
      "party": "PJ",
-     "note": "Posible: ex gobernador (Letra P, Impacto Castex). Provisorio"
+     "note": "Posible: ex gobernador (Letra P, Impacto Castex). Provisorio",
+     "wiki": "Juan_Manuel_Urtubey",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -5049,7 +5196,10 @@
     "party": "Partido Identidad Salteña",
     "since": "2019-12",
     "wiki": "Gustavo_Sáenz",
-    "lean": "center"
+    "lean": "center",
+    "relation": "Compitió contra LLA en 2025 (Primero los Salteños)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "candidatesNote": "El fallo de la Corte Suprema sobre Insfrán (22/12/2026) aclara en su considerando 12 que no se pronuncia sobre otras provincias (Qué Pasa Salta 22/12/2026); en Salta no descartan un pronunciamiento local después de la feria de enero. Si Sáenz no puede competir, se mencionan Jarsún, Durand y Flavia Royón.",
@@ -5119,7 +5269,10 @@
     {
      "name": "Marcelo Orrego",
      "party": "Por San Juan / Producción y Trabajo",
-     "note": "Posible: puede reelegir; no hizo un anuncio formal (Diario La Ventana, Diario de Cuyo). Provisorio"
+     "note": "Posible: puede reelegir; no hizo un anuncio formal (Diario La Ventana, Diario de Cuyo). Provisorio",
+     "wiki": "Marcelo_Orrego",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     }
    ],
    "gov2023": {
@@ -5178,7 +5331,10 @@
     "party": "Producción y Trabajo / Por San Juan",
     "since": "2023-12",
     "wiki": "Marcelo_Orrego",
-    "lean": "center-right"
+    "lean": "center-right",
+    "relation": "Compitió contra LLA en 2025 (Por San Juan)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "candidatesNote": "La Libertad Avanza no tiene candidato definido y puede aliarse con Orrego. El peronismo no tiene candidato confirmado.",
@@ -5246,12 +5402,18 @@
     {
      "name": "Claudio Poggi",
      "party": "Avanzar San Luis / Ahora San Luis",
-     "note": "Posible: puede reelegir; no anunció (El Destape 15/9/2026: 'todo indica que avanza hacia su postulación'; Letra P, diciembre de 2026). Provisorio"
+     "note": "Posible: puede reelegir; no anunció (El Destape 15/9/2026: 'todo indica que avanza hacia su postulación'; Letra P, diciembre de 2026). Provisorio",
+     "wiki": "Claudio_Poggi",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Bartolomé Abdala",
      "party": "La Libertad Avanza",
-     "note": "Posible: senador nacional, expresó que quiere disputar la gobernación; la decisión es de Karina Milei (El Destape, Letra P). Provisorio"
+     "note": "Posible: senador nacional, expresó que quiere disputar la gobernación; la decisión es de Karina Milei (El Destape, Letra P). Provisorio",
+     "wiki": "Bartolomé_Abdala",
+     "side": "oposicion",
+     "sideNote": "LLA; en 2025 no hubo alianza con Poggi sino un retiro de listas del oficialismo"
     }
    ],
    "gov2023": {
@@ -5310,7 +5472,9 @@
     "party": "Avanzar San Luis / Cambia San Luis",
     "since": "2023-12",
     "wiki": "Claudio_Poggi",
-    "lean": "center-right"
+    "lean": "center-right",
+    "relation": "No presentó listas propias a cargos nacionales en 2025; LLA compitió sin alianza con su frente",
+    "relationSource": "https://www.perfil.com/noticias/politica/lla-acordo-con-cinco-gobernadores-y-jugara-con-pro-en-siete-provincias.phtml"
    },
    "senate2027": false,
    "candidatesNote": "Peronismo dividido: Alberto Rodríguez Saá preside el PJ y no definió (Letra P lo ve fuera de la carrera); Adolfo Rodríguez Saá anunció que será candidato a convencional constituyente.",
@@ -5379,17 +5543,23 @@
     {
      "name": "Claudio Vidal",
      "party": "SER Santa Cruz / Por Santa Cruz",
-     "note": "Anunció que busca la reelección (Ámbito 6/8/2026, Letra P). Provisorio"
+     "note": "Anunció que busca la reelección (Ámbito 6/8/2026, Letra P). Provisorio",
+     "wiki": "Claudio_Vidal",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Jairo Guzmán",
      "party": "La Libertad Avanza",
-     "note": "Precandidato lanzado: diputado nacional, confirmó que será candidato y descartó acuerdos con Vidal y Grasso (ADNSUR / La Opinión Austral, 21/8/2026; Diario Nuevo Día). Provisorio"
+     "note": "Precandidato lanzado: diputado nacional, confirmó que será candidato y descartó acuerdos con Vidal y Grasso (ADNSUR / La Opinión Austral, 21/8/2026; Diario Nuevo Día). Provisorio",
+     "side": "oposicion"
     },
     {
      "name": "José María Carambia",
      "party": "espacio propio",
-     "note": "Precandidato lanzado: senador nacional, anunció en abril de 2026 que disputará la gobernación (Diario Nuevo Día, Letra P). Provisorio"
+     "note": "Precandidato lanzado: senador nacional, anunció en abril de 2026 que disputará la gobernación (Diario Nuevo Día, Letra P). Provisorio",
+     "wiki": "José_María_Carambia",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -5448,7 +5618,10 @@
     "party": "SER Santa Cruz / Por Santa Cruz",
     "since": "2023-12",
     "wiki": "Claudio_Vidal",
-    "lean": "center"
+    "lean": "center",
+    "relation": "Compitió contra LLA en 2025 (Por Santa Cruz, en el espacio Provincias Unidas)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "candidatesNote": "En el PJ se mencionan Pablo Grasso (Río Gallegos) y Javier Belloni (El Calafate), sin definición. Diario Nuevo Día también registra la aspiración de Garrido.",
@@ -5516,17 +5689,24 @@
     {
      "name": "Maximiliano Pullaro",
      "party": "Unidos para Cambiar Santa Fe (UCR)",
-     "note": "Posible: habilitado por la reforma de 2025; la UCR lo da como candidato a la reelección y él no lo formalizó (El Destape 24/12/2026, La Capital, Aire de Santa Fe). Provisorio"
+     "note": "Posible: habilitado por la reforma de 2025; la UCR lo da como candidato a la reelección y él no lo formalizó (El Destape 24/12/2026, La Capital, Aire de Santa Fe). Provisorio",
+     "wiki": "Maximiliano_Pullaro",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Germán Martínez",
      "party": "PJ / La Corriente",
-     "note": "Posible: precandidato a la PASO del peronismo (El Destape 24/12/2026, La Capital). Provisorio"
+     "note": "Posible: precandidato a la PASO del peronismo (El Destape 24/12/2026, La Capital). Provisorio",
+     "wiki": "Germán_Pedro_Martínez",
+     "side": "oposicion"
     },
     {
      "name": "Diego Giuliano",
      "party": "PJ / Frente Renovador",
-     "note": "Precandidato lanzado: recorre la provincia, con apoyo de Ciudad Futura (El Destape 24/12/2026, La Capital). Provisorio"
+     "note": "Precandidato lanzado: recorre la provincia, con apoyo de Ciudad Futura (El Destape 24/12/2026, La Capital). Provisorio",
+     "wiki": "Diego_Giuliano",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -5585,7 +5765,10 @@
     "party": "UCR / Unidos para Cambiar Santa Fe",
     "since": "2023-12",
     "wiki": "Maximiliano_Pullaro",
-    "lean": "center"
+    "lean": "center",
+    "relation": "Compitió contra LLA en 2025 (lista Provincias Unidas)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": true,
    "ephOther": [
@@ -5709,7 +5892,10 @@
     "party": "Frente Cívico por Santiago",
     "since": "2025-12",
     "wiki": "Elías_Suárez",
-    "lean": "center-left"
+    "lean": "center-left",
+    "relation": "Compitió contra LLA en 2025 (Frente Cívico por Santiago)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": false,
    "candidatesNote": "No hay elección de gobernador en 2027.",
@@ -5772,37 +5958,49 @@
     {
      "name": "Walter Vuoto",
      "party": "PJ",
-     "note": "Posible: intendente de Ushuaia, busca un acuerdo PJ-FORJA (Infobae 1/12/2026, El Tribuno Fueguino). Provisorio"
+     "note": "Posible: intendente de Ushuaia, busca un acuerdo PJ-FORJA (Infobae 1/12/2026, El Tribuno Fueguino). Provisorio",
+     "wiki": "Walter_Vuoto",
+     "side": "oficialismo",
+     "sideNote": "PJ: integró con FORJA, el partido del gobernador, el frente Fuerza Patria en 2025; busca un acuerdo PJ-FORJA, no es el sucesor designado"
     },
     {
      "name": "Martín Pérez",
      "party": "Provincia Grande (peronismo)",
-     "note": "Posible: intendente de Río Grande (Infobae, El Tribuno Fueguino). Provisorio"
+     "note": "Posible: intendente de Río Grande (Infobae, El Tribuno Fueguino). Provisorio",
+     "side": "oposicion",
+     "sideNote": "Provincia Grande / Defendamos Tierra del Fuego compitió contra Fuerza Patria en 2025"
     },
     {
      "name": "Agustín Coto",
      "party": "La Libertad Avanza",
-     "note": "Posible: arma territorio; sin interna definida, la decisión puede ser de la conducción nacional (Infobae, El Tribuno Fueguino). Provisorio"
+     "note": "Posible: arma territorio; sin interna definida, la decisión puede ser de la conducción nacional (Infobae, El Tribuno Fueguino). Provisorio",
+     "side": "oposicion"
     },
     {
      "name": "Santiago Pauli",
      "party": "La Libertad Avanza",
-     "note": "Posible: diputado nacional (Infobae, El Tribuno Fueguino). Provisorio"
+     "note": "Posible: diputado nacional (Infobae, El Tribuno Fueguino). Provisorio",
+     "wiki": "Santiago_Pauli",
+     "side": "oposicion"
     },
     {
      "name": "Gustavo Ventura",
      "party": "PAR",
-     "note": "Precandidato lanzado: empresario, 'Voy a ser gobernador' (Diario Prensa, Infobae). Provisorio"
+     "note": "Precandidato lanzado: empresario, 'Voy a ser gobernador' (Diario Prensa, Infobae). Provisorio",
+     "side": "oposicion"
     },
     {
      "name": "Jorge Lechman",
      "party": "Somos Fueguinos",
-     "note": "Posible: diputado provincial (Infobae, El Tribuno Fueguino). Provisorio"
+     "note": "Posible: diputado provincial (Infobae, El Tribuno Fueguino). Provisorio",
+     "side": "oposicion"
     },
     {
      "name": "Federico Sciurano",
      "party": "UCR",
-     "note": "Posible: legislador provincial, sin confirmar el espacio (Infobae, El Tribuno Fueguino). Provisorio"
+     "note": "Posible: legislador provincial, sin confirmar el espacio (Infobae, El Tribuno Fueguino). Provisorio",
+     "wiki": "Federico_Sciurano",
+     "side": "oposicion"
     }
    ],
    "gov2023": {
@@ -5861,7 +6059,10 @@
     "party": "FORJA / PJ",
     "since": "2019-12",
     "wiki": "Gustavo_Melella",
-    "lean": "center-left"
+    "lean": "center-left",
+    "relation": "Compitió contra LLA en 2025 (FORJA integró Fuerza Patria)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.letrap.com.ar/politica/es-todos-tierra-del-fuego-el-peronismo-unio-todas-sus-tribus-y-sumo-guillermo-moreno-n5418330"
    },
    "senate2027": false,
    "candidatesNote": "Melella no puede reelegir: la oposición y la Justicia frenaron su intento de reforma para habilitar un tercer mandato.",
@@ -5929,22 +6130,32 @@
     {
      "name": "Osvaldo Jaldo – Miguel Acevedo",
      "party": "PJ / Tucumán Primero",
-     "note": "Candidato anunciado a la reelección (LPO, Contexto Tucumán). LLA cuestiona su habilitación. Provisorio"
+     "note": "Candidato anunciado a la reelección (LPO, Contexto Tucumán). LLA cuestiona su habilitación. Provisorio",
+     "wiki": "Osvaldo_Jaldo",
+     "side": "oficialismo",
+     "sideNote": "Es el gobernador"
     },
     {
      "name": "Lisandro Catalán",
      "party": "La Libertad Avanza",
-     "note": "Precandidato lanzado (Perfil, Contexto Tucumán); la encuesta de Haime lo mide con Alejandro Molinuevo de vice. Provisorio"
+     "note": "Precandidato lanzado (Perfil, Contexto Tucumán); la encuesta de Haime lo mide con Alejandro Molinuevo de vice. Provisorio",
+     "wiki": "Lisandro_Catalán",
+     "side": "oposicion"
     },
     {
      "name": "Mariano Campero",
      "party": "Cambia Tucumán (UCR)",
-     "note": "Posible: diputado nacional (Contexto Tucumán, La Gaceta). Provisorio"
+     "note": "Posible: diputado nacional (Contexto Tucumán, La Gaceta). Provisorio",
+     "wiki": "Mariano_Campero",
+     "side": "oposicion"
     },
     {
      "name": "Juan Manzur",
      "party": "peronismo disidente (Fuerza Patria / Unión y Cambio)",
-     "note": "Posible: lo miden La Gaceta (Isasi/Burdman) y Contexto (Haime); sin anuncio. Provisorio"
+     "note": "Posible: lo miden La Gaceta (Isasi/Burdman) y Contexto (Haime); sin anuncio. Provisorio",
+     "wiki": "Juan_Manzur",
+     "side": "oposicion",
+     "sideNote": "Peronismo disidente; fue parte del PJ tucumano, hoy fuera del armado de Jaldo: ambiguo"
     }
    ],
    "gov2023": {
@@ -6003,7 +6214,10 @@
     "party": "PJ",
     "since": "2023-10",
     "wiki": "Osvaldo_Jaldo",
-    "lean": "center-left"
+    "lean": "center-left",
+    "relation": "Compitió contra LLA en 2025 (Tucumán Primero)",
+    "allianceLLA2025": false,
+    "relationSource": "https://www.cronista.com/economia-politica/resultados-elecciones-2025-quien-gano-las-legislativas-provincia-por-provincia"
    },
    "senate2027": true,
    "candidatesNote": "Jaldo puede reelegir según el oficialismo; LLA sostiene que no está habilitado. También se miden Alejandra Arreguez o Martín Correa (FIT) y Ricardo Bussi (Fuerza Republicana).",

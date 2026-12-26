@@ -36512,6 +36512,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       const col = side === 'ofi' ? leanColor(g.lean || 'other') : lla ? '#7A4FB5' : '#8A99B4';
       return `<div class="ar-cand">${arPhoto(c.name, c.wiki, col)}<div class="ar-cand-t"><b>${esc(c.name)}</b><span>${esc(c.party || '')}</span>
         <div class="ar-chips">${st ? `<span class="ar-chip is-st st-${st.toLowerCase()}">${st}</span>` : ''}${lla ? '<span class="ar-chip is-lla">Partido del Gobierno nacional</span>' : ''}${/provisorio/i.test(c.note || '') ? '<span class="ar-chip is-prov">provisorio</span>' : ''}</div>
+        ${c.sideNote ? `<p class="ar-cand-n is-side">${esc(c.sideNote)}</p>` : ''}
         ${rest ? `<p class="ar-cand-n">${esc(rest.replace(/\s*Provisorio\.?\s*$/i, ''))}</p>` : ''}</div></div>`;
     };
     const ofi = cs.filter(c => arSideOf(c, g) === 'ofi'), opo = cs.filter(c => arSideOf(c, g) !== 'ofi');
@@ -36533,7 +36534,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       <div class="ar-gov2" style="--c:${leanColor(g.lean || 'other')}">
         ${arPhoto(g.name, g.wiki, leanColor(g.lean || 'other'), 'lg')}
         <div class="ar-gov2-t"><small>Gobierna${g.since ? ' desde ' + esc(String(g.since).slice(0, 4)) : ''}</small><b>${esc(g.name || '—')}</b><span>${esc(g.party || '')}</span>
-          <div class="ar-chips"><span class="ar-chip" style="--c:${leanColor(g.lean || 'other')}"><i></i>${esc((IDEOLOGIES[g.lean] || IDEOLOGIES.other).label)}</span>${g.relation ? `<span class="ar-chip is-rel">${esc(g.relation)}</span>` : ''}</div></div></div>
+          <div class="ar-chips"><span class="ar-chip" style="--c:${leanColor(g.lean || 'other')}"><i></i>${esc((IDEOLOGIES[g.lean] || IDEOLOGIES.other).label)}</span>${g.relation ? `<span class="ar-chip is-rel" title="Relación electoral con La Libertad Avanza en las legislativas de 2025">${esc(g.relation)}</span>` : ''}</div></div></div>
       ${g.note ? `<p style="font-size:13px;margin:4px 0;color:var(--ink-soft)">${esc(g.note)}</p>` : ''}
       ${p.reelection || p.incumbentRunning ? `<p style="font-size:13.5px;margin:4px 0"><b>Reelección:</b> ${esc(p.reelection || '')}${p.incumbentRunning ? ` · ¿se presenta? ${esc(p.incumbentRunning)}` : ''}</p>` : ''}
       ${p.summary ? `<p style="font-size:14px;line-height:1.55;color:var(--ink-soft)">${esc(p.summary)}</p>` : ''}
