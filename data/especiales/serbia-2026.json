@@ -1,7 +1,7 @@
 {
  "id": "serbia-2026",
  "title": "Serbia 2026 · presidencial",
- "updatedAt": "2026-12-27T14:00:00+01:00",
+ "updatedAt": "2026-12-27T21:31:31+00:00",
  "date": "2026-12-27",
  "pollsClose": "2026-12-27T20:00:00+01:00",
  "statusText": "Hoy se vota · urnas abiertas de 7 a 20 (hora de Serbia; 3 a 16 en la Argentina)",
@@ -79,7 +79,576 @@
    "note": "sin Kosovo y Metohija (RIK/RZS)"
   }
  ],
- "results": null,
+ "results": {
+  "status": "preliminar",
+  "processedPct": 43.37,
+  "time": "27/12 22:25 h de Serbia",
+  "voters": 676354,
+  "invalid": 19894,
+  "turnout": 29.95,
+  "rows": [
+   {
+    "name": "Bogoljub Karić",
+    "votes": 31740,
+    "pct": 4.69
+   },
+   {
+    "name": "Ivica Dačić",
+    "votes": 66173,
+    "pct": 9.78
+   },
+   {
+    "name": "Radomir Saičić",
+    "votes": 558331,
+    "pct": 82.55
+   }
+  ],
+  "districts": {
+   "RS-00": {
+    "turnout": 36.03,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 5271,
+      "pct": 3.21
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 9198,
+      "pct": 5.6
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 146803,
+      "pct": 89.32
+     }
+    ]
+   },
+   "RS-01": {
+    "turnout": 26.68,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 611,
+      "pct": 4.76
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 985,
+      "pct": 7.68
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 10801,
+      "pct": 84.2
+     }
+    ]
+   },
+   "RS-02": {
+    "turnout": 34.36,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 668,
+      "pct": 4.71
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1066,
+      "pct": 7.52
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 11947,
+      "pct": 84.28
+     }
+    ]
+   },
+   "RS-03": {
+    "turnout": 23.12,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1190,
+      "pct": 6.43
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1920,
+      "pct": 10.38
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 14485,
+      "pct": 78.27
+     }
+    ]
+   },
+   "RS-04": {
+    "turnout": 32.57,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1577,
+      "pct": 4.92
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 2765,
+      "pct": 8.62
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 26851,
+      "pct": 83.75
+     }
+    ]
+   },
+   "RS-05": {
+    "turnout": 31.14,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 866,
+      "pct": 4.59
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1567,
+      "pct": 8.3
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 15745,
+      "pct": 83.43
+     }
+    ]
+   },
+   "RS-06": {
+    "turnout": 33.03,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 2484,
+      "pct": 4.0
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 4241,
+      "pct": 6.83
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 53732,
+      "pct": 86.49
+     }
+    ]
+   },
+   "RS-07": {
+    "turnout": 30.71,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1634,
+      "pct": 4.85
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 2951,
+      "pct": 8.76
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 27973,
+      "pct": 83.02
+     }
+    ]
+   },
+   "RS-08": {
+    "turnout": 28.22,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1138,
+      "pct": 5.13
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 2537,
+      "pct": 11.43
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 17657,
+      "pct": 79.53
+     }
+    ]
+   },
+   "RS-09": {
+    "turnout": 36.49,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 826,
+      "pct": 4.02
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 2171,
+      "pct": 10.57
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 16670,
+      "pct": 81.15
+     }
+    ]
+   },
+   "RS-12": {
+    "turnout": 33.65,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1434,
+      "pct": 4.79
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 3151,
+      "pct": 10.53
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 24360,
+      "pct": 81.43
+     }
+    ]
+   },
+   "RS-13": {
+    "turnout": 28.3,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1171,
+      "pct": 6.24
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 3562,
+      "pct": 18.98
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 13380,
+      "pct": 71.3
+     }
+    ]
+   },
+   "RS-16": {
+    "turnout": 34.09,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1386,
+      "pct": 3.97
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 3336,
+      "pct": 9.55
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 29147,
+      "pct": 83.41
+     }
+    ]
+   },
+   "RS-17": {
+    "turnout": 37.91,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 580,
+      "pct": 4.63
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1431,
+      "pct": 11.43
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 10114,
+      "pct": 80.75
+     }
+    ]
+   },
+   "RS-18": {
+    "turnout": 23.42,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 946,
+      "pct": 3.22
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1987,
+      "pct": 6.75
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 25728,
+      "pct": 87.44
+     }
+    ]
+   },
+   "RS-19": {
+    "turnout": 29.55,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1375,
+      "pct": 6.58
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 3202,
+      "pct": 15.31
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 15548,
+      "pct": 74.36
+     }
+    ]
+   },
+   "RS-10": {
+    "turnout": 26.61,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 711,
+      "pct": 5.23
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1428,
+      "pct": 10.51
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 11067,
+      "pct": 81.44
+     }
+    ]
+   },
+   "RS-11": {
+    "turnout": 26.34,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1582,
+      "pct": 7.42
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 4008,
+      "pct": 18.8
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 14983,
+      "pct": 70.29
+     }
+    ]
+   },
+   "RS-14": {
+    "turnout": 28.55,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 582,
+      "pct": 6.69
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1274,
+      "pct": 14.64
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 6513,
+      "pct": 74.85
+     }
+    ]
+   },
+   "RS-15": {
+    "turnout": 31.92,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 684,
+      "pct": 6.71
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1773,
+      "pct": 17.39
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 7385,
+      "pct": 72.44
+     }
+    ]
+   },
+   "RS-20": {
+    "turnout": 30.45,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1305,
+      "pct": 4.96
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 3142,
+      "pct": 11.95
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 21193,
+      "pct": 80.6
+     }
+    ]
+   },
+   "RS-21": {
+    "turnout": 27.16,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 428,
+      "pct": 6.28
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1078,
+      "pct": 15.81
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 5083,
+      "pct": 74.56
+     }
+    ]
+   },
+   "RS-22": {
+    "turnout": 33.97,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 594,
+      "pct": 7.37
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1350,
+      "pct": 16.74
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 5790,
+      "pct": 71.81
+     }
+    ]
+   },
+   "RS-23": {
+    "turnout": 27.6,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 850,
+      "pct": 5.66
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 2114,
+      "pct": 14.09
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 11636,
+      "pct": 77.54
+     }
+    ]
+   },
+   "RS-24": {
+    "turnout": 12.94,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 619,
+      "pct": 5.3
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 2336,
+      "pct": 19.99
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 8180,
+      "pct": 70.0
+     }
+    ]
+   }
+  },
+  "separate": {
+   "KM": {
+    "voters": 2602,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 69,
+      "pct": 2.65
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 455,
+      "pct": 17.49
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 2039,
+      "pct": 78.36
+     }
+    ]
+   },
+   "EXT": {
+    "voters": 6236,
+    "rows": [
+     {
+      "name": "Bogoljub Karić",
+      "votes": 1159,
+      "pct": 18.59
+     },
+     {
+      "name": "Ivica Dačić",
+      "votes": 1145,
+      "pct": 18.36
+     },
+     {
+      "name": "Radomir Saičić",
+      "votes": 3521,
+      "pct": 56.46
+     }
+    ]
+   }
+  },
+  "source": "https://www.rik.parlament.gov.rs/542645/rezultati/"
+ },
  "rikResultsUrl": "https://www.rik.parlament.gov.rs/542645/rezultati/",
  "results2022": {
   "turnout": 58.62,
