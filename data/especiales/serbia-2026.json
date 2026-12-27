@@ -1,0 +1,189 @@
+{
+ "id": "serbia-2026",
+ "title": "Serbia 2026 · presidencial",
+ "updatedAt": "2026-12-27T14:00:00+01:00",
+ "date": "2026-12-27",
+ "pollsClose": "2026-12-27T20:00:00+01:00",
+ "statusText": "Hoy se vota · urnas abiertas de 7 a 20 (hora de Serbia; 3 a 16 en la Argentina)",
+ "lede": "Serbia elige hoy presidente en una elección anticipada, tres meses después de la renuncia de Aleksandar Vučić y dos después de que la Lista Estudiantil ganara las parlamentarias con mayoría absoluta. Compiten tres candidatos: el empresario Bogoljub Karić, el líder socialista y ex primer ministro Ivica Dačić y el químico Radomir Saičić, de la Lista Estudiantil. Para ganar en primera vuelta hace falta más de la mitad de los votos emitidos; si nadie lo logra, habrá balotaje entre los dos primeros.",
+ "chips": [
+  {
+   "label": "Electores",
+   "value": "6.448.150"
+  },
+  {
+   "label": "Candidatos",
+   "value": "3"
+  },
+  {
+   "label": "Mesas",
+   "value": "8.308"
+  },
+  {
+   "label": "Mandato",
+   "value": "5 años"
+  }
+ ],
+ "resultsNote": "La Comisión Electoral de la República (RIK) carga los resultados preliminares mesa por mesa después del cierre; el informe final sale dentro de las 96 horas.",
+ "system": [
+  "Elección directa a una vuelta con balotaje: gana en primera vuelta quien obtiene la mayoría de los votos de los electores que votaron (el denominador incluye los nulos)",
+  "Si nadie la alcanza, la RIK ordena dentro de los 3 días desde que el informe total queda firme una segunda vuelta entre los dos más votados, dentro de los 15 días, en día no laborable",
+  "No hay requisito mínimo de participación",
+  "Mandato de 5 años; empieza con el juramento ante la Asamblea Nacional",
+  "Para competir hacen falta 10.000 firmas certificadas; el orden en la boleta se sorteó en la RIK"
+ ],
+ "runoff": {
+  "date": null,
+  "note": "Sin fecha: solo se fija si nadie supera el 50% de los votantes. La RIK la dicta dentro de los 3 días desde que el informe es firme y se vota dentro de los 15 días siguientes (sería a mediados de enero de 2027; estimación, no publicar)."
+ },
+ "electorate": {
+  "total": 6448150,
+  "abroad": null,
+  "note": "incluye a los electores del exterior y de Kosovo y Metohija, como en 2022"
+ },
+ "hours": "Se vota de 7 a 20 (hora de Serbia). Hay veda de resultados hasta el cierre.",
+ "candidates": [
+  {
+   "order": 1,
+   "name": "Bogoljub Karić",
+   "party": "Pokret SNAGA SRBIJE – BK",
+   "profile": "Empresario de Sopot, cofundador del grupo Astra/BK, ministro sin cartera 1998-1999 y tercero en la presidencial de 2004",
+   "wiki": "Bogoljub_Karić",
+   "color": "#7A5C2E"
+  },
+  {
+   "order": 2,
+   "name": "Ivica Dačić",
+   "party": "Coalición «Ivica Dačić – Nema predaje! Živela Srbija!» (SPS, Jedinstvena Srbija, Zeleni Srbije)",
+   "profile": "Presidente del Partido Socialista de Serbia y ex primer ministro (2012-2014)",
+   "wiki": "Ivica_Dačić",
+   "color": "#C6363C"
+  },
+  {
+   "order": 3,
+   "name": "Radomir Saičić",
+   "party": "Grupo de ciudadanos «Studenti ponovo pobeđuju!» (Lista Estudiantil)",
+   "profile": "Profesor de química orgánica en la Universidad de Belgrado y miembro de la Academia Serbia de Ciencias y Artes",
+   "wiki": "Radomir_Saičić",
+   "color": "#2B6CB0"
+  }
+ ],
+ "turnoutOfficial": [
+  {
+   "time": "10:00",
+   "pct": 5.01
+  },
+  {
+   "time": "12:00",
+   "pct": 12.32,
+   "note": "sin Kosovo y Metohija (RIK/RZS)"
+  }
+ ],
+ "results": null,
+ "rikResultsUrl": "https://www.rik.parlament.gov.rs/542645/rezultati/",
+ "results2022": {
+  "turnout": 58.62,
+  "rows": [
+   {
+    "name": "Aleksandar Vučić",
+    "party": "Zajedno možemo sve (SNS)",
+    "pct": 58.59,
+    "votes": 2224914
+   },
+   {
+    "name": "Zdravko Ponoš",
+    "party": "Ujedinjena Srbija",
+    "pct": 18.39,
+    "votes": 698538
+   },
+   {
+    "name": "Miloš Jovanović",
+    "party": "Koalicija NADA",
+    "pct": 5.95,
+    "votes": 226137
+   },
+   {
+    "name": "Boško Obradović",
+    "party": "Patriotski blok",
+    "pct": 4.35,
+    "votes": 165181
+   },
+   {
+    "name": "Milica Đurđević Stamenkovski",
+    "party": "Zavetnici",
+    "pct": 4.23,
+    "votes": 160553
+   },
+   {
+    "name": "Biljana Stojković",
+    "party": "Koalicija Moramo",
+    "pct": 3.22,
+    "votes": 122378
+   },
+   {
+    "name": "Branka Stamenković",
+    "party": "Koalicija Suverenisti",
+    "pct": 2.03,
+    "votes": 77031
+   }
+  ],
+  "sourceLabel": "Fuente: RIK (porcentajes sobre votantes). Vučić ganó en todos los distritos."
+ },
+ "context": [
+  "Vučić renunció a la presidencia el 27/09/2026 para encabezar la lista del SNS en las parlamentarias; Ana Brnabić fue interina desde el 28/09 (Al Jazeera, N1, B92; provisorio)",
+  "Aleksandar Čupić (Lista Estudiantil), presidente de la Asamblea desde el 19/11/2026, ejerce la presidencia interina por el art. 120 de la Constitución y convocó la elección el 26/11/2026 (Gobierno de Serbia)",
+  "En las parlamentarias del 25/10/2026 la Lista Estudiantil sacó 53,01% de los votantes (53,69% de los válidos) y 140 de 250 escaños; la lista de Vučić, 38,98% y 103; la de Dačić quedó fuera con 2,13% (RIK)",
+  "El primer ministro saliente es Đuro Macut; el 23/12 Čupić propuso como primer ministro designado a Dejan Šoškić, ex gobernador del Banco Nacional, y el gobierno se espera para mediados de enero (N1, Al Jazeera; provisorio)",
+  "La RIK rechazó la candidatura de Branimir Nestorović por no reunir las 10.000 firmas válidas y Zorana Mihajlović se bajó; quedaron tres candidatos (RIK, 11/12)"
+ ],
+ "sources": [
+  {
+   "label": "RIK – Resultados (sistema y descarga CSV/XLSX)",
+   "url": "https://www.rik.parlament.gov.rs/542645/rezultati/"
+  },
+  {
+   "label": "RIK – 101.ª sesión: padrón definitivo 6.448.150",
+   "url": "https://www.rik.parlament.gov.rs/vest/924953/101-sednica-republicke-izborne-komisije.php"
+  },
+  {
+   "label": "RIK – Sorteo del orden de los candidatos",
+   "url": "https://www.rik.parlament.gov.rs/vest/853391/96-sednica-republicke-izborne-komisije.php"
+  },
+  {
+   "label": "RIK – 1.ª conferencia del 27/12 (mesas, horario)",
+   "url": "https://www.rik.parlament.gov.rs/vest/926030/prva-redovna-konferencija-za-medije-republicke-izborne-komisije.php"
+  },
+  {
+   "label": "RIK – 3.ª conferencia del 27/12 (participación a las 12:00)",
+   "url": "https://www.rik.parlament.gov.rs/vest/926192/treca-redovna-konferencija-za-medije-republicke-izborne-komisije.php"
+  },
+  {
+   "label": "RIK – Reglas de la elección presidencial",
+   "url": "https://www.rik.parlament.gov.rs/tekst/78/o-izborima-za-predsednika-republike.php"
+  },
+  {
+   "label": "RIK – Resultados de 2022 (70.ª sesión)",
+   "url": "https://rik.parlament.gov.rs/vest/en/2281/70th-session-of-the-republic-electoral-commission.php"
+  },
+  {
+   "label": "RZS – Presidencial 2022 por okrug y municipio",
+   "url": "https://publikacije.stat.gov.rs/G2022/Pdf/G20226009.pdf"
+  },
+  {
+   "label": "Gobierno de Serbia – Convocatoria para el 27/12",
+   "url": "https://www.srbija.gov.rs/vest/en/291453/presidential-election-called-for-27-december.php"
+  },
+  {
+   "label": "N1 – 25.000 inscriptos en el exterior",
+   "url": "https://n1info.rs/english/news/serbias-presidential-election-25000-voters-have-registered-to-vote-abroad/"
+  },
+  {
+   "label": "Al Jazeera – Renuncia de Vučić",
+   "url": "https://aljazeera.com/news/2026/9/27/serbian-president-aleksandar-vucic-resigns-amid-prolonged-protests"
+  },
+  {
+   "label": "N1 – Čupić propone a Šoškić",
+   "url": "https://n1info.rs/english/news/cupic-formally-proposes-dejan-soskic-for-pm-designate-new-government-expected-by-mid-january/"
+  }
+ ]
+}

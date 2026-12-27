@@ -13,6 +13,16 @@
    "blurb": "Sin PASO en 2027. Presidente, 130 diputados, 24 senadores y las gobernaciones: provincia por provincia, candidatos, qué se vota, elecciones municipales, encuestas y el calendario. Neuquén abre el 14 de febrero."
   },
   {
+   "id": "serbia-2026",
+   "view": "serbia",
+   "status": "active",
+   "iso": "SRB",
+   "tag": "Especial · hoy se vota",
+   "title": "Serbia · presidencial",
+   "date": "2026-12-27",
+   "blurb": "Karić, Dačić y Saičić compiten por la presidencia. Resultados de la RIK en vivo, mapa por distrito, reglas y antecedentes."
+  },
+  {
    "id": "espana-2026",
    "view": "espana",
    "status": "active",
@@ -214,7 +224,9 @@
  "spotlight": {
   "SRB": {
    "title": "Presidencial anticipada",
-   "text": "Serbia elige presidente tras la renuncia de Aleksandar Vučić, que encabezó la lista del SNS en las parlamentarias de octubre. Compiten Bogoljub Karić, Ivica Dačić y Radomir Saičić (lista provisoria). La convocó el presidente interino, Aleksandar Čupić."
+   "text": "Serbia elige presidente tras la renuncia de Aleksandar Vučić, que encabezó la lista del SNS en las parlamentarias de octubre. Compiten Bogoljub Karić, Ivica Dačić y Radomir Saičić (lista provisoria). La convocó el presidente interino, Aleksandar Čupić.",
+   "view": "serbia",
+   "cta": "Abrir el especial: resultados y mapa"
   }
  }
 }
