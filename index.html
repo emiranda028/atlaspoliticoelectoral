@@ -6621,6 +6621,25 @@
   .ar-treel { font-size: 12.5px; color: var(--ink-soft); max-width: 260px; }
   .ar-tsen { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #E3EDF8; color: #1D4E89; white-space: nowrap; }
   .ar-tspecial { font-size: 12px; font-weight: 700; color: #1D4E89; text-decoration: none; }
+  /* ===== Hoy se vota (portada) ===== */
+  .portada-today { margin-top: 18px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 12px; max-width: 760px; }
+  .portada-today[hidden] { display: none; }
+  .pt-now, .pt-soon { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .pt-now { border-left: 4px solid var(--live, #C8102E); }
+  .pt-k { display: flex; align-items: center; gap: 7px; font: 700 11px var(--font-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--live, #C8102E); margin-bottom: 6px; }
+  .pt-k.is-soon { color: var(--muted); }
+  .pt-t { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .pt-t b { font: 700 22px/1.1 var(--font-serif); color: var(--ink); }
+  .pt-t span { flex-basis: 100%; font-size: 13.5px; color: var(--ink-soft); }
+  .pt-now p { font-size: 13.5px; line-height: 1.5; color: var(--ink-soft); margin: 6px 0 8px; }
+  .pt-now a { font: 600 13px var(--font-sans); color: var(--accent); text-decoration: none; }
+  .pt-soon ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+  .pt-soon li a { display: grid; grid-template-columns: 48px auto 1fr; gap: 8px; align-items: center; text-decoration: none; color: inherit; padding: 5px 4px; border-radius: 8px; }
+  .pt-soon li a:hover { background: var(--bg); }
+  .pt-soon li b { font: 700 11.5px var(--font-mono); text-transform: uppercase; color: var(--accent); }
+  .pt-soon li span { font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .pt-soon li small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
+  @media (max-width: 760px) { .portada-today { grid-template-columns: 1fr; } }
   /* ===== Portada reordenada: mapa arriba, lo demás debajo ===== */
   /* Hero más compacto para que el mapa entre en la primera pantalla */
   #portada > .portada-inner { padding-top: 22px; padding-bottom: 0; }
@@ -8595,6 +8614,7 @@
           <a class="quick-link" href="#analisis" onclick="return window.__atlasGoTo('analisis')"><span class="ql-icon">📊</span> Análisis</a>
           <a class="quick-link" href="#cambio" onclick="return window.__atlasGoTo('cambio')"><span class="ql-icon">🔄</span> ¿Cambio o continuidad?</a>
         </div>
+        <div class="portada-today" id="portada-today" hidden></div>
       </div>
       <aside class="next-card" id="next-card" aria-live="polite"></aside>
     </div>
@@ -33856,8 +33876,27 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
       ${first ? `<div class="next-card-sub" style="margin-top:8px">Faltan para que vote ${esc(first.p.name)}:</div>` + countdownHTML(first.p.date2027 + 'T08:00:00-03:00', 'Hoy se vota') : ''}
       <a class="next-card-cta" href="#argentina" onclick="return window.__atlasGoTo('argentina')">Abrir el especial Argentina 2027 <span aria-hidden="true">→</span></a>`;
   }
+  // Bloque «Hoy se vota / Esta semana» junto al buscador (lo que no entra en la tarjeta destacada)
+  function renderToday() {
+    const el = document.getElementById('portada-today');
+    if (!el) return;
+    const today = startOfDay(new Date()), sp = (live.data && live.data.spotlight) || {};
+    const up = upcomingElections(45).filter(e => !e.estimated);
+    const now = up.filter(e => e.date.getTime() === today.getTime());
+    const soon = up.filter(e => e.date > today).slice(0, 4);
+    if (!now.length && !soon.length) { el.hidden = true; return; }
+    const rel = d => { const n = Math.round((d - today) / 864e5); return n === 1 ? 'mañana' : `en ${n} días`; };
+    el.hidden = false;
+    el.innerHTML = `${now.map(e => { const x = sp[e.country.iso] || {}; return `<div class="pt-now">
+        <div class="pt-k"><span class="live-dot"></span>Hoy se vota</div>
+        <div class="pt-t">${flagOf(e.country.iso)} <b>${esc(e.country.name)}</b><span>${esc(x.title || e.type)}</span></div>
+        ${x.text ? `<p>${esc(x.text)}</p>` : ''}
+        <a href="#" onclick="window.__openElection('${e.country.iso}');return false;">Qué se juega →</a></div>`; }).join('')}
+      ${soon.length ? `<div class="pt-soon"><div class="pt-k is-soon">${now.length ? 'Después' : 'Se vota pronto'}</div><ul>${soon.map(e => `<li><a href="#" onclick="window.__openElection('${e.country.iso}');return false;"><b>${e.date.getDate()} ${MONTHS_SHORT[e.date.getMonth()]}</b>${flagOf(e.country.iso)}<span>${esc(e.country.name)}<small>${esc(e.type)} · ${rel(e.date)}</small></span></a></li>`).join('')}</ul></div>` : ''}`;
+  }
   function renderNextCard() {
     const card = document.getElementById('next-card');
+    try { renderToday(); } catch (e) {}
     if (!card) return;
     if (live.data && live.data.featured === 'argentina' && live.argentina) {
       card.className = 'next-card is-ar';
