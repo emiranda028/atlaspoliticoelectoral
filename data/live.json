@@ -210,5 +210,11 @@
    "view": "brasil"
   }
  ],
- "featured": "argentina"
+ "featured": "argentina",
+ "spotlight": {
+  "SRB": {
+   "title": "Presidencial anticipada",
+   "text": "Serbia elige presidente tras la renuncia de Aleksandar Vučić, que encabezó la lista del SNS en las parlamentarias de octubre. Compiten Bogoljub Karić, Ivica Dačić y Radomir Saičić (lista provisoria). La convocó el presidente interino, Aleksandar Čupić."
+  }
+ }
 }
