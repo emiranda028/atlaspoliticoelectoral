@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:00:00-03:00",
+ "updatedAt": "2026-12-27T18:35:00-03:00",
  "refreshSeconds": 300,
  "specials": [
   {
@@ -17,10 +17,10 @@
    "view": "serbia",
    "status": "active",
    "iso": "SRB",
-   "tag": "Especial · hoy se vota",
+   "tag": "Especial · resultados en vivo",
    "title": "Serbia · presidencial",
    "date": "2026-12-27",
-   "blurb": "Karić, Dačić y Saičić compiten por la presidencia. Resultados de la RIK en vivo, mapa por distrito, reglas y antecedentes."
+   "blurb": "Conteo preliminar de la RIK: Saičić 82,6% con el 43,4% de las mesas. Mapa por distrito, reglas y antecedentes."
   },
   {
    "id": "espana-2026",
@@ -224,9 +224,9 @@
  "spotlight": {
   "SRB": {
    "title": "Presidencial anticipada",
-   "text": "Serbia elige presidente tras la renuncia de Aleksandar Vučić, que encabezó la lista del SNS en las parlamentarias de octubre. Compiten Bogoljub Karić, Ivica Dačić y Radomir Saičić (lista provisoria). La convocó el presidente interino, Aleksandar Čupić.",
+   "text": "Resultados preliminares de la RIK con el 43,4% de las mesas: Radomir Saičić (Lista Estudiantil) 82,6%, Ivica Dačić 9,8% y Bogoljub Karić 4,7%. Participación en las mesas procesadas: 30,0%.",
    "view": "serbia",
-   "cta": "Abrir el especial: resultados y mapa"
+   "cta": "Ver resultados y mapa"
   }
  }
 }

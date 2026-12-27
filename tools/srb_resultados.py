@@ -22,15 +22,18 @@ if not rows: sys.exit('CSV vacío')
 def num(v):
     try: return int(str(v).replace('.', '').replace(' ', '') or 0)
     except ValueError: return 0
+last = ''
 tot = {'stations': 0, 'processed': 0, 'reg': 0, 'reg_proc': 0, 'voted': 0, 'invalid': 0, 'votes': [0] * len(names)}
 dist = {}
 for r in rows:
     tot['stations'] += 1
     code = (r.get('sifra_okruga_regiona') or '').strip()
     reg, _, ok = code.partition('/')
-    done = bool((r.get('vreme_unosa_rezultata') or '').strip()) if 'vreme_unosa_rezultata' in r else num(r.get('glasali_biraci')) > 0
+    vt = (r.get('vreme_unosa_rezultata') or '').strip()
+    done = (vt not in ('', '-')) if 'vreme_unosa_rezultata' in r else num(r.get('glasali_biraci')) > 0  # la RIK marca '-' las mesas sin cargar
     tot['reg'] += num(r.get('upisani_biraci'))
     if not done: continue
+    last = max(last, vt)
     tot['processed'] += 1
     v = [num(r.get(f'lista_{i + 1}')) for i in range(len(names))]
     g = num(r.get('glasali_biraci')); u = num(r.get('upisani_biraci'))
@@ -39,7 +42,7 @@ for r in rows:
     if reg in ('RS11', 'RS12', 'RS21', 'RS22') and ok.isdigit() and len(ok) == 2:
         key = 'RS-' + ok
     elif reg == 'RS23': key = 'KM'
-    elif ok == '33000': key = 'EXT'
+    elif ok.strip() in ('33000', '55001'): key = 'EXT'
     else: key = 'OTRO'
     x = dist.setdefault(key, {'reg': 0, 'voted': 0, 'votes': [0] * len(names)})
     x['reg'] += u; x['voted'] += g; x['votes'] = [a + b for a, b in zip(x['votes'], v)]
@@ -48,7 +51,7 @@ def rowsOf(votes, voted):
 res = {
   'status': 'final' if final else 'preliminar',
   'processedPct': round(tot['processed'] / tot['stations'] * 100, 2),
-  'time': datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1))).strftime('%d/%m %H:%M') + ' h de Serbia',
+  'time': (f"{last[8:10]}/{last[5:7]} {last[11:16]} h de Serbia" if len(last) >= 16 else ''),
   'voters': tot['voted'], 'invalid': tot['invalid'],
   'turnout': round(tot['voted'] / tot['reg_proc'] * 100, 2) if tot['reg_proc'] else None,
   'rows': rowsOf(tot['votes'], tot['voted']),
