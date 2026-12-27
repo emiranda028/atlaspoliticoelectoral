@@ -6640,6 +6640,40 @@
   .pt-soon li span { font-size: 13.5px; font-weight: 600; color: var(--ink); }
   .pt-soon li small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
   @media (max-width: 760px) { .portada-today { grid-template-columns: 1fr; } }
+  /* ===== Especial Serbia ===== */
+  #esp-serbia .esp-sec-head .kicker, #esp-serbia .ar-toc-k, #esp-serbia .ar-toc a small { color: #0C4076; }
+  #esp-serbia .ar-hero { padding: 24px 28px 22px; margin-top: 18px; background: #0B1F3A; }
+  #esp-serbia .ar-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(10,22,44,.95) 0%, rgba(10,22,44,.86) 36%, rgba(10,22,44,.4) 66%, rgba(10,22,44,.25) 100%); }
+  #esp-serbia .ar-hero h2 { font-size: clamp(30px, 4vw, 46px); margin: 10px 0 8px; } #esp-serbia .ar-hero h2 em { color: #F2C14E; }
+  #esp-serbia .ar-hero .esp-hero-lede { font-size: 15px; line-height: 1.5; max-width: 64ch; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
+  #esp-serbia .ar-hero .esp-hero-lede.is-open { -webkit-line-clamp: unset; display: block; }
+  #esp-serbia .ar-hero .esp-hero-side { background: rgba(10,22,44,.66); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; padding: 14px; }
+  #esp-serbia .ar-hero .countdown-num { font-size: 30px; }
+  #esp-serbia .esp-nav a:hover { border-color: #0C4076; color: #0C4076; }
+  .srb-lead { display: flex; gap: 14px; align-items: center; margin: 6px 0; } .srb-lead b { display: block; font: 700 22px var(--font-serif); color: #fff; } .srb-lead span { color: #F2C14E; font-weight: 700; }
+  .srb-verdict { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #E8ECF4; }
+  .srb-bars { display: grid; gap: 12px; }
+  .srb-bar { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .srb-bar-top { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; }
+  .srb-bar-n b { display: block; font-size: 16px; color: var(--ink); } .srb-bar-n span { font-size: 13px; color: var(--ink-soft); }
+  .srb-bar-v { text-align: right; } .srb-bar-v b { display: block; font: 700 24px var(--font-serif); color: var(--ink); font-variant-numeric: tabular-nums; } .srb-bar-v span { font-size: 12.5px; color: var(--muted); }
+  .srb-track { position: relative; height: 12px; background: var(--line); border-radius: 6px; margin-top: 10px; overflow: visible; }
+  .srb-track i { display: block; height: 100%; border-radius: 6px; }
+  .srb-50 { position: absolute; left: 50%; top: -4px; bottom: -4px; border-left: 2px dashed var(--ink); }
+  .srb-turn { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 12px; font-size: 14px; } .srb-turn em { font-style: normal; font: 700 12px var(--font-mono); color: #0C4076; } .srb-turn small { flex-basis: 100%; color: var(--muted); font-size: 12px; }
+  .srb-cands-pre { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+  .srb-map-wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+  .srb-map { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
+  .srb-map svg { width: 100%; height: auto; display: block; max-height: 760px; }
+  .srb-map path.srb-prov { stroke: #fff; stroke-width: .8; cursor: pointer; stroke-linejoin: round; }
+  .srb-map path.srb-prov:hover { filter: brightness(1.05); } .srb-map path.srb-prov.is-sel { stroke: #0B1628; stroke-width: 2; }
+  .srb-map .ar-name { font: 600 9px var(--font-sans); fill: #23324D; stroke: rgba(255,255,255,.92); stroke-width: 2.6px; paint-order: stroke; pointer-events: none; }
+  .srb-map .ar-val { font: 700 10px var(--font-sans); fill: #0B1628; stroke: #fff; stroke-width: 2.6px; paint-order: stroke; pointer-events: none; }
+  .srb-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--ink-soft); margin-top: 8px; } .srb-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -2px; }
+  .srb-map-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; position: sticky; top: 70px; }
+  .srb-map-card h4 { font: 700 22px var(--font-serif); margin: 2px 0 10px; }
+  @media (max-width: 860px) { .srb-map-wrap { grid-template-columns: 1fr; } .srb-map-card { position: static; } }
+  @media (max-width: 760px) { #esp-serbia .ar-hero { padding: 18px 16px; } #esp-serbia .ar-hero::before { background: linear-gradient(180deg, rgba(10,22,44,.9), rgba(10,22,44,.6)); } .srb-map .ar-name { font-size: 12px; } .srb-map .ar-val { font-size: 13px; } }
   /* ===== Portada reordenada: mapa arriba, lo demás debajo ===== */
   /* Hero más compacto para que el mapa entre en la primera pantalla */
   #portada > .portada-inner { padding-top: 22px; padding-bottom: 0; }
@@ -9019,6 +9053,9 @@
   </div>
   <div class="atlas-view" data-view="argentina">
     <div class="esp" id="esp-argentina"><div class="esp-loading">Cargando especial…</div></div>
+  </div>
+  <div class="atlas-view" data-view="serbia">
+    <div class="esp" id="esp-serbia"><div class="esp-loading">Cargando especial…</div></div>
   </div>
   <div class="atlas-view" data-view="neuquen">
     <div class="esp" id="esp-neuquen"><div class="esp-loading">Cargando especial…</div></div>
@@ -17780,7 +17817,7 @@ const COUNTRIES = [
       year: 2026,
       type: "Presidencial anticipada (27 dic 2026)"
     },
-    electors: 6500000,
+    electors: 6448150,
     economy: {
       gdpGrowth: [
         {
@@ -32976,7 +33013,7 @@ function renderElectionsTimeline() {  const today = new Date();
   // Also marks the corresponding nav link as active.
   // ============ SPA ROUTER ============
   // Maps nav hrefs (#nav-map, #nav-calendar, …) and view ids to canonical views.
-  const VIEW_IDS = ['inicio', 'mapa', 'elecciones', 'analisis', 'cambio', 'metodologia', 'especiales', 'brasil', 'eeuu', 'israel', 'espana', 'argentina', 'neuquen', 'juegos'];
+  const VIEW_IDS = ['inicio', 'mapa', 'elecciones', 'analisis', 'cambio', 'metodologia', 'especiales', 'brasil', 'eeuu', 'israel', 'espana', 'argentina', 'neuquen', 'serbia', 'juegos'];
   const NAV_TO_VIEW = {
     'nav-map': 'mapa',            // the map lives on the home view; #mapa shows it alone, on top
     'nav-calendar': 'elecciones',
@@ -33007,7 +33044,7 @@ function renderElectionsTimeline() {  const today = new Date();
     // Highlight the active nav link
     document.querySelectorAll('.topic-nav-link').forEach(l => {
       const href = (l.getAttribute('href') || '').replace('#', '');
-      l.classList.toggle('is-active', mapPage ? href === 'nav-map' : (NAV_TO_VIEW[href] === view || href === view || (href === 'especiales' && ['brasil', 'eeuu', 'israel'].includes(view)) || (href === 'argentina' && view === 'neuquen')));
+      l.classList.toggle('is-active', mapPage ? href === 'nav-map' : (NAV_TO_VIEW[href] === view || href === view || (href === 'especiales' && ['brasil', 'eeuu', 'israel', 'serbia'].includes(view)) || (href === 'argentina' && view === 'neuquen')));
     });
 
     // On the map view the filters live inside the map (left panel)
@@ -33891,7 +33928,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
         <div class="pt-k"><span class="live-dot"></span>Hoy se vota</div>
         <div class="pt-t">${flagOf(e.country.iso)} <b>${esc(e.country.name)}</b><span>${esc(x.title || e.type)}</span></div>
         ${x.text ? `<p>${esc(x.text)}</p>` : ''}
-        <a href="#" onclick="window.__openElection('${e.country.iso}');return false;">Qué se juega →</a></div>`; }).join('')}
+        ${x.view ? `<a href="#${x.view}" onclick="return window.__atlasGoTo('${x.view}')">${esc(x.cta || 'Abrir el especial')} →</a>` : `<a href="#" onclick="window.__openElection('${e.country.iso}');return false;">Qué se juega →</a>`}</div>`; }).join('')}
       ${soon.length ? `<div class="pt-soon"><div class="pt-k is-soon">${now.length ? 'Después' : 'Se vota pronto'}</div><ul>${soon.map(e => `<li><a href="#" onclick="window.__openElection('${e.country.iso}');return false;"><b>${e.date.getDate()} ${MONTHS_SHORT[e.date.getMonth()]}</b>${flagOf(e.country.iso)}<span>${esc(e.country.name)}<small>${esc(e.type)} · ${rel(e.date)}</small></span></a></li>`).join('')}</ul></div>` : ''}`;
   }
   function renderNextCard() {
@@ -36946,6 +36983,105 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     activateFaces(root);
     tickCountdowns();
   }
+  /* ===================== ESPECIAL: SERBIA, PRESIDENCIAL 2026 =====================
+     Datos: data/especiales/serbia-2026.json · Mapa: data/geo/serbia-okrug.json */
+  const SERBIA_URL = 'data/especiales/serbia-2026.json', SERBIA_GEO = 'data/geo/serbia-okrug.json';
+  const SRB_FLAG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 60" preserveAspectRatio="none"><rect width="90" height="20" fill="#C6363C"/><rect y="20" width="90" height="20" fill="#0C4076"/><rect y="40" width="90" height="20" fill="#FFFFFF"/></svg>';
+  async function renderSerbia(force) {
+    const root = document.getElementById('esp-serbia');
+    if (!root) return;
+    try { live.srb = await fetchJSON(SERBIA_URL); } catch (e) { if (!live.srb) { root.innerHTML = '<div class="esp-loading">No se pudieron cargar los datos del especial.</div>'; return; } }
+    if (!live.srbGeo) { try { live.srbGeo = await fetchJSON(SERBIA_GEO); } catch (e) {} }
+    const q = live.srb, R = q.results, cands = q.candidates || [];
+    const colOf = name => { const c = cands.find(x => x.name === name || (x.short && x.short === name)); return (c && c.color) || '#8A99B4'; };
+    const rows = R && R.rows ? R.rows.slice().sort((a, b) => b.pct - a.pct) : [];
+    const lead = rows[0], second = rows[1];
+    const final = R && (R.status === 'final' || R.processedPct >= 99.9);
+    const verdict = !lead ? '' : lead.pct > 50
+      ? `${lead.name} supera el 50% de los votos${final ? ' y gana la presidencia en primera vuelta' : ` con el ${fmtPct(R.processedPct, 1)} de las mesas procesadas`}.`
+      : `Nadie llega al 50%${final ? `: habrá segunda vuelta entre ${lead.name} y ${second ? second.name : '—'}${q.runoff && q.runoff.date ? ' el ' + fmtDateLong(new Date(q.runoff.date + 'T12:00:00')) : ''}` : ` con el ${fmtPct(R.processedPct, 1)} de las mesas procesadas`}.`;
+    const status = R ? `${final ? 'Resultado' : 'Resultados preliminares'} de la RIK · ${fmtPct(R.processedPct, 1)} de las mesas${R.time ? ' · ' + esc(R.time) : ''}` : (q.statusText || 'Hoy se vota');
+    const T = [['srb-sec-res', '🗳️', 'Resultado', 'Votos y porcentajes'], ['srb-sec-mapa', '🗺️', 'El mapa', 'Distrito por distrito'], ['srb-sec-cands', '👥', 'Candidatos', 'Quiénes compiten'], ['srb-sec-reglas', '📘', 'Las reglas', 'Cómo se elige'], ['srb-sec-ant', '📜', 'Antecedentes', '2022 y el contexto']];
+    root.innerHTML = `
+      <section class="esp-hero ar-hero srb-hero">
+        ${wavingFlagHTML(SRB_FLAG, 'is-srb')}
+        <div class="esp-hero-grid">
+          <div>
+            <span class="esp-status"><span class="live-dot"></span>${status}</span>
+            <h2>Serbia <em>elige presidente</em></h2>
+            <p class="esp-hero-lede" id="srb-lede">${esc(q.lede || '')}</p><button type="button" class="ar-more" id="srb-more">Leer más</button>
+            <div class="esp-hero-dates">${(q.chips || []).map(o => `<div class="esp-date-chip">${esc(o.label)}<strong>${esc(o.value)}</strong></div>`).join('')}</div>
+          </div>
+          <div class="esp-hero-side">${lead ? `<div class="next-card-kicker">${final ? 'Resultado' : 'Va ganando'}</div>
+            <div class="srb-lead">${arPhoto(lead.name, (cands.find(c => c.name === lead.name) || {}).wiki, colOf(lead.name), 'lg')}<div><b>${esc(lead.name)}</b><span>${fmtPct(lead.pct, 2)}${lead.votes ? ' · ' + fmtInt(lead.votes) + ' votos' : ''}</span></div></div>
+            <p class="srb-verdict">${esc(verdict)}</p>` : `<div class="next-card-kicker">Cierre de urnas</div>${countdownHTML(q.pollsClose || (q.date + 'T20:00:00+01:00'), 'Cerraron las urnas')}<p class="srb-verdict">${esc(q.resultsNote || 'Los resultados preliminares de la Comisión Electoral de la República (RIK) se cargan apenas se publiquen.')}</p>`}</div>
+        </div>
+      </section>
+      <nav class="ar-toc" aria-label="Qué hay en este especial"><span class="ar-toc-k">En este especial</span><div class="ar-toc-grid">${T.map(([id, ic, t, dd], i) => `<a href="#${id}"><span class="ar-toc-i" aria-hidden="true">${ic}</span><span><small>${String(i + 1).padStart(2, '0')}</small><b>${t}</b><em>${dd}</em></span></a>`).join('')}</div></nav>
+      <nav class="esp-nav ar-pills" aria-label="Secciones del especial">${T.map(([id, , t]) => `<a href="#${id}">${t}</a>`).join('')}</nav>
+
+      <section class="esp-sec" id="srb-sec-res">
+        <div class="esp-sec-head"><span class="kicker">01 · El resultado</span><h3>${R ? (final ? 'Así votó Serbia' : 'El conteo, en vivo') : 'Esperando los primeros resultados'}</h3>
+          <p>${R ? esc(verdict) + ' Para ganar en primera vuelta hace falta más de la mitad de los votos emitidos.' : 'Para ganar en primera vuelta hace falta más de la mitad de los votos emitidos. Si nadie lo logra, los dos más votados van a una segunda vuelta.'}</p></div>
+        ${R ? `<div class="srb-bars">${rows.map(r => `<div class="srb-bar"><div class="srb-bar-top">${arPhoto(r.name, (cands.find(c => c.name === r.name) || {}).wiki, colOf(r.name))}<div class="srb-bar-n"><b>${esc(r.name)}</b><span>${esc((cands.find(c => c.name === r.name) || {}).party || '')}</span></div><div class="srb-bar-v"><b>${fmtPct(r.pct, 2)}</b>${r.votes ? `<span>${fmtInt(r.votes)} votos</span>` : ''}</div></div>
+            <div class="srb-track"><i style="width:${Math.min(r.pct, 100)}%;background:${colOf(r.name)}"></i><em class="srb-50" title="50%"></em></div></div>`).join('')}</div>
+          <div class="ar-facts" style="margin-top:12px">${R.turnout != null ? `<div><span>Participación</span><b>${fmtPct(R.turnout, 2)}</b></div>` : ''}${R.voters ? `<div><span>Votaron</span><b>${fmtInt(R.voters)}</b></div>` : ''}${R.invalid != null ? `<div><span>Votos nulos</span><b>${fmtInt(R.invalid)}</b></div>` : ''}<div><span>Mesas procesadas</span><b>${fmtPct(R.processedPct, 1)}</b></div></div>
+          <p class="esp-sources">Fuente: ${R.source ? `<a href="${esc(R.source)}" target="_blank" rel="noopener">Comisión Electoral de la República (RIK)</a>` : 'RIK'}${final ? '' : ' · resultados preliminares: pueden cambiar con el conteo'}.</p>`
+        : `${(q.turnoutOfficial || []).length ? `<div class="srb-turn"><b>Participación oficial (RIK)</b>${q.turnoutOfficial.map(t => `<span><em>${esc(t.time)}</em> ${fmtPct(t.pct, 2)}</span>`).join('')}<small>Sin Kosovo y Metohija; se actualiza cada dos horas.</small></div>` : ''}<div class="srb-cands-pre">${cands.map(c => `<div class="ar-cand">${arPhoto(c.name, c.wiki, c.color || '#8A99B4')}<div class="ar-cand-t"><b>${c.order ? c.order + '. ' : ''}${esc(c.name)}</b><span>${esc(c.party || '')}</span></div></div>`).join('')}</div>`}
+      </section>
+
+      <section class="esp-sec" id="srb-sec-mapa">
+        <div class="esp-sec-head"><span class="kicker">02 · El territorio</span><h3>El voto, distrito por distrito</h3>
+          <p>${R && R.districts ? 'Cada distrito se pinta con el color del candidato más votado; cuanto más intenso, mayor su porcentaje. Tocá un distrito para ver el detalle.' : 'El mapa se completa cuando la RIK publique los resultados por distrito.'} Los votos de las mesas para electores de Kosovo y Metohija y del exterior se informan por separado.</p></div>
+        <div class="srb-map-wrap"><div class="srb-map" id="srb-map"></div><div class="srb-map-card" id="srb-map-card"></div></div>
+      </section>
+
+      <section class="esp-sec" id="srb-sec-cands">
+        <div class="esp-sec-head"><span class="kicker">03 · La oferta</span><h3>${cands.length} candidaturas</h3><p>En el orden de la boleta, definido por sorteo de la RIK.</p></div>
+        <div class="nq-forms">${cands.map(c => `<article class="nq-form">${arPhoto(c.name, c.wiki, c.color || '#8A99B4')}<div><b>${c.order ? c.order + '. ' : ''}${esc(c.name)}</b><em>${esc(c.party || '')}</em>${c.profile ? `<small>${esc(c.profile)}</small>` : ''}</div></article>`).join('')}</div>
+      </section>
+
+      <section class="esp-sec" id="srb-sec-reglas">
+        <div class="esp-sec-head"><span class="kicker">04 · Las reglas</span><h3>Cómo se elige al presidente de Serbia</h3></div>
+        <div class="nq-two"><div class="office-card"><div class="office-label">Sistema</div><ul class="nq-ul">${(q.system || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+          <div class="office-card"><div class="office-label">Padrón y horario</div><ul class="nq-ul">${q.electorate && q.electorate.total ? `<li><b>${fmtInt(q.electorate.total)}</b> electores${q.electorate.abroad ? `, ${fmtInt(q.electorate.abroad)} en el exterior` : ''}${q.electorate.note ? ` (${esc(q.electorate.note)})` : ''}</li>` : ''}${q.hours ? `<li>${esc(q.hours)}</li>` : ''}${q.runoff && q.runoff.note ? `<li>${esc(q.runoff.note)}</li>` : ''}</ul></div></div>
+      </section>
+
+      <section class="esp-sec" id="srb-sec-ant">
+        <div class="esp-sec-head"><span class="kicker">05 · De dónde viene</span><h3>Antecedentes y contexto</h3></div>
+        <div class="nq-two">
+          ${q.results2022 ? `<div class="office-card"><div class="office-label">Presidencial de abril de 2022</div>${(q.results2022.rows || []).map(r => { const mx = Math.max(...q.results2022.rows.map(x => x.pct)); return `<div class="pbar"><div class="pbar-top"><span>${esc(r.name)}${r.party ? ' (' + esc(r.party) + ')' : ''}</span><b>${fmtPct(r.pct, 2)}</b></div><div class="pbar-track"><div class="pbar-fill" style="width:${(r.pct / mx * 100).toFixed(1)}%;background:#0C4076"></div></div></div>`; }).join('')}<p class="muted" style="font-size:12px">${q.results2022.turnout ? 'Participación ' + fmtPct(q.results2022.turnout, 2) + '. ' : ''}${esc(q.results2022.sourceLabel || 'RIK')}</p></div>` : ''}
+          <div class="office-card"><div class="office-label">Contexto</div><ol class="nq-keys" style="font-size:14px">${(q.context || []).map(k => `<li>${esc(k)}</li>`).join('')}</ol></div>
+        </div>
+        ${(q.sources || []).length ? `<p class="esp-sources">Fuentes: ${q.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`).join(' · ')}</p>` : ''}
+        <p class="esp-sources">Mapa: ${esc((live.srbGeo && live.srbGeo.source) || 'geoBoundaries / OpenStreetMap')}.</p>
+      </section>`;
+    const lede = root.querySelector('#srb-lede'), more = root.querySelector('#srb-more');
+    if (lede && more) { if (lede.scrollHeight <= lede.clientHeight + 4) more.hidden = true; const tg = () => { const o = lede.classList.toggle('is-open'); more.textContent = o ? 'Leer menos' : 'Leer más'; }; more.addEventListener('click', tg); lede.addEventListener('click', tg); }
+    const toc = root.querySelector('.ar-toc'), pills = root.querySelector('.ar-pills');
+    if (toc && pills && 'IntersectionObserver' in window) { pills.classList.add('is-hidden'); new IntersectionObserver(es => es.forEach(e => pills.classList.toggle('is-hidden', e.isIntersecting || e.boundingClientRect.top > 0))).observe(toc); }
+    root.querySelectorAll('.esp-nav a, .ar-toc a').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); const t = document.querySelector(a.getAttribute('href')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+    renderSerbiaMap();
+    activateFaces(root); tickCountdowns();
+    // Noche electoral: se refresca solo cada 2 minutos mientras no haya resultado final
+    clearTimeout(live.srbT);
+    if (!final && isViewActive('serbia')) live.srbT = setTimeout(() => { if (isViewActive('serbia')) renderSerbia(true); }, 120000);
+  }
+  function renderSerbiaMap() {
+    const el = document.getElementById('srb-map'), card = document.getElementById('srb-map-card'), g = live.srbGeo, q = live.srb;
+    if (!el || !g || !q) return;
+    const D = (q.results && q.results.districts) || {}, cands = q.candidates || [];
+    const colOf = name => { const c = cands.find(x => x.name === name); return (c && c.color) || '#8A99B4'; };
+    const top = id => { const r = (D[id] && D[id].rows || []).slice().sort((a, b) => b.pct - a.pct); return r; };
+    const fill = id => { const r = top(id); if (!r.length) return '#E5E9F0'; const a = Math.max(.35, Math.min(1, (r[0].pct - 25) / 45)); return `color-mix(in srgb, ${colOf(r[0].name)} ${Math.round(a * 100)}%, #fff)`; };
+    if (!live.srbSel) live.srbSel = 'RS-00';
+    el.innerHTML = `<svg viewBox="${g.viewBox}" role="img" aria-label="Mapa de los distritos de Serbia">${g.locations.map(l => `<path class="srb-prov${live.srbSel === l.id ? ' is-sel' : ''}" data-srb="${l.id}" d="${l.path}" style="fill:${fill(l.id)}"><title>${esc(l.name)}</title></path>`).join('')}
+      ${g.locations.map(l => { const r = top(l.id); return `<text class="ar-name" x="${l.lx}" y="${r.length ? l.ly - 6 : l.ly}" text-anchor="middle" dominant-baseline="middle">${esc(l.name)}</text>${r.length ? `<text class="ar-val" x="${l.lx}" y="${l.ly + 6}" text-anchor="middle" dominant-baseline="middle">${fmtPct(r[0].pct, 0)}</text>` : ''}`; }).join('')}</svg>
+      ${cands.length && Object.keys(D).length ? `<div class="srb-legend">${cands.filter(c => Object.keys(D).some(id => (top(id)[0] || {}).name === c.name)).map(c => `<span><i style="background:${c.color || '#8A99B4'}"></i>${esc(c.name)}</span>`).join('')}</div>` : ''}`;
+    const l = g.locations.find(x => x.id === live.srbSel), r = top(live.srbSel), dd = D[live.srbSel] || {};
+    if (card) card.innerHTML = `<div class="ar-kick">Distrito${l && l.official ? ' · ' + esc(l.official) : ''}</div><h4>${esc(l ? l.name : '')}</h4>${r.length ? r.map(x => `<div class="pbar"><div class="pbar-top"><span>${esc(x.name)}</span><b>${fmtPct(x.pct, 2)}${x.votes ? ` <small class="muted">${fmtInt(x.votes)}</small>` : ''}</b></div><div class="pbar-track"><div class="pbar-fill" style="width:${Math.min(x.pct, 100)}%;background:${colOf(x.name)}"></div></div></div>`).join('') + (dd.turnout != null ? `<p class="muted" style="font-size:12.5px">Participación ${fmtPct(dd.turnout, 1)}</p>` : '') : '<p class="muted">Sin resultados por distrito todavía.</p>'}`;
+    el.querySelectorAll('[data-srb]').forEach(p => p.addEventListener('click', () => { live.srbSel = p.dataset.srb; renderSerbiaMap(); }));
+  }
   async function renderArgentina() {
     const root = document.getElementById('esp-argentina');
     if (!root) return;
@@ -37810,6 +37946,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
     if (view === 'espana' && !document.querySelector('#esp-espana .esp-hero')) renderEspana();
     if (view === 'argentina' && !document.querySelector('#esp-argentina .esp-hero')) renderArgentina();
     if (view === 'neuquen' && !document.querySelector('#esp-neuquen .esp-hero')) renderNeuquen();
+    if (view === 'serbia') renderSerbia();
     if (view === 'inicio') renderPortada();
     if (view === 'juegos') loadJuegos();
   };
@@ -37846,6 +37983,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   if (isViewActive('juegos')) loadJuegos();
   if (isViewActive('argentina')) renderArgentina();
   if (isViewActive('neuquen')) renderNeuquen();
+  if (isViewActive('serbia')) renderSerbia();
   refresh();
   setInterval(tickCountdowns, 1000);
   setInterval(() => { renderNow(); renderFreshness(); renderBrUpdated(); }, 30000);
@@ -38065,7 +38203,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
   function sync() {
     var v = document.body.getAttribute('data-view') || 'inicio';
     if (document.documentElement.classList.contains('map-page')) v = 'mapa';
-    if (['brasil', 'eeuu', 'israel', 'espana', 'argentina', 'neuquen'].indexOf(v) >= 0) v = 'especiales';
+    if (['brasil', 'eeuu', 'israel', 'espana', 'argentina', 'neuquen', 'serbia'].indexOf(v) >= 0) v = 'especiales';
     tabs.querySelectorAll('a').forEach(function (a) { var on = a.getAttribute('data-tab') === v; a.classList.toggle('is-on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   }
   new MutationObserver(sync).observe(document.body, { attributes: true, attributeFilter: ['data-view'] });
