@@ -17,10 +17,10 @@
    "view": "serbia",
    "status": "active",
    "iso": "SRB",
-   "tag": "Especial · resultados en vivo",
+   "tag": "Especial · resultado",
    "title": "Serbia · presidencial",
    "date": "2026-12-27",
-   "blurb": "Conteo preliminar de la RIK: Saičić 84,7% con el 97,8% de las mesas. Mapa por distrito, reglas y antecedentes."
+   "blurb": "Conteo preliminar de la RIK: Saičić 84,7% con el 98,7% de las mesas. Mapa por distrito, reglas y antecedentes."
   },
   {
    "id": "espana-2026",
@@ -83,6 +83,12 @@
   }
  ],
  "notes": [
+  {
+   "date": "2026-12-28",
+   "tag": "Serbia",
+   "view": "serbia",
+   "text": "Serbia: Radomir Saičić (Lista Estudiantil) ganó la presidencial con el 84,7% según el conteo preliminar de la RIK (98,7% de las mesas); Dačić 8,5%, Karić 4,2%. Participación: 33,0%."
+  },
   {
    "date": "2026-12-26",
    "tag": "Argentina",
@@ -224,7 +230,7 @@
  "spotlight": {
   "SRB": {
    "title": "Presidencial anticipada",
-   "text": "Resultados preliminares de la RIK con el 97,8% de las mesas: Radomir Saičić (Lista Estudiantil) 84,7%, Ivica Dačić 8,6% y Bogoljub Karić 4,2%. Participación en las mesas procesadas: 32,9%.",
+   "text": "Resultados preliminares de la RIK con el 98,7% de las mesas: Radomir Saičić (Lista Estudiantil) 84,7%, Ivica Dačić 8,5% y Bogoljub Karić 4,2%. Participación en las mesas procesadas: 33,0%.",
    "view": "serbia",
    "cta": "Ver resultados y mapa"
   }

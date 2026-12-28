@@ -9879,7 +9879,7 @@ const Y26_HITOS = [
   { iso: 'PRT', text: 'António José Seguro (PS) ganó la presidencial con el 66,8% frente a André Ventura (Chega).' },
   { iso: 'PER', text: 'Keiko Fujimori ganó la presidencia en su cuarto intento, por 50,1% a 49,9%.' },
   { iso: 'COL', text: 'Abelardo de la Espriella ganó el balotaje frente a Iván Cepeda: el gobierno pasa de la izquierda a la derecha.' },
-  { iso: 'SRB', text: 'La Lista Estudiantil ganó con mayoría absoluta y terminó con 14 años de gobiernos del SNS.' },
+  { iso: 'SRB', text: 'La Lista Estudiantil ganó con mayoría absoluta y terminó con 14 años de gobiernos del SNS. El 27 de diciembre, Radomir Saičić ganó la presidencial anticipada con el 84,7% (resultado preliminar de la RIK).', view: 'serbia' },
   { iso: 'BRA', text: 'Lula fue reelecto en el balotaje con el 51,8% frente a Flávio Bolsonaro.', view: 'brasil' },
   { iso: 'ISR', text: 'Parlamento sin mayoría. Gadi Eisenkot (Yashar) formó un gobierno minoritario y juró como primer ministro el 10 de diciembre: termina la etapa de Netanyahu.', view: 'israel' },
   { iso: 'BGR', text: 'Iliana Iotova es la primera mujer elegida presidenta de Bulgaria.' },
@@ -17769,7 +17769,7 @@ const COUNTRIES = [
     region: "Europa",
     system: "República parlamentaria",
     leader: {
-      title: "Presidente interino (presidente de la Asamblea; provisorio)",
+      title: "Presidente interino hasta la jura de Radomir Saičić, presidente electo (resultado preliminar de la RIK)",
       name: "Aleksandar Čupić",
       party: "Lista Estudiantil",
       since: "2026-11-19",
@@ -17814,8 +17814,8 @@ const COUNTRIES = [
       ]
     },
     nextElection: {
-      year: 2026,
-      type: "Presidencial anticipada (27 dic 2026)"
+      year: 2030,
+      type: "Parlamentarias (a más tardar 2030)"
     },
     electors: 6448150,
     economy: {
@@ -32632,7 +32632,6 @@ const KNOWN_ELECTION_DATES = {
   'BIH': { day: 1,  month: 9,  year: 2030 },   // Bosnia — próximas generales oct 2030 (votó el 4 oct 2026)
   'LVA': { day: 1,  month: 9,  year: 2030 },   // Letonia — próximas parlamentarias oct 2030 (votó el 3 oct 2026)
 
-  'SRB': { day: 27, month: 11, year: 2026 },  // Serbia — presidencial anticipada (convocada el 26/11/2026)
   // ============ 2027 ============
   'NGA': { day: 16, month: 0,  year: 2027 },   // Nigeria — presidencial 16 ene 2027
   'KGZ': { day: 27, month: 0,  year: 2027 },   // Kirguistán — presidencial (CEC vía Kabar, dic 2026; provisorio)
@@ -37012,7 +37011,7 @@ window.exportFullAtlasPDF = exportFullAtlasPDF;
             <p class="esp-hero-lede" id="srb-lede">${esc(q.lede || '')}</p><button type="button" class="ar-more" id="srb-more">Leer más</button>
             <div class="esp-hero-dates">${(q.chips || []).map(o => `<div class="esp-date-chip">${esc(o.label)}<strong>${esc(o.value)}</strong></div>`).join('')}</div>
           </div>
-          <div class="esp-hero-side">${lead ? `<div class="next-card-kicker">${final ? 'Resultado' : 'Va ganando'}</div>
+          <div class="esp-hero-side">${lead ? `<div class="next-card-kicker">${final ? 'Resultado' : R.processedPct >= 95 ? 'Gana · conteo preliminar' : 'Va ganando'}</div>
             <div class="srb-lead">${arPhoto(lead.name, (cands.find(c => c.name === lead.name) || {}).wiki, colOf(lead.name), 'lg')}<div><b>${esc(lead.name)}</b><span>${fmtPct(lead.pct, 2)}${lead.votes ? ' · ' + fmtInt(lead.votes) + ' votos' : ''}</span></div></div>
             <p class="srb-verdict">${esc(verdict)}</p>` : `<div class="next-card-kicker">Cierre de urnas</div>${countdownHTML(q.pollsClose || (q.date + 'T20:00:00+01:00'), 'Cerraron las urnas')}<p class="srb-verdict">${esc(q.resultsNote || 'Los resultados preliminares de la Comisión Electoral de la República (RIK) se cargan apenas se publiquen.')}</p>`}</div>
         </div>

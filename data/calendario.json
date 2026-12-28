@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-28",
  "note": "Resúmenes elaborados por el equipo del Atlas a partir de organismos electorales y prensa. Las fechas marcadas como estimadas no están oficialmente convocadas.",
  "briefs": {
   "AGO": {
@@ -3094,8 +3094,12 @@
    "polls": "Las encuestas divergen: Faktor Plus (publicada el 21 de septiembre) da 48,6% a la lista de Vučić y 37,1% a la Lista Estudiantil, mientras que NSPM (publicada el 30 de septiembre, campo de comienzos de septiembre) pone adelante a los estudiantes con 44,4% contra 41,7%.",
    "stake": "¿Puede la lista surgida de las protestas estudiantiles terminar con más de una década de dominio del SNS?",
    "summary": "La Lista Estudiantil puede gobernar sin socios, pero todavía no presentó candidato a primer ministro. Entre los nombres que circulan figuran el cardiólogo Ilija Srdanović y el exgobernador del Banco Nacional Dejan Šoškić. La Asamblea debe constituirse dentro de los 30 días posteriores a la proclamación de los resultados oficiales, y la propuesta de primer ministro le corresponde al presidente interino, Aleksandar Čupić (presidente de la Asamblea desde el 19 de noviembre; provisorio); el primer ministro saliente es Đuro Macut (independiente).",
-   "result": "La Lista Estudiantil ganó por mayoría absoluta (140 de 250 escaños) y terminó con 14 años de gobiernos del SNS. Vučić, que había dimitido como presidente para encabezar la lista, reconoció la derrota. El nuevo parlamento se constituyó el 17 nov y eligió presidente de la Asamblea a Aleksandar Čupić el 19 de noviembre. Según el art. 120 de la Constitución, el presidente de la Asamblea ejerce la presidencia de la República de forma interina ; Čupić convocó la presidencial anticipada para el 27 de diciembre de 2026, con tres candidatos: Bogoljub Karić, Ivica Dačić y Radomir Saičić (lista provisoria).",
+   "result": "La Lista Estudiantil ganó por mayoría absoluta (140 de 250 escaños) y terminó con 14 años de gobiernos del SNS. Vučić, que había dimitido como presidente para encabezar la lista, reconoció la derrota. El nuevo parlamento se constituyó el 17 nov y eligió presidente de la Asamblea a Aleksandar Čupić el 19 de noviembre. Según el art. 120 de la Constitución, el presidente de la Asamblea ejerce la presidencia de la República de forma interina ; En la presidencial anticipada del 27 de diciembre de 2026, Radomir Saičić (Lista Estudiantil) obtuvo el 84,7% de los votos, frente al 8,5% de Ivica Dačić y el 4,2% de Bogoljub Karić, con el 98,7% de las mesas escrutadas y una participación del 33,0% (resultado preliminar de la RIK; la proclamación oficial está pendiente).",
    "sources": [
+    {
+     "label": "RIK – resultados de la presidencial 2026",
+     "url": "https://www.rik.parlament.gov.rs/542645/rezultati/"
+    },
     {
      "label": "Gobierno de Serbia – presidencial convocada para el 27 de diciembre",
      "url": "https://www.srbija.gov.rs/vest/en/291453/presidential-election-called-for-27-december.php"
